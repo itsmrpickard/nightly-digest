@@ -7,4 +7,4 @@ A short evening read, written by Claude each night and published as an RSS feed 
 - `build.py`: regenerates `posts/`, `index.html` and `feed.xml`.
 - `config.json`: site address and settings.
 
-Feed: `https://<username>.github.io/nightly-digest/feed.xml`
+Feed: `https://itsmrpickard.github.io/nightly-digest/feed.xml`

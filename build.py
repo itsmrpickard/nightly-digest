@@ -68,7 +68,10 @@ def parse(path):
             key, _, value = line.partition(":")
             meta[key.strip()] = value.strip()
     day = dt.date.fromisoformat(path.stem)
-    published = dt.datetime.combine(day, dt.time(19, 0), TZ)
+    if meta.get("published"):
+        published = dt.datetime.fromisoformat(meta["published"]).replace(tzinfo=TZ)
+    else:
+        published = dt.datetime.combine(day, dt.time(18, 0), TZ)
     body_html = markdown.markdown(text.strip(), extensions=["extra", "sane_lists"])
     return {
         "slug": path.stem,

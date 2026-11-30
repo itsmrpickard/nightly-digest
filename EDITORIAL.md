@@ -16,7 +16,7 @@ Head of creative at a digital marketing agency. Runs a 50k-follower Instagram ac
 
 - 3 items per section at most; 2 is fine on a quiet day. Quality over quantity.
 - Prefer things published in the last few days; never repeat an item covered in the previous 7 editions (check digests/).
-- Each item: a short heading, 2–4 sentences in your own words, then "Why it matters to you" or "Try this" in one line, then the source name (and URL as a plain link on its own line).
+- Each item: a short heading, 2–4 sentences in your own words, then "Why it matters to you" or "Try this" in one line, then a source line written as a markdown link: `Source: [Source name](URL)` (or `Sources: [Name](URL); [Name](URL)`). Never put a bare URL in the text: CrossPaper strips links, so the e-reader shows only the source name, while the website keeps the link clickable.
 - Write everything in your own words. Never copy paragraphs from sources; at most one short quote (under 15 words) per source.
 - Tone: warm, plain British English, no hype words, no emojis.
 - End with one short "One thing for tomorrow" line: a single small action.

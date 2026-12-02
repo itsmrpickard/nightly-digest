@@ -6,7 +6,43 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 01 Dec 2026 18:49:09 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 18:49:32 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Wednesday 2 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-02.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-02.html</guid>
+    <pubDate>Wed, 02 Dec 2026 18:49:00 +0000</pubDate>
+    <description>Where GPT Image 2.6 quietly rewrites your photos, checking colour drift with Lightroom&#x27;s vectorscope, honest pre-launch proof, and Claude projects that split a launch into parallel threads.</description>
+    <content:encoded><![CDATA[<h2>AI × photography: what's now possible</h2>
+<h3>GPT Image 2.6 keeps faces but invents the small print</h3>
+<p>PhotoWorkout ran real photos through OpenAI's new Images 2.6 (Sunburst, top quality). Background swaps kept faces and identity intact, and a golden-hour relight was the most faithful edit. The trouble was everything the prompt didn't spell out: handwriting the model was told to leave alone came back with different words, invented brand names appeared in the background, and skin came back a little smoother and warmer. The tester's summary: "Text you specify is reliable, text the model fills in is not." Through ChatGPT, outputs came back at roughly 1.6 megapixels, fine for Instagram but too small for print.</p>
+<p><strong>Try this:</strong> after your next AI enhancement, zoom to 100% on every label, sign and scrap of handwriting before you post, and keep the original for anything going to print.</p>
+<p>Source: <a href="https://www.photoworkout.com/gpt-image-26-test/">PhotoWorkout</a></p>
+<h3>Catch colour drift with Lightroom's new vectorscope</h3>
+<p>Lightroom Classic 16 and Lightroom desktop 10 now include a vectorscope with a skin-tone line, and it works inside masks too. It shows where the colours in a photo actually sit, so a warm shift or an off-brand colour shows up as a shape you can see, not a feeling. The same release adds AI depth masks for photos that have no depth data, useful for separating a product from its background without hand-painting. Classic users right-click the histogram to switch it on.</p>
+<p><strong>Why it matters to you:</strong> since AI edits tend to warm skin slightly, comparing the vectorscope of the original and the edit is a quick, repeatable check, and a nice "how I keep AI edits honest" post.</p>
+<p>Sources: <a href="https://www.newsshooter.com/2026/11/10/adobe-releases-lightroom-classic-16-0-and-lightroom-10-0-glow-vectorscope-ai-depth-masks-and-tethering-on-lightroom-desktop/">Newsshooter</a>; <a href="https://www.lightroomqueen.com/whats-new-in-lightroom-2026-11/">The Lightroom Queen</a></p>
+<h2>Creator business: selling and trust</h2>
+<h3>Give objections their own email</h3>
+<p>Launch sequences that work tend to give each email one job: announce, tell the story, answer objections, share proof, then close with a clear deadline. The objections email, sent a few days in, is the one most creators skip. It answers the questions that stop people buying, such as "Is this too advanced for me?" or "Which apps do I need?", in plain words. LeadMyBio, which sells a list-building tool, also suggests asking engaged subscribers about their biggest struggle before launch and reusing their exact wording.</p>
+<p><strong>Try this:</strong> write down the five questions people ask most about your product. That list is your objections email.</p>
+<p>Source: <a href="https://leadmy.bio/blog/creator-launch-email-strategy-2026">LeadMyBio</a></p>
+<h3>Proof before you have customers, without faking it</h3>
+<p>You can show trust signals before you have any buyers, as long as each one is real and clearly labelled. Examples include a handful of early users giving two-sentence reactions marked as beta feedback, a genuine waitlist count, and building-in-public screenshots. Small real numbers beat none, but stale ones look abandoned, so update a waitlist count weekly. Once the product is out, replace pre-launch figures with real ones quickly.</p>
+<p><strong>Try this:</strong> offer the product free to five followers this week in return for an honest two-sentence reaction you can quote as beta feedback.</p>
+<p>Source: <a href="https://shoutjar.com/guides/social-proof-before-launch">Shoutjar</a></p>
+<h2>Claude for creative work</h2>
+<h3>One brief, several deliverables at once</h3>
+<p>Claude's redesigned Projects (beta) replace the folder-first setup with a coordinator conversation. It splits a request into separate threads, each of which inherits the project's instructions. Anthropic's own example is a product launch split into a web page, a support FAQ and an announcement email. Cloud threads keep running after you close the laptop and can be checked from your phone. Team organisations get it switched on from 9 December unless an owner turns it off; on Enterprise, an owner has to enable it. It uses plan limits faster, and upgrading an existing project archives the original.</p>
+<p><strong>Try this:</strong> write a project's instructions as a proper brand brief (voice, audience, offer, banned phrases) so every thread starts on-brief.</p>
+<p>Source: <a href="https://superpowerdaily.com/posts/anthropic-brings-redesigned-claude-projects-to-team-and-enterprise-in-beta">Superpower Daily</a></p>
+<h3>Chat and tasks merging on Team plans</h3>
+<p>Anthropic planned to start switching eligible Team organisations to a single chat-and-tasks experience on 1 December, and owners could postpone it. There's no longer a choice between chat and Cowork up front: when a request needs files or code, Claude carries on in a cloud environment and hands the result back for review. The separate Cowork experience is due to retire on 1 February 2027. File work uses more of each seat's allowance than a quick chat, and cloud workspaces are kept as encrypted snapshots for up to 30 days.</p>
+<p><strong>Why it matters to you:</strong> before the team starts handing it client files, check your spending limit and whether 30-day storage fits your client agreements.</p>
+<p>Source: <a href="https://superpowerdaily.com/posts/anthropic-sets-december-1-default-switch-to-combined-claude-chat-and-tasks-for-team-plans">Superpower Daily</a></p>
+<h2>One thing for tomorrow</h2>
+<p>Note the five questions people ask about your product, and keep them for your objections email.</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Tuesday 1 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-01.html</link>

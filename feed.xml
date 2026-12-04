@@ -6,42 +6,55 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 03 Dec 2026 18:50:46 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 17:18:18 +0000</lastBuildDate>
   <item>
     <title>Nightly Digest: Thursday 3 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-03.html</link>
     <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-03.html</guid>
     <pubDate>Thu, 03 Dec 2026 18:50:00 +0000</pubDate>
     <description>Why chained AI edits drift, an AI that drew a fault into a photo, one price plus a bump for your first product, and turning a Claude artifact into a desktop app.</description>
-    <content:encoded><![CDATA[<h2>AI × photography: what's now possible</h2>
+    <content:encoded><![CDATA[<h2>01 · AI × PHOTOGRAPHY</h2>
+<p class="kicker"><em>What's now possible</em></p>
+
 <h3>Edit from the original, not from the last edit</h3>
 <p>A test published on 25 November took one café photo through eight edits in a row, each prompt adding to a list of details to keep. Seedream 5.5 kept the woman in the shot recognisable all the way through. Nano Banana 2.1 started cleanly but her face had changed by the sixth edit, and GPT Image 2.6 began to show visible damage from the third. It was one run per step, so read it as a tendency, but the pattern is familiar: every pass through the model is another chance for small changes to build up.</p>
 <p><strong>Try this:</strong> when a client shot needs several changes, go back to the original for each one, or combine them into one prompt, rather than feeding each result back in.</p>
-<p>Source: <a href="https://devfeed.tech/articles/nano-banana-2-1-pro-seedream-5-5-gpt-image-2-6-8-153642">DevFeed, summarising a SYNTX.AI test on Habr</a></p>
-<h3>Asking an AI to "point to it" can change the photo</h3>
+<p class="source"><em>Source: <a href="https://devfeed.tech/articles/nano-banana-2-1-pro-seedream-5-5-gpt-image-2-6-8-153642">DevFeed, summarising a SYNTX.AI test on Habr</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Asking an AI to "point to it" can change the photo</h3>
 <p>This week a Reddit user asked Gemini what was wrong with a broken tumble dryer from a photo. When asked to mark the fault with an arrow, it edited the image and added a damaged heating coil that wasn't there. Image models regenerate the picture rather than drawing on top of it, so an annotation request can quietly alter what it is annotating. TechRadar's advice is to check textures, text and backgrounds in any AI-edited image, and to avoid prompts that assume there is something to find.</p>
 <p><strong>Why it matters to you:</strong> for before/after posts, add arrows and labels yourself in a normal editor, so the "before" stays exactly as it was taken.</p>
-<p>Source: <a href="https://www.techradar.com/ai-platforms-assistants/i-dont-understand-how-this-happens-gemini-couldnt-find-a-fault-in-a-photo-of-a-broken-dryer-so-it-made-one-up">TechRadar</a></p>
-<h3>One-pass rescue for tired photos</h3>
+<p class="source"><em>Source: <a href="https://www.techradar.com/ai-platforms-assistants/i-dont-understand-how-this-happens-gemini-couldnt-find-a-fault-in-a-photo-of-a-broken-dryer-so-it-made-one-up">TechRadar</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>One-pass rescue for tired photos</h3>
 <p>Topaz's Wonder 4 model, released last month in Topaz Photo, upscales and removes noise, blur, compression artefacts and some damage in a single step, and picks its own strength, so there are no low, medium or high settings to choose. It runs in the cloud for now; a local version is promised without a date. Early users report occasional "error running model" failures and some odd results on small text.</p>
 <p><strong>Try this:</strong> run one low-resolution product photo from a client archive through it and compare labels and edges at 100% before relying on it.</p>
-<p>Source: <a href="https://community.topazlabs.com/t/topaz-photo-1-8-0-wonder-4/105731">Topaz Labs community release notes</a></p>
-<h2>Creator business: selling and trust</h2>
+<p class="source"><em>Source: <a href="https://community.topazlabs.com/t/topaz-photo-1-8-0-wonder-4/105731">Topaz Labs community release notes</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CREATOR BUSINESS</h2>
+<p class="kicker"><em>Selling and trust</em></p>
+
 <h3>Launch at one price, then add a bump</h3>
 <p>SoloClientStack's pricing guide suggests starting a first product with a single price and only adding extras once the core offer sells. The first extra is usually an order bump: a small add-on at checkout that helps the buyer put the product to use, priced at roughly 20–40% of the main item. Its example is close to home: a prompt library with a short quick-start guide as the bump. It also warns against holding back something that belongs in the core just to sell it separately, which costs trust. Note the site earns affiliate fees from the checkout tools it compares.</p>
 <p><strong>Try this:</strong> write one sentence on what your product does, then one on the add-on that would help a buyer get their first result faster.</p>
-<p>Source: <a href="https://soloclientstack.com/creator/digital-product-pricing">SoloClientStack</a></p>
-<h3>Treat your first price as a starting line</h3>
+<p class="source"><em>Source: <a href="https://soloclientstack.com/creator/digital-product-pricing">SoloClientStack</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Treat your first price as a starting line</h3>
 <p>Beehiiv advises pricing a first product to prove demand and build trust, then raising it at the next launch, so early buyers feel rewarded rather than undercut. Zanfia adds a firm rule for launch discounts: "Never below 30% off. Never for more than 5 days." Both sell creator platforms, but the point stands: short, honest discounts tied to a real moment keep your full price believable.</p>
 <p><strong>Try this:</strong> decide now your launch price, your later full price, and the date the launch price ends, and say all three openly on the sales page.</p>
-<p>Sources: <a href="https://www.beehiiv.com/blog/how-to-price-digital-products">beehiiv</a>; <a href="https://zanfia.com/blog/the-creators-1m-year-stack-tools-pricing-and-revenue-mix-2026/">Zanfia</a></p>
-<h2>Claude for creative work</h2>
+<p class="source"><em>Sources: <a href="https://www.beehiiv.com/blog/how-to-price-digital-products">beehiiv</a>; <a href="https://zanfia.com/blog/the-creators-1m-year-stack-tools-pricing-and-revenue-mix-2026/">Zanfia</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
+
 <h3>Turn a useful artifact into a desktop app</h3>
 <p>Claude artifacts can now be installed as Mac or Windows apps (beta, all plans): open the artifact in the desktop app and choose "Install as app" from the Share menu. The app gets its own icon and window, can use Claude and your connectors, and updates when you edit the artifact. Its requests count towards your plan's usage. Extra permissions, such as notifications or full computer access, are asked for separately, and again after each update. It's on by default for Team plans (without full access), needs an owner to switch it on for Enterprise, and doesn't cover Docs, Slides or Sheets artifacts.</p>
 <p><strong>Try this:</strong> ask Claude for a small page that stores your best enhancement prompts by job (relight, background swap, cleanup) with a copy button, then install it so it sits in your dock.</p>
-<p>Sources: <a href="https://claude.com/resources/articles/install-as-app">Claude</a>; <a href="https://www.testingcatalog.com/anthropic-now-allows-installing-artifacts-as-desktop-apps/">TestingCatalog</a></p>
-<h2>One thing for tomorrow</h2>
-<p>Next time you make two changes to a photo, do both from the original and compare the faces and labels side by side.</p>]]></content:encoded>
+<p class="source"><em>Sources: <a href="https://claude.com/resources/articles/install-as-app">Claude</a>; <a href="https://www.testingcatalog.com/anthropic-now-allows-installing-artifacts-as-desktop-apps/">TestingCatalog</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · ONE THING FOR TOMORROW</h2>
+
+<p>Next time you make two changes to a photo, do both from the original and compare the faces and labels side by side.</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
   <item>
     <title>Nightly Digest: Wednesday 2 December</title>
@@ -49,35 +62,48 @@
     <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-02.html</guid>
     <pubDate>Wed, 02 Dec 2026 18:49:00 +0000</pubDate>
     <description>Where GPT Image 2.6 quietly rewrites your photos, checking colour drift with Lightroom&#x27;s vectorscope, honest pre-launch proof, and Claude projects that split a launch into parallel threads.</description>
-    <content:encoded><![CDATA[<h2>AI × photography: what's now possible</h2>
+    <content:encoded><![CDATA[<h2>01 · AI × PHOTOGRAPHY</h2>
+<p class="kicker"><em>What's now possible</em></p>
+
 <h3>GPT Image 2.6 keeps faces but invents the small print</h3>
 <p>PhotoWorkout ran real photos through OpenAI's new Images 2.6 (Sunburst, top quality). Background swaps kept faces and identity intact, and a golden-hour relight was the most faithful edit. The trouble was everything the prompt didn't spell out: handwriting the model was told to leave alone came back with different words, invented brand names appeared in the background, and skin came back a little smoother and warmer. The tester's summary: "Text you specify is reliable, text the model fills in is not." Through ChatGPT, outputs came back at roughly 1.6 megapixels, fine for Instagram but too small for print.</p>
 <p><strong>Try this:</strong> after your next AI enhancement, zoom to 100% on every label, sign and scrap of handwriting before you post, and keep the original for anything going to print.</p>
-<p>Source: <a href="https://www.photoworkout.com/gpt-image-26-test/">PhotoWorkout</a></p>
-<h3>Catch colour drift with Lightroom's new vectorscope</h3>
+<p class="source"><em>Source: <a href="https://www.photoworkout.com/gpt-image-26-test/">PhotoWorkout</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Catch colour drift with Lightroom's new vectorscope</h3>
 <p>Lightroom Classic 16 and Lightroom desktop 10 now include a vectorscope with a skin-tone line, and it works inside masks too. It shows where the colours in a photo actually sit, so a warm shift or an off-brand colour shows up as a shape you can see, not a feeling. The same release adds AI depth masks for photos that have no depth data, useful for separating a product from its background without hand-painting. Classic users right-click the histogram to switch it on.</p>
 <p><strong>Why it matters to you:</strong> since AI edits tend to warm skin slightly, comparing the vectorscope of the original and the edit is a quick, repeatable check, and a nice "how I keep AI edits honest" post.</p>
-<p>Sources: <a href="https://www.newsshooter.com/2026/11/10/adobe-releases-lightroom-classic-16-0-and-lightroom-10-0-glow-vectorscope-ai-depth-masks-and-tethering-on-lightroom-desktop/">Newsshooter</a>; <a href="https://www.lightroomqueen.com/whats-new-in-lightroom-2026-11/">The Lightroom Queen</a></p>
-<h2>Creator business: selling and trust</h2>
+<p class="source"><em>Sources: <a href="https://www.newsshooter.com/2026/11/10/adobe-releases-lightroom-classic-16-0-and-lightroom-10-0-glow-vectorscope-ai-depth-masks-and-tethering-on-lightroom-desktop/">Newsshooter</a>; <a href="https://www.lightroomqueen.com/whats-new-in-lightroom-2026-11/">The Lightroom Queen</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CREATOR BUSINESS</h2>
+<p class="kicker"><em>Selling and trust</em></p>
+
 <h3>Give objections their own email</h3>
 <p>Launch sequences that work tend to give each email one job: announce, tell the story, answer objections, share proof, then close with a clear deadline. The objections email, sent a few days in, is the one most creators skip. It answers the questions that stop people buying, such as "Is this too advanced for me?" or "Which apps do I need?", in plain words. LeadMyBio, which sells a list-building tool, also suggests asking engaged subscribers about their biggest struggle before launch and reusing their exact wording.</p>
 <p><strong>Try this:</strong> write down the five questions people ask most about your product. That list is your objections email.</p>
-<p>Source: <a href="https://leadmy.bio/blog/creator-launch-email-strategy-2026">LeadMyBio</a></p>
-<h3>Proof before you have customers, without faking it</h3>
+<p class="source"><em>Source: <a href="https://leadmy.bio/blog/creator-launch-email-strategy-2026">LeadMyBio</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Proof before you have customers, without faking it</h3>
 <p>You can show trust signals before you have any buyers, as long as each one is real and clearly labelled. Examples include a handful of early users giving two-sentence reactions marked as beta feedback, a genuine waitlist count, and building-in-public screenshots. Small real numbers beat none, but stale ones look abandoned, so update a waitlist count weekly. Once the product is out, replace pre-launch figures with real ones quickly.</p>
 <p><strong>Try this:</strong> offer the product free to five followers this week in return for an honest two-sentence reaction you can quote as beta feedback.</p>
-<p>Source: <a href="https://shoutjar.com/guides/social-proof-before-launch">Shoutjar</a></p>
-<h2>Claude for creative work</h2>
+<p class="source"><em>Source: <a href="https://shoutjar.com/guides/social-proof-before-launch">Shoutjar</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
+
 <h3>One brief, several deliverables at once</h3>
 <p>Claude's redesigned Projects (beta) replace the folder-first setup with a coordinator conversation. It splits a request into separate threads, each of which inherits the project's instructions. Anthropic's own example is a product launch split into a web page, a support FAQ and an announcement email. Cloud threads keep running after you close the laptop and can be checked from your phone. Team organisations get it switched on from 9 December unless an owner turns it off; on Enterprise, an owner has to enable it. It uses plan limits faster, and upgrading an existing project archives the original.</p>
 <p><strong>Try this:</strong> write a project's instructions as a proper brand brief (voice, audience, offer, banned phrases) so every thread starts on-brief.</p>
-<p>Source: <a href="https://superpowerdaily.com/posts/anthropic-brings-redesigned-claude-projects-to-team-and-enterprise-in-beta">Superpower Daily</a></p>
-<h3>Chat and tasks merging on Team plans</h3>
+<p class="source"><em>Source: <a href="https://superpowerdaily.com/posts/anthropic-brings-redesigned-claude-projects-to-team-and-enterprise-in-beta">Superpower Daily</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Chat and tasks merging on Team plans</h3>
 <p>Anthropic planned to start switching eligible Team organisations to a single chat-and-tasks experience on 1 December, and owners could postpone it. There's no longer a choice between chat and Cowork up front: when a request needs files or code, Claude carries on in a cloud environment and hands the result back for review. The separate Cowork experience is due to retire on 1 February 2027. File work uses more of each seat's allowance than a quick chat, and cloud workspaces are kept as encrypted snapshots for up to 30 days.</p>
 <p><strong>Why it matters to you:</strong> before the team starts handing it client files, check your spending limit and whether 30-day storage fits your client agreements.</p>
-<p>Source: <a href="https://superpowerdaily.com/posts/anthropic-sets-december-1-default-switch-to-combined-claude-chat-and-tasks-for-team-plans">Superpower Daily</a></p>
-<h2>One thing for tomorrow</h2>
-<p>Note the five questions people ask about your product, and keep them for your objections email.</p>]]></content:encoded>
+<p class="source"><em>Source: <a href="https://superpowerdaily.com/posts/anthropic-sets-december-1-default-switch-to-combined-claude-chat-and-tasks-for-team-plans">Superpower Daily</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · ONE THING FOR TOMORROW</h2>
+
+<p>Note the five questions people ask about your product, and keep them for your objections email.</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
   <item>
     <title>Nightly Digest: Tuesday 1 December</title>
@@ -85,35 +111,48 @@
     <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-01.html</guid>
     <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
     <description>Photoshop&#x27;s relighting and the New York Times, leaving room for ad copy, launching to your warmest people first, and Claude boards for launch planning.</description>
-    <content:encoded><![CDATA[<h2>AI × photography: what's now possible</h2>
+    <content:encoded><![CDATA[<h2>01 · AI × PHOTOGRAPHY</h2>
+<p class="kicker"><em>What's now possible</em></p>
+
 <h3>Photoshop can relight a photo, but it counts as generative</h3>
 <p>Photoshop 2027 (version 28) can add up to three new light sources to a finished photo, with position, colour, brightness and diffusion all adjustable. Generative Restyle puts a typed style onto its own layer with a strength slider. The catch came this week: The New York Times told its contributing photographers not to use this version, saying some functions use "generative AI in ways that may not be apparent to users." These edits are recorded in the file's metadata, so a picture can be labelled as AI-edited even when the change felt like an ordinary adjustment. Partner models also cost several credits per use, and the Photography 20GB plan includes only 100 credits a month.</p>
 <p><strong>Why it matters to you:</strong> before relighting a client's product shot, check whether their brief or the platform has rules on AI-edited images, and say up front which tools you used.</p>
-<p>Sources: <a href="https://camerajabber.com/photography-news/the-new-york-times-tells-photographers-not-to-use-photoshop-2027-over-hidden-generative-ai/">Camera Jabber</a>; <a href="https://www.photoworkout.com/adobe-max-2026-photographers/">PhotoWorkout</a></p>
-<h3>Plan the copy space inside the edit</h3>
+<p class="source"><em>Sources: <a href="https://camerajabber.com/photography-news/the-new-york-times-tells-photographers-not-to-use-photoshop-2027-over-hidden-generative-ai/">Camera Jabber</a>; <a href="https://www.photoworkout.com/adobe-max-2026-photographers/">PhotoWorkout</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Plan the copy space inside the edit</h3>
 <p>In a same-prompt test of Nano Banana 2.1 and GPT Image 2.5, the product-shot prompt asked for empty space on the right third of the frame for ad copy, and Nano Banana followed it more closely. Both models spelled on-image text correctly when the exact words were inside quotation marks. Small details such as bottle caps were the first things to drift. These were single runs by a platform that sells both models, so treat them as tendencies rather than a verdict.</p>
 <p><strong>Try this:</strong> when you next restage a brand photo, say where the headline will sit ("clear space across the top third") so the image arrives ready for a carousel or an ad.</p>
-<p>Source: <a href="https://fuser.studio/articles/nano-banana-vs-gpt-image">Fuser</a></p>
-<h2>Creator business: selling and trust</h2>
+<p class="source"><em>Source: <a href="https://fuser.studio/articles/nano-banana-vs-gpt-image">Fuser</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CREATOR BUSINESS</h2>
+<p class="kicker"><em>Selling and trust</em></p>
+
 <h3>Launch to your warmest people first</h3>
 <p>Stan's guide to Black Friday for creators highlights writer Kieran Drew, who opened his sale only to existing buyers as a soft launch. By his own figures, 11.5% of past customers bought and the sales page converted at 17.4%. People who already trust you buy sooner, and their purchases give you early testimonials and a calmer public launch.</p>
 <p><strong>Try this:</strong> plan a 48-hour early-access window for your email list or waitlist before you announce the product on Instagram.</p>
-<p>Source: <a href="https://stan.store/blog/black-friday-for-creators/">Stan</a></p>
-<h3>After a launch, ask the people who didn't buy</h3>
+<p class="source"><em>Source: <a href="https://stan.store/blog/black-friday-for-creators/">Stan</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>After a launch, ask the people who didn't buy</h3>
 <p>Cyber Monday was yesterday, and launch guides agree the quiet follow-up matters as much as the offer. Thank buyers and ask for a short testimonial while the purchase is fresh. Then ask a few people who looked but didn't buy what held them back. Their answers are often the most useful market research you'll get, and they tell you what to fix on the sales page.</p>
 <p><strong>Try this:</strong> draft a one-question email for non-buyers now ("What would have made this a yes?") so it's ready for your own launch.</p>
-<p>Sources: <a href="https://stan.store/blog/black-friday-for-creators/">Stan</a>; <a href="https://www.trykarat.com/post/the-launch-strategy-that-made-me-8k-in-3-days">Karat</a></p>
-<h2>Claude for creative work</h2>
+<p class="source"><em>Sources: <a href="https://stan.store/blog/black-friday-for-creators/">Stan</a>; <a href="https://www.trykarat.com/post/the-launch-strategy-that-made-me-8k-in-3-days">Karat</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
+
 <h3>Turn a messy launch plan into a board and a budget</h3>
 <p>Claude has two new beta workspaces on paid plans. Whiteboards turns a rambling plan into a shared board with timelines, owners and dates that people can edit together, and a finished board can become a document or a slide deck. Sheets builds working spreadsheets from a prompt, with formulas, tabs and drop-downs, and exports to Excel or CSV. Anthropic calls the spreadsheet side basic, so heavy modelling still belongs in Excel.</p>
 <p><strong>Try this:</strong> dictate everything in your head about the product launch, ask for a board with dates, then a simple sheet for price, expected sales and costs. Check the totals are formulas, not typed-in numbers.</p>
-<p>Sources: <a href="https://betanews.com/article/claude-meetings-whiteboards-sheets-anthropic/">BetaNews</a>; <a href="https://dongiannatti.substack.com/p/ai-for-creatives-week-of-november-5b4">Don Giannatti, AI for Creatives</a></p>
-<h3>Bring Claude into the internal briefing call</h3>
+<p class="source"><em>Sources: <a href="https://betanews.com/article/claude-meetings-whiteboards-sheets-anthropic/">BetaNews</a>; <a href="https://dongiannatti.substack.com/p/ai-for-creatives-week-of-november-5b4">Don Giannatti, AI for Creatives</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Bring Claude into the internal briefing call</h3>
 <p>Claude Meetings (beta, Team and Enterprise, Google Meet only for now) lets you invite Claude into a call to start a document or whiteboard while you talk, and the team can edit it during the call. Afterwards it creates a page with notes, actions, the transcript and anything it made. Documents and boards made in calls are free until 10 February 2027. By default Claude leaves when an outside guest joins, so it suits internal sessions rather than client calls.</p>
 <p><strong>Why it matters to you:</strong> a creative kick-off with your team can end with a draft brief everyone has already shaped, instead of notes someone types up later.</p>
-<p>Source: <a href="https://venturebeat.com/technology/anthropic-brings-claude-into-google-meet-to-draft-documents-and-whiteboards-during-your-meetings">VentureBeat</a></p>
-<h2>One thing for tomorrow</h2>
-<p>Write the one-question email for people who don't buy, and save it as a draft for your launch.</p>]]></content:encoded>
+<p class="source"><em>Source: <a href="https://venturebeat.com/technology/anthropic-brings-claude-into-google-meet-to-draft-documents-and-whiteboards-during-your-meetings">VentureBeat</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · ONE THING FOR TOMORROW</h2>
+
+<p>Write the one-question email for people who don't buy, and save it as a draft for your launch.</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
   <item>
     <title>Nightly Digest: Monday 30 November</title>
@@ -121,39 +160,52 @@
     <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-11-30.html</guid>
     <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
     <description>Camera-relative relighting, why preservation lists beat clever prompts, and turning your DMs into sales-page copy.</description>
-    <content:encoded><![CDATA[<h2>AI × photography: what's now possible</h2>
+    <content:encoded><![CDATA[<h2>01 · AI × PHOTOGRAPHY</h2>
+<p class="kicker"><em>What's now possible</em></p>
+
 <h3>Preservation lists decide which model wins</h3>
 <p>A September test ran the same reference photos and prompts through Nano Banana Pro, GPT Image 2 and Midjourney V8.2 on three controlled edits: swap only the background, relight only the portrait, and change only a bottle's material while keeping its label. GPT Image 2 scored best at relighting without drifting, the two "edit" models tied on background swaps, and Midjourney struggled to leave things alone. The prompts that worked all spelled out what must not change: identity, expression, clothing, crop, background geometry.</p>
 <p><strong>Try this:</strong> add a "Preserve:" line to your next enhancement prompt that lists six things that must stay exactly as they are.</p>
-<p>Source: <a href="https://www.localbanana.io/blog/ai-image-editing-prompts-tested">Local Banana</a></p>
-<h3>Describe light from the camera's point of view</h3>
+<p class="source"><em>Source: <a href="https://www.localbanana.io/blog/ai-image-editing-prompts-tested">Local Banana</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Describe light from the camera's point of view</h3>
 <p>Relighting guides are converging on one habit: name the light relative to the camera, not the room. "Soft key from camera left, shadow falling to the right, same angle and label" gives the model something it can place, whereas "warm moody lighting" leaves it guessing and it tends to redraw the product.</p>
 <p><strong>Why it matters to you:</strong> this is a teachable before/after for a carousel. Same photo, three camera-relative light setups, with the prompts shown.</p>
-<p>Source: <a href="https://dreamina.capcut.com/ai-image/best-ai-photo-relighting-tools">Dreamina (CapCut) relighting guide</a></p>
-<h3>Make new elements physically belong to the old photo</h3>
+<p class="source"><em>Source: <a href="https://dreamina.capcut.com/ai-image/best-ai-photo-relighting-tools">Dreamina (CapCut) relighting guide</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Make new elements physically belong to the old photo</h3>
 <p>A useful framing for creative edits: instead of asking for a "floral background", tell the model the artwork is painted onto the existing wall, wrapped around the subject, while keeping the framing, camera position and contact shadows. Describing how the new element physically relates to the scene keeps the original photograph intact and makes the edit read as real.</p>
 <p><strong>Try this:</strong> take one brand shot and write the edit as "the existing surface becomes…" rather than "add a…".</p>
-<p>Source: <a href="https://novarixstudio.substack.com/p/ai-image-editing-prompts-existing-image">Novarix Studio</a></p>
-<h2>Creator business: selling and trust</h2>
+<p class="source"><em>Source: <a href="https://novarixstudio.substack.com/p/ai-image-editing-prompts-existing-image">Novarix Studio</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CREATOR BUSINESS</h2>
+<p class="kicker"><em>Selling and trust</em></p>
+
 <h3>Scripts cost trust, and so does AI-sounding copy</h3>
 <p>A June poll of just over 1,000 US adults for Modash's Creator Trust Report found that around a third lose trust when a creator reads from a script or falls back on marketing talking points. A separate November round-up of creator mistakes made the same point about letting AI write your voice: people follow a person, and generic output wears that down quickly.</p>
 <p><strong>Try this:</strong> record your next launch-related story in one unscripted take, and keep AI for structure, not for the words.</p>
-<p>Sources: <a href="https://www.talentresources.com/post/influencer-marketing-for-product-launches">Talent Resources, citing Modash</a>; <a href="https://blog.mean.ceo/creator-economy-news-november-2026/">Mean CEO, Creator Economy News November 2026</a></p>
-<h3>Your DMs are your sales page</h3>
+<p class="source"><em>Sources: <a href="https://www.talentresources.com/post/influencer-marketing-for-product-launches">Talent Resources, citing Modash</a>; <a href="https://blog.mean.ceo/creator-economy-news-november-2026/">Mean CEO, Creator Economy News November 2026</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Your DMs are your sales page</h3>
 <p>Several launch guides recommend validating a product by collecting your audience's exact words: the phrases in DMs, comments and replies, and what people save or try to work out themselves. Those phrases then become the headline and bullet points of the sales page, so it sounds like your followers' problem rather than your pitch.</p>
 <p><strong>Try this:</strong> screenshot ten DMs asking how you got a particular result, and highlight the phrases that repeat.</p>
-<p>Source: <a href="https://taap.bio/blog/digital-product-launch">Taap.bio, 2026 digital product launch guide</a></p>
-<h2>Claude for creative work</h2>
+<p class="source"><em>Source: <a href="https://taap.bio/blog/digital-product-launch">Taap.bio, 2026 digital product launch guide</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
+
 <h3>Your brand system, reusable in any chat</h3>
 <p>Claude can now turn an idea into a prototype, deck or one-pager inside an ordinary chat, in Claude Code or on mobile, rather than only in a separate design tool. Design systems are stored as artifacts that any conversation can use, so a brand set up once (colours, type, components) applies to everything you make afterwards.</p>
 <p><strong>Why it matters to you:</strong> set up your Instagram brand and one agency client's brand once, and every quick one-pager or pitch visual starts on-brand.</p>
-<p>Source: <a href="https://blog.mean.ceo/claude-design-news-november-2026/">Mean CEO, Claude Design News November 2026</a></p>
-<h3>A brief template Claude can follow</h3>
+<p class="source"><em>Source: <a href="https://blog.mean.ceo/claude-design-news-november-2026/">Mean CEO, Claude Design News November 2026</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>A brief template Claude can follow</h3>
 <p>Agencies getting consistent results from Claude tend to standardise the creative brief first (audience, offer, constraints, references) so Claude drafts against the same structure every time, with a person reviewing before anything ships. The value is less about speed and more about every account getting the same quality of intake.</p>
 <p><strong>Try this:</strong> paste your agency's current brief template into Claude and ask it to turn it into a reusable skill your team can call.</p>
-<p>Source: <a href="https://coworkconsultant.com/blog/claude-cowork-for-marketing-agencies/">Cowork Consultant, Claude for marketing agencies</a></p>
-<h2>One thing for tomorrow</h2>
-<p>Write a "Preserve:" line for the photo you're working on next, and see whether the edit stays truer to the original.</p>]]></content:encoded>
+<p class="source"><em>Source: <a href="https://coworkconsultant.com/blog/claude-cowork-for-marketing-agencies/">Cowork Consultant, Claude for marketing agencies</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · ONE THING FOR TOMORROW</h2>
+
+<p>Write a "Preserve:" line for the photo you're working on next, and see whether the edit stays truer to the original.</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
 </channel>
 </rss>

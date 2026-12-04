@@ -19,6 +19,7 @@ import datetime as dt
 import html
 import json
 import pathlib
+import re
 import subprocess
 import sys
 from email.utils import format_datetime
@@ -48,7 +49,11 @@ PAGE = """<!DOCTYPE html>
 <link rel="alternate" type="application/rss+xml" title="{site}" href="{site_url}/feed.xml">
 <style>
 body{{max-width:38rem;margin:2rem auto;padding:0 1rem;font:18px/1.6 Georgia,serif;color:#111;background:#fff}}
-h1{{font-size:1.6rem;line-height:1.25}} h2{{font-size:1.2rem;margin-top:2rem}}
+h1{{font-size:1.6rem;line-height:1.25}} h2{{font-size:1.05rem;letter-spacing:.06em;margin:.5rem 0 0}}
+.kicker{{margin:.1rem 0 1.2rem;color:#555}}
+.divider{{text-align:center;color:#888;margin:2.2rem 0 1.4rem;white-space:nowrap}}
+.divider.small{{margin:1.6rem 0 1rem}}
+.source{{font-size:.85rem;color:#555}}
 .meta{{color:#555;font-size:.9rem}} a{{color:#111}}
 </style>
 </head>
@@ -57,6 +62,54 @@ h1{{font-size:1.6rem;line-height:1.25}} h2{{font-size:1.2rem;margin-top:2rem}}
 </body>
 </html>
 """
+
+
+# Layout marks. They are plain text, not images or CSS, so they survive
+# CrossPaper's clean-up (which drops images, links and styling). Only
+# Latin-1 characters plus the em dash are used, so any e-reader font can
+# draw them. The "×" echoes the "AI × photography" section.
+SECTION_DIVIDER = '<p class="divider">——————  ×  ——————</p>'
+ITEM_DIVIDER = '<p class="divider small">·   ·   ·</p>'
+END_MARK = '<p class="divider">——————  end  ——————</p>'
+
+
+def style_body(body):
+    """Give the plain markdown HTML a magazine-style hierarchy.
+
+    - Each section heading ("Name: subtitle") becomes a numbered, upper-case
+      heading ("01 · NAME") with the subtitle as an italic line beneath it.
+    - A long rule with a "×" separates sections; a short "· · ·" separates
+      items within a section.
+    - Source lines are set in italics so they recede.
+    - The edition ends with an end mark.
+    """
+    parts = re.split(r"(<h2>.*?</h2>)", body, flags=re.S)
+    out, section = [], 0
+    for part in parts:
+        heading = re.fullmatch(r"<h2>(.*?)</h2>", part, flags=re.S)
+        if heading:
+            section += 1
+            title = html.unescape(re.sub(r"<[^>]+>", "", heading.group(1))).strip()
+            name, _, subtitle = title.partition(":")
+            if section > 1:
+                out.append(SECTION_DIVIDER)
+            out.append(f"<h2>{section:02d} · {html.escape(name.strip().upper(), quote=False)}</h2>")
+            subtitle = subtitle.strip()
+            if subtitle:
+                subtitle = subtitle[0].upper() + subtitle[1:]
+                out.append(f'<p class="kicker"><em>{html.escape(subtitle, quote=False)}</em></p>')
+            continue
+        items = [0]
+
+        def mark_item(match):
+            items[0] += 1
+            return (ITEM_DIVIDER if items[0] > 1 else "") + match.group(0)
+
+        part = re.sub(r"<h3>", mark_item, part)
+        part = re.sub(r"<p>(Sources?:.*?)</p>", r'<p class="source"><em>\1</em></p>', part, flags=re.S)
+        out.append(part)
+    out.append(END_MARK)
+    return "\n".join(p for p in out if p.strip())
 
 
 def parse(path):
@@ -72,7 +125,7 @@ def parse(path):
         published = dt.datetime.fromisoformat(meta["published"]).replace(tzinfo=TZ)
     else:
         published = dt.datetime.combine(day, dt.time(18, 0), TZ)
-    body_html = markdown.markdown(text.strip(), extensions=["extra", "sane_lists"])
+    body_html = style_body(markdown.markdown(text.strip(), extensions=["extra", "sane_lists"]))
     return {
         "slug": path.stem,
         "date": day,

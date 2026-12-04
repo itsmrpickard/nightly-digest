@@ -12,6 +12,14 @@ Head of creative at a digital marketing agency. Runs a 50k-follower Instagram ac
 2. **Creator business: selling and trust** — one or two easy-to-apply techniques for content creators: selling digital products, launches, pricing, email lists, audience trust, community. Each item ends with a one-line "try this" action.
 3. **Claude for creative work** — what's newly possible when using Claude for creative and agency workflows: briefs, design, asset production, automation, client work. Practical uses, not product announcements for their own sake.
 
+## Layout
+
+build.py adds the visual layout automatically: numbered upper-case section headings, dividers between sections and items, italic source lines and an end mark. So in the markdown:
+
+- Write each section heading as `## Section name: short subtitle` (the part after the colon becomes an italic line under the heading). The last section is `## One thing for tomorrow`.
+- Write each item heading as `### Heading`.
+- Don't add dividers, horizontal rules, emojis or decorative symbols yourself.
+
 ## Rules
 
 - 3 items per section at most; 2 is fine on a quiet day. Quality over quantity.

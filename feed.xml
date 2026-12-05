@@ -6,7 +6,56 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Fri, 04 Dec 2026 18:50:11 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:51:28 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Saturday 5 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-05.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-05.html</guid>
+    <pubDate>Sat, 05 Dec 2026 18:51:00 +0000</pubDate>
+    <description>Keeping the real product and generating only the scene, which model to reach for by job, a checkout that catches people who wander off, a calm last-call email, and finding licensed fonts and mockups from a brief inside Claude.</description>
+    <content:encoded><![CDATA[<h2>01 · AI × PHOTOGRAPHY</h2>
+<p class="kicker"><em>What's now possible</em></p>
+
+<h3>Keep the real product, generate only the scene</h3>
+<p>Masonry's product-photo tests, updated on 17 November, found that no model kept a product's exact shape across same-item runs, and none of 13 outputs passed as genuine product photography. Its advice for exact packshots: generate an empty scene, then place the real product photo into it. Cutting out cleanly just got easier. BEN3, an open background-removal model released on 1 December, gives a proper transparent edge, is MIT-licensed, and already has a ComfyUI node. Expect slightly rougher edges than the demos, as part of the published pipeline isn't in the free version.</p>
+<p><strong>Try this:</strong> for your next brand shot, ask the AI for the background only, then drop the original product cutout on top and match the shadow by hand.</p>
+<p class="source"><em>Sources: <a href="https://masonry.so/blog/best-ai-image-model-for-product-photography">Masonry</a>; <a href="https://www.kombitz.com/2026/12/05/ai-image-video-model-news-roundup-december-5-2026/">Kombitz, 5 December roundup</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Choose the model by the job, not the leaderboard</h3>
+<p>Runware ran five blind-scored tasks through Seedream 5.5 and Nano Banana 2.1. Seedream kept people recognisable and left unedited areas almost untouched across five rounds of edits (98.8 against 81.3). Nano Banana was better at placing a real product believably in a scene and at getting counts right, where Seedream added an extra bottle to a campaign shot. Both slipped on small packaging text now and then. Runware sells access to both models and the sample was small, so treat this as a starting point.</p>
+<p><strong>Why it matters to you:</strong> a simple "people edits go here, product placement goes there" rule is a useful slide in your prompt guide, and easy to test on your own photos.</p>
+<p class="source"><em>Source: <a href="https://runware.ai/blog/seedream-5-5-vs-nano-banana-2-1">Runware</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CREATOR BUSINESS</h2>
+<p class="kicker"><em>Selling and trust</em></p>
+
+<h3>Build the checkout for a phone, and for the people who wander off</h3>
+<p>Adobe's figures, reported on 29 November, put about 63% of Thanksgiving online sales on mobile, and your Instagram buyers will be on their phones too. Checkout guides agree on the basics: show the full price early with no surprises, put a reassurance (refund terms, a short testimonial) next to the buy button, and turn on abandoned-checkout emails. A common pattern is two messages, one about an hour later and one the next day, each naming the product and price with a direct link back. Recovery claims of 10–20% come from the platforms selling the feature, so judge it by your own numbers.</p>
+<p><strong>Try this:</strong> open your sales page on your phone, go all the way to the payment screen one-handed, and note every moment you'd give up.</p>
+<p class="source"><em>Sources: <a href="https://bolsteredmedia.com/blogs/insights/cyber-monday-2026-strategy-black-friday-results">Bolstered Media</a>; <a href="https://www.samcart.com/blog/how-to-reduce-cart-abandonment-(2026-playbook)">SamCart</a>; <a href="https://fayedtion.com/email-marketing-for-digital-creators/">Fayedtion</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>A quiet last call for people who missed the emails</h3>
+<p>On the final day of a launch or offer, send a short plain-text note to subscribers who haven't opened your recent emails, a couple of hours before it closes. It reads like a personal message rather than a campaign, and it reaches people who simply missed the earlier ones, without nagging those who've already decided. Agency guides from this Cyber Week make the same point: a short "ending tonight" reminder late in the day.</p>
+<p><strong>Try this:</strong> write the plain-text last-call email now, three sentences and one link, and save it with your launch drafts.</p>
+<p class="source"><em>Sources: <a href="https://www.mediaintercept.com/post/dedicated-email-campaign-for-product-launch-2026-guide">Media Intercept</a>; <a href="https://bolsteredmedia.com/blogs/insights/cyber-monday-2026-strategy-black-friday-results">Bolstered Media</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
+
+<h3>From brief to licensed fonts and mockups in one chat</h3>
+<p>Creative Market launched a connector for Claude and ChatGPT on 4 December. You give it a creative direction, a palette or a brief, and it returns a shortlist of fonts, illustrations, templates, mockups and icons you can license, which can be arranged into a moodboard. You can narrow by budget, product type, favourite shops or a colour code. It needs a free Creative Market account; buying and licensing still happen on Creative Market's site. It's a commercial tool and gives extra weight to its Staff Picks, so treat the shortlist as a starting point.</p>
+<p><strong>Try this:</strong> paste a client's brand brief and hex colours into Claude with the connector on, and ask for a moodboard of mockups for their next product launch.</p>
+<p class="source"><em>Source: <a href="https://finance.yahoo.com/technology/ai/articles/creative-market-brings-design-asset-145500512.html">Yahoo Finance, Creative Market press release</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Connectors that arrive with know-how</h3>
+<p>Since 24 November, the tools you connect to Claude can bring their own skills, which are instructions Claude loads only when it needs them, so a connected app arrives knowing how it should be used. It's in public beta and on by default for Pro, Max and Ultra; on Team plans an admin has to switch it on, and Enterprise is to follow. Connected tools can also now pause to ask you a question mid-task, such as confirming a cost, and run longer jobs in the background.</p>
+<p><strong>Why it matters to you:</strong> when you connect a tool like Shopify or HubSpot, check what it asks before it acts. That pause is your chance to approve spend on a client's account.</p>
+<p class="source"><em>Source: <a href="https://releasebot.io/updates/anthropic/claude">Releasebot, summarising Anthropic</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · ONE THING FOR TOMORROW</h2>
+
+<p>Write the three-sentence last-call email for your launch and save it as a draft.</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Friday 4 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-04.html</link>

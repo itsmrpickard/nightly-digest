@@ -6,7 +6,52 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sun, 06 Dec 2026 18:54:23 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 18:55:27 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Monday 7 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-07.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-07.html</guid>
+    <pubDate>Mon, 07 Dec 2026 18:55:00 +0000</pubDate>
+    <description>Instagram&#x27;s new label rule for realistic AI photos, saving a brand colour as a Capture One preset, a clear licence for every download, a brand-voice skill for Claude, and a model switch to check before tomorrow.</description>
+    <content:encoded><![CDATA[<h2>01 · AI × PHOTOGRAPHY</h2>
+<p class="kicker"><em>What's now possible</em></p>
+
+<h3>Instagram now wants a label on realistic AI stills</h3>
+<p>From 2 December, Instagram's AI-labelling rule covers realistic AI-generated photos, not just video and audio. The test is how a picture could be read: if a viewer might reasonably take it for an untouched photograph, it should carry the label. Minor edits, such as colour and tone corrections or background blur, and clearly stylised or cartoon images are exempt. Unlabelled posts stay up and followers still see them, but they become ineligible for recommendations such as Explore and Reels suggestions, and repeated misses can affect a whole profile. Reports differ on the details, so check Meta's Help Center before relying on any one of them.</p>
+<p><strong>Why it matters to you:</strong> your account sits right on this line. A short post on where an enhancement ends and a generated image begins, with your own labelling rule, would be useful to followers and protect your reach.</p>
+<p class="source"><em>Sources: <a href="https://www.contentgrip.com/instagram-ai-disclosure-organic-reach/">ContentGrip</a>; <a href="https://techgenyz.com/instagram-ai-content-policy-label-rules/">Techgenyz</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Save a brand colour once in Capture One</h3>
+<p>Capture One 16.9.2, released on 3 December, adds Target Color Presets to the Advanced Color Editor. You save a target colour, such as a client's exact brand colour or a colour-checker patch, and reuse it across shoots. The preset stores only the target, so you still pick the colour to correct in each image. It isn't an AI feature, but it pairs well with AI edits, which tend to nudge colours slightly off. The same release brings skin-tone retouching tools to Capture One on iPhone and iPad.</p>
+<p><strong>Try this:</strong> after your next AI background swap on a product shot, use a saved brand-colour target to pull the packaging back to the right shade.</p>
+<p class="source"><em>Source: <a href="https://blog.thomasfitzgeraldphotography.com/blog/2026/12/capture-one-1692-fujifilm-x-t6-raw-support-negative-lab-pro-desktop-and-more-photo-software-news">Thomas Fitzgerald Photography</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CREATOR BUSINESS</h2>
+<p class="kicker"><em>Selling and trust</em></p>
+
+<h3>Put a plain licence in every download</h3>
+<p>A creator-economy round-up published yesterday makes a simple point that's easy to skip in a launch rush: "Add a clear licence to every downloadable asset." Say in plain words what buyers can do (use the prompts for their own and client work, say) and what they can't (resell or share the pack). Keep dated source files as proof of authorship, and use watermarked or low-resolution previews on the sales page. A clear licence answers a buyer's question before they have to ask, which is a quiet trust signal of its own. The author runs paid services for founders, so read the rest of the round-up with that in mind.</p>
+<p><strong>Try this:</strong> write three "you can" and three "you can't" lines for your product, and put them on the sales page and on the first page of the download.</p>
+<p class="source"><em>Source: <a href="https://blog.mean.ceo/creator-economy-news-december-2026/">Mean CEO, Creator Economy News December 2026</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
+
+<h3>A ten-line brand-voice skill</h3>
+<p>A guide to Claude skills for marketers shows how small a useful skill can be. A brand-voice skill is a short SKILL.md file: a description of when Claude should use it, then a few rules, such as one call to action per piece and a list of banned words. Zip the folder and upload it, and Claude applies it whenever the writing fits the description. If it doesn't fire, the description is almost always the problem, so test it with a request that never mentions the skill by name. The author sells a design connector, but these steps don't need it.</p>
+<p><strong>Try this:</strong> list ten words you never want in your captions or launch emails, and ask Claude to turn them and your voice notes into a brand-voice skill.</p>
+<p class="source"><em>Source: <a href="https://www.krumzi.com/blog/best-claude-skills-marketers">Krumzi</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Sonnet 4.6 leaves the model picker tomorrow</h3>
+<p>On 8 December, Claude Sonnet 4.6 leaves the model selector in chat and Cowork on Free, Pro, Max and Ultra plans. Team, Enterprise, Claude Code and the API aren't affected. Nothing is deleted, and most older chats move to Sonnet 5.5 or your default model as you continue them, but Anthropic warns that some chats, tasks and scheduled tasks won't switch on their own.</p>
+<p><strong>Why it matters to you:</strong> if a weekly caption or reporting task runs on Sonnet 4.6, set it to Sonnet 5.5 tonight so it doesn't stall.</p>
+<p class="source"><em>Source: <a href="https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector">Claude changelog</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · ONE THING FOR TOMORROW</h2>
+
+<p>Before your next AI-enhanced post, ask whether a stranger could take it for an untouched photo, and add the label if they could.</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Sunday 6 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-06.html</link>

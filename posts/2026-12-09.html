@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightly Digest: Wednesday 9 December</title>
+<link rel="alternate" type="application/rss+xml" title="Nightly Digest" href="https://itsmrpickard.github.io/nightly-digest/feed.xml">
+<meta name="color-scheme" content="light dark">
+<script>
+/* Pick the theme before the page paints, so there's no white flash in bed.
+   A saved choice wins; otherwise follow the phone's own light/dark setting. */
+(function(){
+  var t=null;
+  try{t=localStorage.getItem("theme");}catch(e){}
+  if(t!=="light"&&t!=="dark"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}
+  document.documentElement.setAttribute("data-theme",t);
+})();
+</script>
+<style>
+:root{--bg:#fff;--text:#111;--muted:#555;--rule:#888;--btn:#f1f1f1}
+[data-theme="dark"]{--bg:#141210;--text:#d9d1c3;--muted:#958c7e;--rule:#6f675c;--btn:#24211d}
+html{background:var(--bg)}
+body{max-width:38rem;margin:2rem auto;padding:0 1rem;font:18px/1.6 Georgia,serif;color:var(--text);background:var(--bg)}
+h1{font-size:1.6rem;line-height:1.25;padding-right:3rem} h2{font-size:1.05rem;letter-spacing:.06em;margin:.5rem 0 0}
+.kicker{margin:.1rem 0 1.2rem;color:var(--muted)}
+.divider{text-align:center;color:var(--rule);margin:2.2rem 0 1.4rem;white-space:nowrap}
+.divider.small{margin:1.6rem 0 1rem}
+.source{font-size:.85rem;color:var(--muted)}
+.meta{color:var(--muted);font-size:.9rem} a{color:var(--text)}
+#theme-toggle{position:fixed;top:.75rem;right:.75rem;width:2.6rem;height:2.6rem;border:0;border-radius:50%;
+  background:var(--btn);color:var(--text);font-size:1.15rem;line-height:1;cursor:pointer;opacity:.85}
+</style>
+</head>
+<body>
+<button id="theme-toggle" type="button" aria-label="Switch to dark mode"></button>
+<article>
+<h1>Nightly Digest: Wednesday 9 December</h1>
+<p class="meta">Wednesday 9 December 2026</p>
+<h2>01 · AI × PHOTOGRAPHY</h2>
+<p class="kicker"><em>What's now possible</em></p>
+
+<h3>Nano Banana 3: cutouts, layers and 8K</h3>
+<p>Google released Nano Banana 3 on 8 December, and the headline change is what you can do after an image exists. It can lift a subject out as a transparent PNG, split a flat picture into three to six layers, export an editable SVG, accept a mask to limit where an edit lands, and match a hex colour you name. Output goes up to 8K. Kingy notes two catches: a layer's hidden background is a fresh guess rather than the real thing, and the model card warns that small type can blur at 1K. It's in the Gemini app and paid API now, with other Google and partner tools still rolling out.</p>
+<p><strong>Why it matters to you:</strong> a clean cutout and a set colour like "#186C55" in one prompt covers much of a typical brand-product edit, and it's a timely "first test" post.</p>
+<p class="source"><em>Source: <a href="https://kingy.ai/blog/nano-banana-3/">Kingy AI</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Mask it, draft small, then rerun at full size</h3>
+<p>Seeddance ran 106 paid edits on 9 December and found the new model changed fewer pixels outside the requested edit than Nano Banana 2.1 or GPT Image 2.6, and drifted least across six rounds of edits. A mask helped most: with words alone about 1.9% of pixels outside the target changed, against 0.1% with a mask. The tester's verdict was "an editing upgrade, not a picture upgrade", as GPT Image 2.6 still made the more striking images, and Fuser's same-day test found GPT Image kept faces closer. One trap: a 1K edit of a larger photo comes back at 1K.</p>
+<p><strong>Try this:</strong> draft your next client edit at 1K with a mask and a keep-list, then rerun the approved prompt once at delivery size.</p>
+<p class="source"><em>Sources: <a href="https://www.seeddance.io/blog/nano-banana-3-vs-nano-banana-2-1">Seeddance</a>; <a href="https://fuser.studio/articles/nano-banana-vs-gpt-image">Fuser</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CREATOR BUSINESS</h2>
+<p class="kicker"><em>Selling and trust</em></p>
+
+<h3>A welcome sequence that starts straight away</h3>
+<p>Sendster's guide, published on 2 December, lays out five welcome emails over about ten days: deliver what you promised immediately, tell your story a day or two later, then a useful email with no pitch, then proof, and only then the offer. It suggests keeping each email under roughly 200 words with one main button, and asking people to reply. Its bluntest line: "A day later, they have forgotten you." Sendster sells email software, but the order works with any provider.</p>
+<p><strong>Try this:</strong> check that your freebie email goes out the instant someone signs up, then write the no-pitch third email before anything else.</p>
+<p class="source"><em>Source: <a href="https://getsendster.com/blog/welcome-email-sequence">Sendster</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Ready answers for the questions buyers DM</h3>
+<p>A Mean CEO piece on social selling, published today, argues that "Unanswered buyer questions are lost revenue", and suggests a prepared set of answers for the questions people ask just before buying. It also warns that replies which feel too automated cost trust. The article is mostly written for physical-product brands, but the habit transfers neatly to a digital product.</p>
+<p><strong>Try this:</strong> list the five questions you expect about your product (what's inside, which editing app it suits, refunds, licence, how it's delivered) and write a short, human reply to each before launch.</p>
+<p class="source"><em>Source: <a href="https://blog.mean.ceo/social-commerce-trends-december-2026/">Mean CEO, Social Commerce Trends December 2026</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
+
+<h3>A creative agent you can buy through Claude</h3>
+<p>fal Agent arrived on the Claude Marketplace on 8 December. You describe the result you want and it picks image, video or audio models, generates and iterates, including relighting, object removal and style transfer, while keeping references and rejected takes in project memory. Unite.AI's examples include a six-pose character sheet from one photo and a product description turned into a campaign image and short video ad, with a review step for each stage. Buying is in limited preview for organisations with an Anthropic spending commitment, so it's one for the agency side rather than your own account.</p>
+<p><strong>Why it matters to you:</strong> if your agency already has an Anthropic contract, ask whoever holds it whether this could replace a few separate image and video subscriptions.</p>
+<p class="source"><em>Source: <a href="https://www.unite.ai/fal-brings-claude-powered-creative-agent-to-claude-marketplace/">Unite.AI</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · ONE THING FOR TOMORROW</h2>
+
+<p>Open your email tool and check that your freebie arrives within a minute of signing up with a test address.</p>
+<p class="divider">——————  end  ——————</p>
+</article>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById("theme-toggle");
+  function paint(){
+    var dark=root.getAttribute("data-theme")==="dark";
+    btn.textContent=dark?"☀":"☾";
+    btn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+  }
+  btn.addEventListener("click",function(){
+    var next=root.getAttribute("data-theme")==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>

@@ -6,7 +6,68 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Wed, 09 Dec 2026 18:53:38 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 18:51:03 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Thursday 10 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-10.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-10.html</guid>
+    <pubDate>Thu, 10 Dec 2026 18:55:00 +0000</pubDate>
+    <description>Midjourney V9 is now the default, Nano Banana Pro still beats version 3 on some jobs, a video model that takes first and last frames plus 70 references, one opening line that keeps labels intact, and the ASA&#x27;s line on paid AI-tool posts.</description>
+    <content:encoded><![CDATA[<h2>01 · TOOLS</h2>
+<p class="kicker"><em>What changed, what to retest</em></p>
+
+<h3>Midjourney V9 is now everyone's default</h3>
+<p><strong>TOOL CHANGE · RETEST</strong></p>
+<p>V9 became the default on 9 December, with no opt-in. It reads prompts about four times longer than V8.2, handles whole lines of text, adds a --thinking mode for crowded or fiddly prompts and a single 4K upscaler. The catches: edits, pans and zooms still run on the V8.2 model, Omni Reference is still missing, and an HD image takes more GPU time.</p>
+<p><strong>Why it matters to you:</strong> every Midjourney prompt in your Studio now runs on a different model unless it says --v 8.2.</p>
+<p><strong>Do this:</strong> rerun your Midjourney prompts once on V9, and add --v 8.2 to any that got worse until you've rewritten them.</p>
+<p class="source"><em>Sources: <a href="https://hol.org/blog/midjourney-v9">Hol</a>; <a href="https://www.aiformortals.co/blog/how-to-use-midjourney-v9">AI for Mortals</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Don't retire Nano Banana Pro yet</h3>
+<p><strong>TOOL CHANGE · RETEST</strong></p>
+<p>Fuser ran the same five prompts through Nano Banana 3, 2.1 and Pro on 8 December. Pro still gave the more convincing photoreal portrait, and was the only one to spell background shop signs correctly. Version 3 held a character's face closest, but in a product shot it moved the product and lost the surface and shadow. One run per prompt, so a pointer, not a verdict.</p>
+<p><strong>Why it matters to you:</strong> newer isn't automatically better for realism, and your Studio names a best tool for each prompt.</p>
+<p><strong>Do this:</strong> run your five most-used realism and product prompts on both models this week, and only change the "best tool" line where version 3 clearly wins.</p>
+<p class="source"><em>Source: <a href="https://fuser.studio/articles/nano-banana-3-vs-nano-banana-pro">Fuser</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>First frame, last frame, 70 references</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>fal launched Alibaba's HappyWan video model on 7 December. It makes up to 45 seconds in one go with dialogue, music and sound, takes a first frame, a last frame or both, and accepts up to 50 images, 10 videos and 10 audio clips to hold a character, set and voice. Output stops at 720p, so test it rather than deliver with it.</p>
+<p><strong>Why it matters to you:</strong> first-and-last-frame control could turn a still before/after pair into one continuous move.</p>
+<p><strong>Do this:</strong> give it one of your before/after pairs as first and last frame, and compare the result with Seedance.</p>
+<p class="source"><em>Source: <a href="https://www.morningstar.com/news/pr-newswire/20261207sf13989/fal-launches-alibabas-happywan-ai-video-model">fal, via PR Newswire</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>One opening line that keeps the label</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Nereo's Nano Banana 3 product guide, updated today, opens every prompt with the same sentence: "Use the exact product from the reference image: same shape, same label, same lettering." Then come surface, light, framing and two props at most. One lesson: asking for no props also removed the product's own lid, so name the parts you want kept.</p>
+<p><strong>Why it matters to you:</strong> it's your order theory in miniature: product first, scene second.</p>
+<p><strong>Post idea:</strong> before/after reel, warped label to clean label, hook "Your label isn't broken. Your prompt order is." Keyword LABEL. <strong>Why it'll work:</strong> a one-prompt fix for a pain point product buyers recognise, in the format that already brings your reach.</p>
+<p class="source"><em>Source: <a href="https://www.nereo.io/blog/nano-banana-3-product-photography-prompts">Nereo</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>The ASA's line on paid AI-tool posts</h3>
+<p><strong>RULES</strong></p>
+<p>On 9 December the ASA banned nine TikTok influencer ads for three AI study tools. The posts weren't clearly marked as ads and promised big grade jumps with nothing to back them up. The ASA said one person's experience isn't evidence of what a product does for users in general.</p>
+<p><strong>Why it matters to you:</strong> the same rules cover your brand deals with AI tool companies and any buyer results you quote at launch.</p>
+<p><strong>Do this:</strong> label every paid post as an ad, and file the evidence behind any results claim before you post it.</p>
+<p class="source"><em>Sources: <a href="https://www.aol.co.uk/articles/nine-influencer-ads-tiktok-promoting-050004000.html">The Guardian, via AOL</a>; <a href="https://wisevoter.com/world/uk/2026/12/09/asa-bans-ai-revision-tool-adverts">WiseVoter</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The office-party phone photo</h3>
+<p><strong>Hook:</strong> "Your AI Christmas photo looks like a catalogue. Real ones look like this."</p>
+<p><strong>Before:</strong> a glossy festive portrait with plastic skin, perfect fairy-light bokeh and soft studio light.</p>
+<p><strong>After:</strong> the same person caught on a phone at the party: direct flash, a hard shadow on the wall behind, shine on the forehead, tinsel catching the light</p>
+<p><strong>Prompt idea:</strong> keep the subject line as it is, then stack "phone photo, direct on-camera flash, hard shadow behind, skin shine, slight motion blur, cluttered party room" after it.</p>
+<p><strong>Keyword:</strong> FLASH</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Wednesday 9 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-09.html</link>

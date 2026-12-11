@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightly Digest: Friday 11 December</title>
+<link rel="alternate" type="application/rss+xml" title="Nightly Digest" href="https://itsmrpickard.github.io/nightly-digest/feed.xml">
+<meta name="color-scheme" content="light dark">
+<script>
+/* Pick the theme before the page paints, so there's no white flash in bed.
+   A saved choice wins; otherwise follow the phone's own light/dark setting. */
+(function(){
+  var t=null;
+  try{t=localStorage.getItem("theme");}catch(e){}
+  if(t!=="light"&&t!=="dark"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}
+  document.documentElement.setAttribute("data-theme",t);
+})();
+</script>
+<style>
+:root{--bg:#fff;--text:#111;--muted:#555;--rule:#888;--btn:#f1f1f1}
+[data-theme="dark"]{--bg:#141210;--text:#d9d1c3;--muted:#958c7e;--rule:#6f675c;--btn:#24211d}
+html{background:var(--bg)}
+body{max-width:38rem;margin:2rem auto;padding:0 1rem;font:18px/1.6 Georgia,serif;color:var(--text);background:var(--bg)}
+h1{font-size:1.6rem;line-height:1.25;padding-right:3rem} h2{font-size:1.05rem;letter-spacing:.06em;margin:.5rem 0 0}
+.kicker{margin:.1rem 0 1.2rem;color:var(--muted)}
+.divider{text-align:center;color:var(--rule);margin:2.2rem 0 1.4rem;white-space:nowrap}
+.divider.small{margin:1.6rem 0 1rem}
+.source{font-size:.85rem;color:var(--muted)}
+.meta{color:var(--muted);font-size:.9rem} a{color:var(--text)}
+#theme-toggle{position:fixed;top:.75rem;right:.75rem;width:2.6rem;height:2.6rem;border:0;border-radius:50%;
+  background:var(--btn);color:var(--text);font-size:1.15rem;line-height:1;cursor:pointer;opacity:.85}
+</style>
+</head>
+<body>
+<button id="theme-toggle" type="button" aria-label="Switch to dark mode"></button>
+<article>
+<h1>Nightly Digest: Friday 11 December</h1>
+<p class="meta">Friday 11 December 2026</p>
+<h2>01 · TOOLS</h2>
+<p class="kicker"><em>What changed, what to retest</em></p>
+
+<h3>FLUX 3.1 Video: references that hold the product</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Black Forest Labs released FLUX 3.1 Video on 9 December. You give it up to eight references (images, clips or audio) and it builds a 5 to 20 second clip, with sound, at up to 4K. An edit mode takes an existing clip and changes one thing, such as the outfit or season. BFL's advice: one to three references per shot, and say what each is for ("image 1 is the bottle, image 2 is the kitchen"). A single start frame can't be mixed with references, so pick one route. It's on the BFL API, fal and Higgsfield, at half price on the BFL API until 23 December.</p>
+<p><strong>Why it matters to you:</strong> it's built to keep a product or character intact from shot to shot.</p>
+<p><strong>Do this:</strong> feed it three angles of one product you've already shot, with one line per reference saying its job, and put the result next to your Seedance version.</p>
+<p class="source"><em>Sources: <a href="https://dataconomy.com/2026/12/11/black-forest-labs-launches-flux-31-video-tops-design-arena/">Dataconomy</a>; <a href="https://llm-stats.com/blog/research/flux-3-1-video-launch">LLM Stats</a>; <a href="https://higgsfield.ai/creator-hub/changelog/2026-12">Higgsfield changelog</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>Put the hex code next to the colour name</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Pixel Dojo's Nano Banana 3 guide, updated on 9 December, writes colours as a plain name plus a hex code, such as "matte #C2410C burnt orange", rather than the name alone.</p>
+<p><strong>Why it matters to you:</strong> off-brand colour is a classic client rejection, and this is a one-line fix.</p>
+<p><strong>Post idea:</strong> before/after reel, a product in the wrong red next to the same shot in the exact brand red, hook "Your client said 'it's the wrong red'. Here's the fix." Keyword HEX. <strong>Why it'll work:</strong> one prompt doing the work, framed as a client-proof fix that professional buyers recognise.</p>
+<p class="source"><em>Source: <a href="https://pixeldojo.ai/guides/nano-banana-3-prompting-guide">Pixel Dojo</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>What the Getty appeal does and doesn't settle</h3>
+<p><strong>RULES</strong></p>
+<p>The Court of Appeal dismissed Getty's appeal against Stability AI on 10 December. Making model weights available in the UK wasn't secondary infringement, because the model doesn't store copies of the training images. The ruling is about AI developers, not about the images people make with the tools, and Getty's US case goes on.</p>
+<p><strong>Why it matters to you:</strong> clients will ask whether AI images are "legal now", and the honest answer is that this case didn't address outputs.</p>
+<p><strong>Do this:</strong> add one plain line to your Studio's usage notes: tool terms and likeness rules still apply to what you generate.</p>
+<p class="source"><em>Source: <a href="https://voicevox.ai/news/uk-courts-set-defining-boundary-on-ai-and-copyright-as-getty-images-loses-appeal-2026-12-10">City A.M., via VoiceVox</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Most people want to be told when an ad is AI</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Integral Ad Science published survey results on 11 December: 62% of UK and Australian respondents expect clear disclosure when a brand uses AI in an ad, against 55% in the US. In its Australian sample, 68% thought less of a brand shown next to deepfakes.</p>
+<p><strong>Why it matters to you:</strong> disclosure is becoming a brief requirement, not a footnote.</p>
+<p><strong>Post idea:</strong> professional post, hook "Your client will ask whether to label the AI. Here's what I'd say." Keyword DISCLOSE. <strong>Why it'll work:</strong> a client-facing judgement call, the kind of post that builds the professional audience.</p>
+<p class="source"><em>Sources: <a href="https://integralads.com/insider/ai-consumer-research-market-comparison">Integral Ad Science</a>; <a href="https://wisevoter.com/world/au/2026/12/11/australians-view-brands-less-favourably-deepfakes">WiseVoter</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The photobooth strip that doesn't look generated</h3>
+<p><strong>Hook:</strong> "Four frames, same face, and it still looks real."</p>
+<p><strong>Before:</strong> an AI photobooth strip where every frame is a different-looking person, with clean digital skin and perfect, even light.</p>
+<p><strong>After:</strong> a black-and-white strip with one consistent face across four poses, hard booth flash falling off at the edges, grain, and frames slightly out of line.</p>
+<p><strong>Prompt idea:</strong> lock the face from one reference first, then stack "four-frame photobooth strip, black-and-white film, harsh booth flash, grain, slight misalignment between frames, different expression in each".</p>
+<p><strong>Keyword:</strong> STRIP</p>
+<p class="divider">——————  end  ——————</p>
+</article>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById("theme-toggle");
+  function paint(){
+    var dark=root.getAttribute("data-theme")==="dark";
+    btn.textContent=dark?"☀":"☾";
+    btn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+  }
+  btn.addEventListener("click",function(){
+    var next=root.getAttribute("data-theme")==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>

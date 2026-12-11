@@ -6,7 +6,62 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 10 Dec 2026 18:51:03 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 18:50:42 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Friday 11 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-11.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-11.html</guid>
+    <pubDate>Fri, 11 Dec 2026 18:50:00 +0000</pubDate>
+    <description>FLUX 3.1 Video holds a product or character from up to eight references, hex codes that keep brand colours on target in Nano Banana 3, what the Getty appeal does and doesn&#x27;t settle, and the disclosure question clients will ask next.</description>
+    <content:encoded><![CDATA[<h2>01 · TOOLS</h2>
+<p class="kicker"><em>What changed, what to retest</em></p>
+
+<h3>FLUX 3.1 Video: references that hold the product</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Black Forest Labs released FLUX 3.1 Video on 9 December. You give it up to eight references (images, clips or audio) and it builds a 5 to 20 second clip, with sound, at up to 4K. An edit mode takes an existing clip and changes one thing, such as the outfit or season. BFL's advice: one to three references per shot, and say what each is for ("image 1 is the bottle, image 2 is the kitchen"). A single start frame can't be mixed with references, so pick one route. It's on the BFL API, fal and Higgsfield, at half price on the BFL API until 23 December.</p>
+<p><strong>Why it matters to you:</strong> it's built to keep a product or character intact from shot to shot.</p>
+<p><strong>Do this:</strong> feed it three angles of one product you've already shot, with one line per reference saying its job, and put the result next to your Seedance version.</p>
+<p class="source"><em>Sources: <a href="https://dataconomy.com/2026/12/11/black-forest-labs-launches-flux-31-video-tops-design-arena/">Dataconomy</a>; <a href="https://llm-stats.com/blog/research/flux-3-1-video-launch">LLM Stats</a>; <a href="https://higgsfield.ai/creator-hub/changelog/2026-12">Higgsfield changelog</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>Put the hex code next to the colour name</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Pixel Dojo's Nano Banana 3 guide, updated on 9 December, writes colours as a plain name plus a hex code, such as "matte #C2410C burnt orange", rather than the name alone.</p>
+<p><strong>Why it matters to you:</strong> off-brand colour is a classic client rejection, and this is a one-line fix.</p>
+<p><strong>Post idea:</strong> before/after reel, a product in the wrong red next to the same shot in the exact brand red, hook "Your client said 'it's the wrong red'. Here's the fix." Keyword HEX. <strong>Why it'll work:</strong> one prompt doing the work, framed as a client-proof fix that professional buyers recognise.</p>
+<p class="source"><em>Source: <a href="https://pixeldojo.ai/guides/nano-banana-3-prompting-guide">Pixel Dojo</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>What the Getty appeal does and doesn't settle</h3>
+<p><strong>RULES</strong></p>
+<p>The Court of Appeal dismissed Getty's appeal against Stability AI on 10 December. Making model weights available in the UK wasn't secondary infringement, because the model doesn't store copies of the training images. The ruling is about AI developers, not about the images people make with the tools, and Getty's US case goes on.</p>
+<p><strong>Why it matters to you:</strong> clients will ask whether AI images are "legal now", and the honest answer is that this case didn't address outputs.</p>
+<p><strong>Do this:</strong> add one plain line to your Studio's usage notes: tool terms and likeness rules still apply to what you generate.</p>
+<p class="source"><em>Source: <a href="https://voicevox.ai/news/uk-courts-set-defining-boundary-on-ai-and-copyright-as-getty-images-loses-appeal-2026-12-10">City A.M., via VoiceVox</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Most people want to be told when an ad is AI</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Integral Ad Science published survey results on 11 December: 62% of UK and Australian respondents expect clear disclosure when a brand uses AI in an ad, against 55% in the US. In its Australian sample, 68% thought less of a brand shown next to deepfakes.</p>
+<p><strong>Why it matters to you:</strong> disclosure is becoming a brief requirement, not a footnote.</p>
+<p><strong>Post idea:</strong> professional post, hook "Your client will ask whether to label the AI. Here's what I'd say." Keyword DISCLOSE. <strong>Why it'll work:</strong> a client-facing judgement call, the kind of post that builds the professional audience.</p>
+<p class="source"><em>Sources: <a href="https://integralads.com/insider/ai-consumer-research-market-comparison">Integral Ad Science</a>; <a href="https://wisevoter.com/world/au/2026/12/11/australians-view-brands-less-favourably-deepfakes">WiseVoter</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The photobooth strip that doesn't look generated</h3>
+<p><strong>Hook:</strong> "Four frames, same face, and it still looks real."</p>
+<p><strong>Before:</strong> an AI photobooth strip where every frame is a different-looking person, with clean digital skin and perfect, even light.</p>
+<p><strong>After:</strong> a black-and-white strip with one consistent face across four poses, hard booth flash falling off at the edges, grain, and frames slightly out of line.</p>
+<p><strong>Prompt idea:</strong> lock the face from one reference first, then stack "four-frame photobooth strip, black-and-white film, harsh booth flash, grain, slight misalignment between frames, different expression in each".</p>
+<p><strong>Keyword:</strong> STRIP</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Thursday 10 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-10.html</link>

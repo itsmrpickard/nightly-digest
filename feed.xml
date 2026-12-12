@@ -6,7 +6,62 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Fri, 11 Dec 2026 18:50:42 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 18:52:21 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Saturday 12 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-12.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-12.html</guid>
+    <pubDate>Sat, 12 Dec 2026 18:55:00 +0000</pubDate>
+    <description>A cheap 480p draft setting for Seedance 2.5, why Nano Banana 3&#x27;s 8K is a repaint rather than a reveal, the sweater-portrait trend and how to make it look real, and what Coca-Cola&#x27;s apparently AI-free Christmas ad tells clients.</description>
+    <content:encoded><![CDATA[<h2>01 · TOOLS</h2>
+<p class="kicker"><em>What changed, what to retest</em></p>
+
+<h3>Seedance 2.5 gets a 480p draft setting</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Higgsfield's changelog for 11 December moves Seedance 2.5 Draft Mode into the Quality menu, as a 480p option next to 720p, 1080p and 4K. A draft you like can then be upscaled to 1080p.</p>
+<p><strong>Why it matters to you:</strong> animating a hero shot usually takes several tries, and drafts let you spend on motion tests, not finished renders.</p>
+<p><strong>Do this:</strong> run your next image-to-video job as four 480p drafts with small motion changes, then upscale only the winner.</p>
+<p class="source"><em>Source: <a href="https://higgsfield.ai/creator-hub/changelog/2026-12">Higgsfield changelog</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Nano Banana 3's 8K is a repaint, not a reveal</h3>
+<p><strong>TOOL CHANGE · RETEST</strong></p>
+<p>Two hands-on reviews from 8 and 9 December agree on one thing: the 8K option rebuilds the picture rather than uncovering detail. PromptsLove found the background of an 8K photo soft and smeared at full size, while Renoise saw an illustration's texture redrawn with brighter, more saturated colour. PromptsLove also had the model add a real toy company's logo unprompted; its fix is to name an invented brand in the prompt. Separately, ppl.studio found the default Thinking setting tended to brighten scenes the prompt asked to keep dark, so it ran tests on minimal.</p>
+<p><strong>Why it matters to you:</strong> upscaling is your strongest reel format, and an upscale that shifts colour or invents detail would fail a client review.</p>
+<p><strong>Post idea:</strong> before/after reel, a soft portrait run through the 8K button next to your own upscale prompt, hook "The 8K button isn't the fix. This is." Keyword UPSCALE. <strong>Why it'll work:</strong> your best-performing format, with a timely new feature as the foil.</p>
+<p class="source"><em>Sources: <a href="https://promptslove.com/blog/nano-banana-3-review/">PromptsLove</a>; <a href="https://renoise.ai/blog/nano-banana-3-review">Renoise</a>; <a href="https://ppl.studio/blog/nano-banana-3-review">ppl.studio</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>The sweater portrait everyone's posting</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Fast Company reports a holiday portrait trend spreading on Instagram and TikTok since late November: a black-and-white shot with one oversized, brightly coloured cable-knit sweater, the collar pulled over the lower face and hands lost in the sleeves. Most versions come from a shared ChatGPT prompt and a selfie. The look appears to trace back to a real author's photoshoot, and some people now recreate it with no AI at all.</p>
+<p><strong>Why it matters to you:</strong> it's a seasonal format your audience is already making, and most results show the giveaways you fix: plastic skin, flat knit, no grain.</p>
+<p><strong>Post idea:</strong> before/after reel, the typical generated version next to one with real wool texture, film grain and a single light source, hook "Everyone's doing the sweater portrait. Here's why yours looks AI." Keyword SWEATER. <strong>Why it'll work:</strong> a "make it real" portrait fix riding a trend people are searching for this week.</p>
+<p class="source"><em>Source: <a href="https://www.fastcompany.com/91654571/everyone-on-instagram-seems-to-be-posing-in-the-same-sweater-heres-whats-going-on">Fast Company</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>Coca-Cola's Christmas ad appears to drop AI</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>After two years of criticism for AI-generated festive spots, Coca-Cola's 2026 Christmas ad, "Enjoy Joy", shows people playing football and sharing meals and appears to be AI-free, according to a 10 December report. Viewers still mentioned AI in the top YouTube comments.</p>
+<p><strong>Why it matters to you:</strong> clients will read this as "AI is risky", and the useful answer is about where AI belongs in the process, not whether to use it.</p>
+<p><strong>Post idea:</strong> professional post, hook "Coke didn't drop AI because AI is bad. It dropped the version people could spot." Keyword BRIEF. <strong>Why it'll work:</strong> a judgement call agency people and brand buyers will share, and it backs your line that the standard is work that survives scrutiny.</p>
+<p class="source"><em>Source: <a href="https://www.yahoo.com/entertainment/articles/coca-colas-christmas-ad-appears-224300593.html">Yahoo, from The Cool Down</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The 2026 recap that looks like a real year</h3>
+<p><strong>Hook:</strong> "One face, twelve months, and nobody asks if it's AI."</p>
+<p><strong>Before:</strong> a twelve-shot year-in-review where the face shifts from month to month and every season has the same clean studio light.</p>
+<p><strong>After:</strong> one consistent face across the year, with light that changes with the season (low winter sun, hard summer midday, grey autumn), phone-camera noise and a few slightly missed focus shots.</p>
+<p><strong>Prompt idea:</strong> lock the face from one reference, then stack the month's setting, then the season's light, then "shot on a phone, slight motion blur, imperfect framing".</p>
+<p><strong>Keyword:</strong> RECAP</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Friday 11 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-11.html</link>

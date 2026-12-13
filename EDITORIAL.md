@@ -8,7 +8,7 @@ A UK creator who teaches people to direct AI image and video tools like a creati
 
 ## What to look for (priority order)
 
-1. **AI image model changes that change technique**: Nano Banana / Gemini image, GPT Image / ChatGPT Images, Midjourney, Seedream, Flux, Ideogram, Higgsfield Soul, Krea, Recraft and similar. Editing, multi-turn edits, character consistency, references, text and labels, upscaling, realism and skin. Flag RETEST when an update could break or improve existing prompts.
+1. **New things AI image models can do that would make a good post**: Nano Banana / Gemini image, GPT Image / ChatGPT Images, Midjourney, Seedream, Flux, Ideogram, Higgsfield Soul, Krea, Recraft and similar. Look for a new capability he can demonstrate in a before/after, e.g. "the model now accepts exact hex codes, so recolour a product to a precise brand colour". Editing, multi-turn edits, character consistency, references, text and labels, colour accuracy, upscaling, realism and skin. Don't report changes just because they might affect existing prompts; only include a change if it gives him something new to show.
 2. **AI video, especially image-to-video**: Seedance, Kling, Veo, Runway, Sora, Higgsfield, invideo. New features and prompting techniques.
 3. **Techniques people are excited about**: realism fixes, consistent characters and AI influencers, product accuracy, campaign sets, phone-camera and UGC looks, upscalers, fixing hands, eyes, teeth and labels. Anything that could become a before/after reel or a new fix.
 4. **Formats and trends on Instagram and TikTok**: viral AI image and video formats, what AI education accounts are doing, seasonal moments in the next 2–4 weeks.
@@ -28,7 +28,7 @@ A UK creator who teaches people to direct AI image and video tools like a creati
 
 5–8 items in total, most useful first, grouped into these sections (leave out a section with nothing worth including):
 
-1. `## Tools: what changed, what to retest` (image and video model changes)
+1. `## Tools: new capabilities worth a post` (image and video model changes, each turned into a post idea)
 2. `## Ideas: techniques and trends worth a post` (techniques, formats, seasonal moments)
 3. `## Business: products, deals and rules` (creator business, brand deal leads, agency side, rules)
 4. `## Content idea of the day` (always included, last)
@@ -38,13 +38,13 @@ Each item, short and actionable:
 ```
 ### Short heading
 
-**TAG** (one of TOOL CHANGE, TOOL CHANGE · RETEST, CONTENT IDEA, PRODUCT, BRAND DEAL, RULES)
+**TAG** (one of TOOL CHANGE, CONTENT IDEA, PRODUCT, BRAND DEAL, RULES)
 
 What happened, in one or two sentences, in your own words.
 
 **Why it matters to you:** one line.
 
-**Post idea:** the format (before/after reel, breakdown carousel, professional post), the hook in quotes, and a comment keyword in capitals. Then **Why it'll work:** one line tied to what already works for him (before/after realism and upscale reels, breakdown carousels, client-proof professional posts). For items that aren't post material, use **Do this:** with one concrete action (a test to run, a fix to add, a lead to contact) instead.
+**Post idea:** the format (before/after reel, breakdown carousel, professional post), the hook in quotes, and a comment keyword in capitals. Then **Why it'll work:** one line tied to what already works for him (before/after realism and upscale reels, breakdown carousels, client-proof professional posts). TOOL CHANGE items always get a post idea that shows the new capability in action. For items that aren't post material, use **Do this:** with one concrete action (a test to run, a fix to add, a lead to contact) instead.
 
 Source: [Source name](URL)
 ```

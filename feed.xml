@@ -6,7 +6,57 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 12 Dec 2026 18:52:21 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 18:49:56 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Sunday 13 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-13.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-13.html</guid>
+    <pubDate>Sun, 13 Dec 2026 19:00:00 +0000</pubDate>
+    <description>Saved custom styles in Gemini that put one look on a whole set, the moving Elf on the Shelf as an image-to-video job, why big brands are selling &quot;made by hand&quot; this Christmas, and leaving your 2026 AI images in 2026.</description>
+    <content:encoded><![CDATA[<h2>01 · TOOLS</h2>
+<p class="kicker"><em>New capabilities worth a post</em></p>
+
+<h3>One saved style for a whole set</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Easy to miss in Monday's Nano Banana 3 launch: the Gemini app now lets you save a look (a reference image, colours and fonts) as a named custom style, then apply it by typing its name with an @ in any prompt. Google also added 13 credited artist style packs. Neither report says how many reference images a style takes, so test that yourself.</p>
+<p><strong>Why it matters to you:</strong> mismatched sets are one of your audience's pain points, and this turns "keep the look consistent" into a single saved instruction.</p>
+<p><strong>Post idea:</strong> breakdown carousel, six product shots made with one saved @style against the same six made from prompts alone, hook "Your set doesn't match because you keep re-describing it." Keyword SET. <strong>Why it'll work:</strong> a client-proof result in your carousel format, built on a feature most people haven't found yet.</p>
+<p class="source"><em>Sources: <a href="https://androidcentral.com/apps-software/ai/goin-bananas-again-nano-banana-3-announced">Android Central</a>; <a href="https://alphasignal.ai/news/google-s-gemini-turns-artist-styles-into-reusable-visual-shortcuts">AlphaSignal</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>The moving Elf on the Shelf</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Parents are turning a single photo of their Elf on the Shelf into a short "hidden camera" clip: the elf looks round, grabs a biscuit, grins at the lens and freezes back into place. It is a plain image-to-video job, and one site selling templates for it says it runs on Seedance. That site's own count puts it at a few dozen AI posts a day on TikTok; treat the numbers as its claim.</p>
+<p><strong>Why it matters to you:</strong> most versions look like clean renders, while the joke only lands if it looks like real nanny-cam footage.</p>
+<p><strong>Post idea:</strong> before/after reel, the glossy generated clip next to yours with a wide-angle lens, low-light noise, a timestamp and slightly jerky motion, hook "Your elf video looks AI because the camera's too good." Keyword ELF. <strong>Why it'll work:</strong> a "make it real" fix on a seasonal format people are making this fortnight, and a showcase for your Seedance hero-shot animation.</p>
+<p class="source"><em>Source: <a href="https://trendtemplate.com/elf-on-the-shelf-moving-ai">TrendTemplate</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>Big brands are selling "made by hand" this Christmas</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>A marketing professor at Royal Holloway notes that Prada (a hand-drawn animation), Loewe (a film painted on over 2,000 sheets of watercolour paper) and others are leaning on visible craft, while Coca-Cola runs real families in the US and its AI trucks in the UK. She cites a Syracuse and Ipsos study where most viewers couldn't tell AI ads from human-made ones, yet the human-made ones still scored higher on predicted sales and brand value.</p>
+<p><strong>Why it matters to you:</strong> it backs your line that AI amplifies creatives: the gap isn't spotting AI, it's whether there was a human idea behind it.</p>
+<p><strong>Post idea:</strong> professional post, hook "People can't spot AI ads. They still pick the human ones." Keyword INSIGHT. <strong>Why it'll work:</strong> a research-backed judgement call that agency staff and brand buyers will share, which suits the professional audience you're building before launch.</p>
+<p class="source"><em>Source: <a href="https://newspaceeconomy.ca/2026/12/11/christmas-ads-in-an-ai-age-big-brands-are-promoting-the-human-touch-to-signal-authenticity">The Conversation, via New Space Economy</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>Leaving my 2026 AI images in 2026</h3>
+<p><strong>Hook:</strong> "Leaving these in 2026."</p>
+<p><strong>Before:</strong> a typical 2026 AI portrait: waxy skin, perfect symmetry, glowing studio light, no shadow under the chin.</p>
+<p><strong>After:</strong> the same person shot as a real phone photo: skin texture, slightly uneven light from a window, a stray hair, soft focus fall-off.</p>
+<p><strong>Prompt idea:</strong> keep the face from the original, then stack "real skin texture with pores", then "single window light from the left", then "shot on a phone, natural grain".</p>
+<p><strong>Keyword:</strong> 2027</p>
+<p>Rides the "leaving my old self in 2026" New Year sound that started climbing on TikTok this week.</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Saturday 12 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-12.html</link>

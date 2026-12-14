@@ -6,7 +6,57 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sun, 13 Dec 2026 18:49:56 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 18:51:19 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Monday 14 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-14.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-14.html</guid>
+    <pubDate>Mon, 14 Dec 2026 19:00:00 +0000</pubDate>
+    <description>Kling 4.5 Preview turns one image and a story outline into 45 seconds of shots, the sculpt-your-own-statue format as a &quot;make it real&quot; fix, the backlash creators are getting for AI-tool ads, and upscaling old Christmas photos without changing a face.</description>
+    <content:encoded><![CDATA[<h2>01 · TOOLS</h2>
+<p class="kicker"><em>New capabilities worth a post</em></p>
+
+<h3>Kling 4.5 Preview: one image, a story outline, 45 seconds</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Kling launched 4.5 Preview today. One generation now runs up to 45 seconds (4.0 stopped at 30), it starts from text or an image, and Picsart says it splits a written story outline into separate shots inside the one clip. A 480p draft comes first, then the 1080p render. Pricing isn't official yet, and Picsart's own rollout is still "coming soon".</p>
+<p><strong>Why it matters to you:</strong> a single hero shot can now become a short multi-shot sequence instead of one five-second move.</p>
+<p><strong>Post idea:</strong> before/after reel, your still product hero shot, then the 45-second Kling sequence built from it with a three-line shot list on screen, hook "One image. Three shots. No edit." Keyword SHOTS. <strong>Why it'll work:</strong> it's your hero-shot animation format stretched into something that looks like a finished ad, and the shot list on screen shows the direction is yours, not the tool's.</p>
+<p class="source"><em>Sources: <a href="https://dev.to/paullovelace/kling-45-preview-is-live-45-second-ai-video-with-a-cheap-draft-mode-dc1">Dev.to, Paul Lovelace</a>; <a href="https://picsart.com/blog/meet-kling-4-5-preview/">Picsart</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>Sculpt your own statue</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>A new image-to-video format posted on 11 December shows a sculptor carving a statue of the person in the photo; one tracker logs about 220,000 views on the original. Treat that count as the tracker's claim.</p>
+<p><strong>Why it matters to you:</strong> most versions look like clean renders, with no dust, no chisel marks and hands that never touch the stone.</p>
+<p><strong>Post idea:</strong> before/after reel, the glossy template version next to yours with workshop light, marble dust in the air, tool marks and the sculptor's hands making contact, hook "Your statue looks AI because nobody's actually carving it." Keyword STATUE. <strong>Why it'll work:</strong> a "make it real" fix on a format people are making right now, and a showcase for animating a still in Seedance.</p>
+<p class="source"><em>Source: <a href="https://aitrendclub.com/trends">AI Trend Club</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>Followers are pushing back on AI-tool ads</h3>
+<p><strong>BRAND DEAL</strong></p>
+<p>CNN reports creators taking paid posts for Claude and ChatGPT are getting hostile comments, and one designer turned down a $15,000 reel for Claude. A Mintel analyst says about half of consumers think using AI is inherently wrong, and an influencer agency says many brands are moving from flat fees to affiliate deals.</p>
+<p><strong>Why it matters to you:</strong> your audience already wants AI, so you are the kind of creator these brands should target, but the shift to affiliate-only pay will reach your inbox too.</p>
+<p><strong>Do this:</strong> for your next AI-tool deal, pitch it as a before/after fix made with their tool, and ask for a flat fee with affiliate on top rather than affiliate alone.</p>
+<p class="source"><em>Sources: <a href="https://www.egyptindependent.com/can-influencers-make-people-love-ai-or-will-ai-make-people-hate-influencers/">CNN, via Egypt Independent</a>; <a href="https://qz.com/influencers-face-criticism-ai-product-ads-121226">Quartz</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The old Christmas photo, upscaled without changing a face</h3>
+<p><strong>Hook:</strong> "Your old Christmas photos aren't blurry. They're just two megapixels."</p>
+<p><strong>Before:</strong> a 2008 phone photo of a family round the tree: soft, noisy, blown-out flash, faces a few pixels wide.</p>
+<p><strong>After:</strong> the same photo sharp enough to print, with every face, expression and the harsh flash look still there.</p>
+<p><strong>Prompt idea:</strong> upscale first and keep every face and expression exactly as they are, then "restore fine detail in hair and fabric", then "keep the on-camera flash and the film-era colour; don't smooth skin".</p>
+<p><strong>Keyword:</strong> XMAS</p>
+<p>Use your own family's photo, or one you have permission to share.</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Sunday 13 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-13.html</link>
@@ -659,59 +709,6 @@
 <h2>04 · ONE THING FOR TOMORROW</h2>
 
 <p>Write the one-question email for people who don't buy, and save it as a draft for your launch.</p>
-<p class="divider">——————  end  ——————</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Nightly Digest: Monday 30 November</title>
-    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-11-30.html</link>
-    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-11-30.html</guid>
-    <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Camera-relative relighting, why preservation lists beat clever prompts, and turning your DMs into sales-page copy.</description>
-    <content:encoded><![CDATA[<h2>01 · AI × PHOTOGRAPHY</h2>
-<p class="kicker"><em>What's now possible</em></p>
-
-<h3>Preservation lists decide which model wins</h3>
-<p>A September test ran the same reference photos and prompts through Nano Banana Pro, GPT Image 2 and Midjourney V8.2 on three controlled edits: swap only the background, relight only the portrait, and change only a bottle's material while keeping its label. GPT Image 2 scored best at relighting without drifting, the two "edit" models tied on background swaps, and Midjourney struggled to leave things alone. The prompts that worked all spelled out what must not change: identity, expression, clothing, crop, background geometry.</p>
-<p><strong>Try this:</strong> add a "Preserve:" line to your next enhancement prompt that lists six things that must stay exactly as they are.</p>
-<p class="source"><em>Source: <a href="https://www.localbanana.io/blog/ai-image-editing-prompts-tested">Local Banana</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Describe light from the camera's point of view</h3>
-<p>Relighting guides are converging on one habit: name the light relative to the camera, not the room. "Soft key from camera left, shadow falling to the right, same angle and label" gives the model something it can place, whereas "warm moody lighting" leaves it guessing and it tends to redraw the product.</p>
-<p><strong>Why it matters to you:</strong> this is a teachable before/after for a carousel. Same photo, three camera-relative light setups, with the prompts shown.</p>
-<p class="source"><em>Source: <a href="https://dreamina.capcut.com/ai-image/best-ai-photo-relighting-tools">Dreamina (CapCut) relighting guide</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Make new elements physically belong to the old photo</h3>
-<p>A useful framing for creative edits: instead of asking for a "floral background", tell the model the artwork is painted onto the existing wall, wrapped around the subject, while keeping the framing, camera position and contact shadows. Describing how the new element physically relates to the scene keeps the original photograph intact and makes the edit read as real.</p>
-<p><strong>Try this:</strong> take one brand shot and write the edit as "the existing surface becomes…" rather than "add a…".</p>
-<p class="source"><em>Source: <a href="https://novarixstudio.substack.com/p/ai-image-editing-prompts-existing-image">Novarix Studio</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>02 · CREATOR BUSINESS</h2>
-<p class="kicker"><em>Selling and trust</em></p>
-
-<h3>Scripts cost trust, and so does AI-sounding copy</h3>
-<p>A June poll of just over 1,000 US adults for Modash's Creator Trust Report found that around a third lose trust when a creator reads from a script or falls back on marketing talking points. A separate November round-up of creator mistakes made the same point about letting AI write your voice: people follow a person, and generic output wears that down quickly.</p>
-<p><strong>Try this:</strong> record your next launch-related story in one unscripted take, and keep AI for structure, not for the words.</p>
-<p class="source"><em>Sources: <a href="https://www.talentresources.com/post/influencer-marketing-for-product-launches">Talent Resources, citing Modash</a>; <a href="https://blog.mean.ceo/creator-economy-news-november-2026/">Mean CEO, Creator Economy News November 2026</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Your DMs are your sales page</h3>
-<p>Several launch guides recommend validating a product by collecting your audience's exact words: the phrases in DMs, comments and replies, and what people save or try to work out themselves. Those phrases then become the headline and bullet points of the sales page, so it sounds like your followers' problem rather than your pitch.</p>
-<p><strong>Try this:</strong> screenshot ten DMs asking how you got a particular result, and highlight the phrases that repeat.</p>
-<p class="source"><em>Source: <a href="https://taap.bio/blog/digital-product-launch">Taap.bio, 2026 digital product launch guide</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
-
-<h3>Your brand system, reusable in any chat</h3>
-<p>Claude can now turn an idea into a prototype, deck or one-pager inside an ordinary chat, in Claude Code or on mobile, rather than only in a separate design tool. Design systems are stored as artifacts that any conversation can use, so a brand set up once (colours, type, components) applies to everything you make afterwards.</p>
-<p><strong>Why it matters to you:</strong> set up your Instagram brand and one agency client's brand once, and every quick one-pager or pitch visual starts on-brand.</p>
-<p class="source"><em>Source: <a href="https://blog.mean.ceo/claude-design-news-november-2026/">Mean CEO, Claude Design News November 2026</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>A brief template Claude can follow</h3>
-<p>Agencies getting consistent results from Claude tend to standardise the creative brief first (audience, offer, constraints, references) so Claude drafts against the same structure every time, with a person reviewing before anything ships. The value is less about speed and more about every account getting the same quality of intake.</p>
-<p><strong>Try this:</strong> paste your agency's current brief template into Claude and ask it to turn it into a reusable skill your team can call.</p>
-<p class="source"><em>Source: <a href="https://coworkconsultant.com/blog/claude-cowork-for-marketing-agencies/">Cowork Consultant, Claude for marketing agencies</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>04 · ONE THING FOR TOMORROW</h2>
-
-<p>Write a "Preserve:" line for the photo you're working on next, and see whether the edit stays truer to the original.</p>
 <p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
 </channel>

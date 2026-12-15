@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightly Digest: Tuesday 15 December</title>
+<link rel="alternate" type="application/rss+xml" title="Nightly Digest" href="https://itsmrpickard.github.io/nightly-digest/feed.xml">
+<meta name="color-scheme" content="light dark">
+<script>
+/* Pick the theme before the page paints, so there's no white flash in bed.
+   A saved choice wins; otherwise follow the phone's own light/dark setting. */
+(function(){
+  var t=null;
+  try{t=localStorage.getItem("theme");}catch(e){}
+  if(t!=="light"&&t!=="dark"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}
+  document.documentElement.setAttribute("data-theme",t);
+})();
+</script>
+<style>
+:root{--bg:#fff;--text:#111;--muted:#555;--rule:#888;--btn:#f1f1f1}
+[data-theme="dark"]{--bg:#141210;--text:#d9d1c3;--muted:#958c7e;--rule:#6f675c;--btn:#24211d}
+html{background:var(--bg)}
+body{max-width:38rem;margin:2rem auto;padding:0 1rem;font:18px/1.6 Georgia,serif;color:var(--text);background:var(--bg)}
+h1{font-size:1.6rem;line-height:1.25;padding-right:3rem} h2{font-size:1.05rem;letter-spacing:.06em;margin:.5rem 0 0}
+.kicker{margin:.1rem 0 1.2rem;color:var(--muted)}
+.divider{text-align:center;color:var(--rule);margin:2.2rem 0 1.4rem;white-space:nowrap}
+.divider.small{margin:1.6rem 0 1rem}
+.source{font-size:.85rem;color:var(--muted)}
+.meta{color:var(--muted);font-size:.9rem} a{color:var(--text)}
+#theme-toggle{position:fixed;top:.75rem;right:.75rem;width:2.6rem;height:2.6rem;border:0;border-radius:50%;
+  background:var(--btn);color:var(--text);font-size:1.15rem;line-height:1;cursor:pointer;opacity:.85}
+</style>
+</head>
+<body>
+<button id="theme-toggle" type="button" aria-label="Switch to dark mode"></button>
+<article>
+<h1>Nightly Digest: Tuesday 15 December</h1>
+<p class="meta">Tuesday 15 December 2026</p>
+<h2>01 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>"Gifted" and "affiliate" aren't an ad label</h3>
+<p><strong>RULES</strong></p>
+<p>CORQ's annual UK creator report, covered on 14 December, found that about a quarter of paid Instagram posts (25.7%) used wording the ASA doesn't treat as a clear ad label, such as "gifted", "PR", "affiliate" or "collaboration", or tucked the label below the "more" cut. The article also notes that the October edition of the ASA and CMA influencer guide says the CMA can now fine directly under the DMCC Act.</p>
+<p><strong>Why it matters to you:</strong> AI-tool brands are moving creators towards affiliate pay, and an affiliate link is still an ad, so the caption has to say so plainly.</p>
+<p><strong>Do this:</strong> put "Ad" in the first line of every paid caption, before the "more" cut, including affiliate-only and free-access deals, and add that wording to your brand-deal brief template.</p>
+<p class="source"><em>Source: <a href="https://www.influencermarketingnews.co.uk/uk-influencer-ad-labels-corq-asa/">Influencer Marketing News</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>People mark brands down for ads that look AI</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>A Sprout Social survey of 2,287 social media users in the US, UK and Australia, run in November and published on 11 December, found 61% often see ads they believe were made with AI. Asked how such an ad affects their view of the brand, 40% said worse and 21% said better. The survey measured what people believed, not how the ads were actually made.</p>
+<p><strong>Why it matters to you:</strong> the penalty falls on ads that look AI, which is exactly the problem your method solves for clients.</p>
+<p><strong>Post idea:</strong> professional post, an AI ad with the giveaways circled next to the fixed version, hook "Four in ten people think less of a brand when an ad looks AI. 'Looks' is the important word." Keyword CHECKLIST, sending your pre-send checklist. <strong>Why it'll work:</strong> a stat-led judgement call that agency staff and brand buyers will share, and it frames realism as commercial risk rather than taste.</p>
+<p class="source"><em>Source: <a href="https://www.chiefmarketer.com/ai-is-changing-social-media-marketing-are-consumers-ready/">Chief Marketer</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The product under the tree that actually touches the floor</h3>
+<p><strong>Hook:</strong> "Your product isn't under the tree. It's floating in front of it."</p>
+<p><strong>Before:</strong> a product dropped into a Christmas living room: no contact shadow, light coming from the wrong side, and none of the tree's warm glow on its surface.</p>
+<p><strong>After:</strong> the same product sitting on the rug, with a soft contact shadow where it meets the floor, warm fairy-light reflections on the packaging, and the same colour temperature as the room.</p>
+<p><strong>Prompt idea:</strong> product first with its keep-list (shape, label, colours unchanged), then the room, then "contact shadow where it meets the rug, warm reflections from the tree lights, light falling from the tree side".</p>
+<p><strong>Keyword:</strong> SHADOW</p>
+<p class="divider">——————  end  ——————</p>
+</article>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById("theme-toggle");
+  function paint(){
+    var dark=root.getAttribute("data-theme")==="dark";
+    btn.textContent=dark?"☀":"☾";
+    btn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+  }
+  btn.addEventListener("click",function(){
+    var next=root.getAttribute("data-theme")==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>

@@ -6,7 +6,40 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Mon, 14 Dec 2026 18:51:19 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 18:58:32 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Tuesday 15 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-15.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-15.html</guid>
+    <pubDate>Tue, 15 Dec 2026 18:58:00 +0000</pubDate>
+    <description>A quiet night for tool news, so a short one: why &quot;gifted&quot; and &quot;affiliate&quot; don&#x27;t count as an ad label in the UK, a survey showing people mark brands down for ads that look AI, and a product under the tree that actually touches the floor.</description>
+    <content:encoded><![CDATA[<h2>01 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>"Gifted" and "affiliate" aren't an ad label</h3>
+<p><strong>RULES</strong></p>
+<p>CORQ's annual UK creator report, covered on 14 December, found that about a quarter of paid Instagram posts (25.7%) used wording the ASA doesn't treat as a clear ad label, such as "gifted", "PR", "affiliate" or "collaboration", or tucked the label below the "more" cut. The article also notes that the October edition of the ASA and CMA influencer guide says the CMA can now fine directly under the DMCC Act.</p>
+<p><strong>Why it matters to you:</strong> AI-tool brands are moving creators towards affiliate pay, and an affiliate link is still an ad, so the caption has to say so plainly.</p>
+<p><strong>Do this:</strong> put "Ad" in the first line of every paid caption, before the "more" cut, including affiliate-only and free-access deals, and add that wording to your brand-deal brief template.</p>
+<p class="source"><em>Source: <a href="https://www.influencermarketingnews.co.uk/uk-influencer-ad-labels-corq-asa/">Influencer Marketing News</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>People mark brands down for ads that look AI</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>A Sprout Social survey of 2,287 social media users in the US, UK and Australia, run in November and published on 11 December, found 61% often see ads they believe were made with AI. Asked how such an ad affects their view of the brand, 40% said worse and 21% said better. The survey measured what people believed, not how the ads were actually made.</p>
+<p><strong>Why it matters to you:</strong> the penalty falls on ads that look AI, which is exactly the problem your method solves for clients.</p>
+<p><strong>Post idea:</strong> professional post, an AI ad with the giveaways circled next to the fixed version, hook "Four in ten people think less of a brand when an ad looks AI. 'Looks' is the important word." Keyword CHECKLIST, sending your pre-send checklist. <strong>Why it'll work:</strong> a stat-led judgement call that agency staff and brand buyers will share, and it frames realism as commercial risk rather than taste.</p>
+<p class="source"><em>Source: <a href="https://www.chiefmarketer.com/ai-is-changing-social-media-marketing-are-consumers-ready/">Chief Marketer</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The product under the tree that actually touches the floor</h3>
+<p><strong>Hook:</strong> "Your product isn't under the tree. It's floating in front of it."</p>
+<p><strong>Before:</strong> a product dropped into a Christmas living room: no contact shadow, light coming from the wrong side, and none of the tree's warm glow on its surface.</p>
+<p><strong>After:</strong> the same product sitting on the rug, with a soft contact shadow where it meets the floor, warm fairy-light reflections on the packaging, and the same colour temperature as the room.</p>
+<p><strong>Prompt idea:</strong> product first with its keep-list (shape, label, colours unchanged), then the room, then "contact shadow where it meets the rug, warm reflections from the tree lights, light falling from the tree side".</p>
+<p><strong>Keyword:</strong> SHADOW</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Monday 14 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-14.html</link>
@@ -660,55 +693,6 @@
 <h2>04 · ONE THING FOR TOMORROW</h2>
 
 <p>Note the five questions people ask about your product, and keep them for your objections email.</p>
-<p class="divider">——————  end  ——————</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Nightly Digest: Tuesday 1 December</title>
-    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-01.html</link>
-    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-01.html</guid>
-    <pubDate>Tue, 01 Dec 2026 19:00:00 +0000</pubDate>
-    <description>Photoshop&#x27;s relighting and the New York Times, leaving room for ad copy, launching to your warmest people first, and Claude boards for launch planning.</description>
-    <content:encoded><![CDATA[<h2>01 · AI × PHOTOGRAPHY</h2>
-<p class="kicker"><em>What's now possible</em></p>
-
-<h3>Photoshop can relight a photo, but it counts as generative</h3>
-<p>Photoshop 2027 (version 28) can add up to three new light sources to a finished photo, with position, colour, brightness and diffusion all adjustable. Generative Restyle puts a typed style onto its own layer with a strength slider. The catch came this week: The New York Times told its contributing photographers not to use this version, saying some functions use "generative AI in ways that may not be apparent to users." These edits are recorded in the file's metadata, so a picture can be labelled as AI-edited even when the change felt like an ordinary adjustment. Partner models also cost several credits per use, and the Photography 20GB plan includes only 100 credits a month.</p>
-<p><strong>Why it matters to you:</strong> before relighting a client's product shot, check whether their brief or the platform has rules on AI-edited images, and say up front which tools you used.</p>
-<p class="source"><em>Sources: <a href="https://camerajabber.com/photography-news/the-new-york-times-tells-photographers-not-to-use-photoshop-2027-over-hidden-generative-ai/">Camera Jabber</a>; <a href="https://www.photoworkout.com/adobe-max-2026-photographers/">PhotoWorkout</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Plan the copy space inside the edit</h3>
-<p>In a same-prompt test of Nano Banana 2.1 and GPT Image 2.5, the product-shot prompt asked for empty space on the right third of the frame for ad copy, and Nano Banana followed it more closely. Both models spelled on-image text correctly when the exact words were inside quotation marks. Small details such as bottle caps were the first things to drift. These were single runs by a platform that sells both models, so treat them as tendencies rather than a verdict.</p>
-<p><strong>Try this:</strong> when you next restage a brand photo, say where the headline will sit ("clear space across the top third") so the image arrives ready for a carousel or an ad.</p>
-<p class="source"><em>Source: <a href="https://fuser.studio/articles/nano-banana-vs-gpt-image">Fuser</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>02 · CREATOR BUSINESS</h2>
-<p class="kicker"><em>Selling and trust</em></p>
-
-<h3>Launch to your warmest people first</h3>
-<p>Stan's guide to Black Friday for creators highlights writer Kieran Drew, who opened his sale only to existing buyers as a soft launch. By his own figures, 11.5% of past customers bought and the sales page converted at 17.4%. People who already trust you buy sooner, and their purchases give you early testimonials and a calmer public launch.</p>
-<p><strong>Try this:</strong> plan a 48-hour early-access window for your email list or waitlist before you announce the product on Instagram.</p>
-<p class="source"><em>Source: <a href="https://stan.store/blog/black-friday-for-creators/">Stan</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>After a launch, ask the people who didn't buy</h3>
-<p>Cyber Monday was yesterday, and launch guides agree the quiet follow-up matters as much as the offer. Thank buyers and ask for a short testimonial while the purchase is fresh. Then ask a few people who looked but didn't buy what held them back. Their answers are often the most useful market research you'll get, and they tell you what to fix on the sales page.</p>
-<p><strong>Try this:</strong> draft a one-question email for non-buyers now ("What would have made this a yes?") so it's ready for your own launch.</p>
-<p class="source"><em>Sources: <a href="https://stan.store/blog/black-friday-for-creators/">Stan</a>; <a href="https://www.trykarat.com/post/the-launch-strategy-that-made-me-8k-in-3-days">Karat</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
-
-<h3>Turn a messy launch plan into a board and a budget</h3>
-<p>Claude has two new beta workspaces on paid plans. Whiteboards turns a rambling plan into a shared board with timelines, owners and dates that people can edit together, and a finished board can become a document or a slide deck. Sheets builds working spreadsheets from a prompt, with formulas, tabs and drop-downs, and exports to Excel or CSV. Anthropic calls the spreadsheet side basic, so heavy modelling still belongs in Excel.</p>
-<p><strong>Try this:</strong> dictate everything in your head about the product launch, ask for a board with dates, then a simple sheet for price, expected sales and costs. Check the totals are formulas, not typed-in numbers.</p>
-<p class="source"><em>Sources: <a href="https://betanews.com/article/claude-meetings-whiteboards-sheets-anthropic/">BetaNews</a>; <a href="https://dongiannatti.substack.com/p/ai-for-creatives-week-of-november-5b4">Don Giannatti, AI for Creatives</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Bring Claude into the internal briefing call</h3>
-<p>Claude Meetings (beta, Team and Enterprise, Google Meet only for now) lets you invite Claude into a call to start a document or whiteboard while you talk, and the team can edit it during the call. Afterwards it creates a page with notes, actions, the transcript and anything it made. Documents and boards made in calls are free until 10 February 2027. By default Claude leaves when an outside guest joins, so it suits internal sessions rather than client calls.</p>
-<p><strong>Why it matters to you:</strong> a creative kick-off with your team can end with a draft brief everyone has already shaped, instead of notes someone types up later.</p>
-<p class="source"><em>Source: <a href="https://venturebeat.com/technology/anthropic-brings-claude-into-google-meet-to-draft-documents-and-whiteboards-during-your-meetings">VentureBeat</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>04 · ONE THING FOR TOMORROW</h2>
-
-<p>Write the one-question email for people who don't buy, and save it as a draft for your launch.</p>
 <p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
 </channel>

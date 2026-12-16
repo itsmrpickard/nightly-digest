@@ -6,7 +6,57 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 15 Dec 2026 18:58:32 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 18:58:12 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Wednesday 16 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-16.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-16.html</guid>
+    <pubDate>Wed, 16 Dec 2026 18:57:00 +0000</pubDate>
+    <description>A quiet night for model news, so a short one: exact counts that stop a product shot filling up with clutter, timestamped shot lists for Kling 4.5, a newly funded AI video studio worth pitching, CMOs spending more on checking AI than making it, and a winter portrait that feels cold.</description>
+    <content:encoded><![CDATA[<h2>01 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>Say how many, not just what</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>A Nano Banana 3 prompt guide from Pixel Dojo, posted on 14 December, says vague nouns invite the model to fill the frame. Its example swaps "a serum bottle with water drops and mint" for a frosted bottle with exactly three droplets on the glass and one sprig of mint beside it. It's a tool seller's guide with no test numbers, so check it yourself.</p>
+<p><strong>Why it matters to you:</strong> too many props and too many droplets is the clutter that makes a product shot read as AI, and clients ask for "less" all the time.</p>
+<p><strong>Post idea:</strong> before/after reel, a serum shot dripping with forty droplets and a mint bush next to the same shot with three droplets and one sprig, hook "Your client didn't ask for 40 water droplets." Keyword COUNT. <strong>Why it'll work:</strong> one prompt line doing visible work on a product shot, framed as a client amend.</p>
+<p class="source"><em>Source: <a href="https://dev.to/brianlovett/nano-banana-3-prompts-exact-counts-edits-with-a-keep-clause-and-8k-3pb3">Pixel Dojo, via DEV</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Write Kling 4.5 prompts as a timed shot list</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>An analysis of 553 Kling 4.5 Preview clips posted on X in the 48 hours to 15 December found the more polished ones were often written as timed shots, such as "Shot 1 [0-5s]", each with its own lens, camera move and sound. About 30% started from a single frame or a first and last frame. It comes from an API reseller and measures no quality, so it's a pattern, not proof.</p>
+<p><strong>Why it matters to you:</strong> it's directing rather than describing, which is your whole pitch.</p>
+<p><strong>Do this:</strong> rerun one of your hero-shot animations twice from the same frame, once as a paragraph and once as a three-shot timed list, and keep the pair for your video section.</p>
+<p class="source"><em>Source: <a href="https://dev.to/super_lewis/we-analyzed-553-kling-45-preview-videos-from-x-116-verbatim-prompts-7-production-patterns--3gh2">Super Lewis, via DEV</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>A freshly funded AI video studio</h3>
+<p><strong>BRAND DEAL</strong></p>
+<p>Lumier, a Y Combinator-backed AI video studio, announced a $4.6 million seed round on 14 December. An agent plans the shots, generates the video and adds music, narration and captions, but each part sits on its own timeline track that you can change by chat or by hand. New accounts get unlimited Nano Banana 3 images for a limited time. This is the company's own press release.</p>
+<p><strong>Why it matters to you:</strong> a new seed round usually means a creator budget soon, and an editable timeline suits your before/after format.</p>
+<p><strong>Do this:</strong> try the free tier on one hero shot, then send a short pitch built around a before/after made in their editor.</p>
+<p class="source"><em>Source: <a href="https://www.einpresswire.com/article/962371532/lumier-raises-4-6-million-and-launches-ai-video-studio-with-editable-layers">Lumier, via EIN Presswire</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>CMOs are spending on checking AI, not just making it</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Serviceplan's CMO Barometer, published on 14 December, surveyed 655 marketing decision-makers in 16 European and Middle Eastern countries. It found 38 cents of every euro spent on AI goes on governance, and 77% see a direct link between brand trust and AI.</p>
+<p><strong>Why it matters to you:</strong> the buyer you're courting cares about sign-off as much as the image, which is the gap your method fills.</p>
+<p><strong>Post idea:</strong> professional post, hook "Nearly 40% of brand AI budgets now go on checking the work." Then your pre-send checks, one per slide. Keyword SIGNOFF. <strong>Why it'll work:</strong> a stat-led, client-proof post for agency staff and brand buyers, the audience you want before launch.</p>
+<p class="source"><em>Source: <a href="https://www.globenewswire.com/news-release/2026/12/14/3420787/0/en/from-ai-hype-to-reality-international-cmos-face-the-hard-part-of-transformation.html">Serviceplan, via GlobeNewswire</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The winter portrait that actually feels cold</h3>
+<p><strong>Hook:</strong> "It's snowing in your AI photo. Nobody in it looks cold."</p>
+<p><strong>Before:</strong> a winter portrait with flawless, even skin, snowflakes like stickers on the lens, warm studio light and not a hair out of place.</p>
+<p><strong>After:</strong> the same face with flushed cheeks and nose, visible breath, hair caught by the wind, flat overcast light, and soft out-of-focus snow in front of the lens.</p>
+<p><strong>Prompt idea:</strong> lock the face first, then stack "flushed cheeks and nose from the cold, visible breath", then "flat grey overcast daylight, wind in the hair", then "out-of-focus snowflakes close to the lens, phone photo".</p>
+<p><strong>Keyword:</strong> FROST</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Tuesday 15 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-15.html</link>
@@ -644,55 +694,6 @@
 <h2>04 · ONE THING FOR TOMORROW</h2>
 
 <p>Next time you make two changes to a photo, do both from the original and compare the faces and labels side by side.</p>
-<p class="divider">——————  end  ——————</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Nightly Digest: Wednesday 2 December</title>
-    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-02.html</link>
-    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-02.html</guid>
-    <pubDate>Wed, 02 Dec 2026 18:49:00 +0000</pubDate>
-    <description>Where GPT Image 2.6 quietly rewrites your photos, checking colour drift with Lightroom&#x27;s vectorscope, honest pre-launch proof, and Claude projects that split a launch into parallel threads.</description>
-    <content:encoded><![CDATA[<h2>01 · AI × PHOTOGRAPHY</h2>
-<p class="kicker"><em>What's now possible</em></p>
-
-<h3>GPT Image 2.6 keeps faces but invents the small print</h3>
-<p>PhotoWorkout ran real photos through OpenAI's new Images 2.6 (Sunburst, top quality). Background swaps kept faces and identity intact, and a golden-hour relight was the most faithful edit. The trouble was everything the prompt didn't spell out: handwriting the model was told to leave alone came back with different words, invented brand names appeared in the background, and skin came back a little smoother and warmer. The tester's summary: "Text you specify is reliable, text the model fills in is not." Through ChatGPT, outputs came back at roughly 1.6 megapixels, fine for Instagram but too small for print.</p>
-<p><strong>Try this:</strong> after your next AI enhancement, zoom to 100% on every label, sign and scrap of handwriting before you post, and keep the original for anything going to print.</p>
-<p class="source"><em>Source: <a href="https://www.photoworkout.com/gpt-image-26-test/">PhotoWorkout</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Catch colour drift with Lightroom's new vectorscope</h3>
-<p>Lightroom Classic 16 and Lightroom desktop 10 now include a vectorscope with a skin-tone line, and it works inside masks too. It shows where the colours in a photo actually sit, so a warm shift or an off-brand colour shows up as a shape you can see, not a feeling. The same release adds AI depth masks for photos that have no depth data, useful for separating a product from its background without hand-painting. Classic users right-click the histogram to switch it on.</p>
-<p><strong>Why it matters to you:</strong> since AI edits tend to warm skin slightly, comparing the vectorscope of the original and the edit is a quick, repeatable check, and a nice "how I keep AI edits honest" post.</p>
-<p class="source"><em>Sources: <a href="https://www.newsshooter.com/2026/11/10/adobe-releases-lightroom-classic-16-0-and-lightroom-10-0-glow-vectorscope-ai-depth-masks-and-tethering-on-lightroom-desktop/">Newsshooter</a>; <a href="https://www.lightroomqueen.com/whats-new-in-lightroom-2026-11/">The Lightroom Queen</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>02 · CREATOR BUSINESS</h2>
-<p class="kicker"><em>Selling and trust</em></p>
-
-<h3>Give objections their own email</h3>
-<p>Launch sequences that work tend to give each email one job: announce, tell the story, answer objections, share proof, then close with a clear deadline. The objections email, sent a few days in, is the one most creators skip. It answers the questions that stop people buying, such as "Is this too advanced for me?" or "Which apps do I need?", in plain words. LeadMyBio, which sells a list-building tool, also suggests asking engaged subscribers about their biggest struggle before launch and reusing their exact wording.</p>
-<p><strong>Try this:</strong> write down the five questions people ask most about your product. That list is your objections email.</p>
-<p class="source"><em>Source: <a href="https://leadmy.bio/blog/creator-launch-email-strategy-2026">LeadMyBio</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Proof before you have customers, without faking it</h3>
-<p>You can show trust signals before you have any buyers, as long as each one is real and clearly labelled. Examples include a handful of early users giving two-sentence reactions marked as beta feedback, a genuine waitlist count, and building-in-public screenshots. Small real numbers beat none, but stale ones look abandoned, so update a waitlist count weekly. Once the product is out, replace pre-launch figures with real ones quickly.</p>
-<p><strong>Try this:</strong> offer the product free to five followers this week in return for an honest two-sentence reaction you can quote as beta feedback.</p>
-<p class="source"><em>Source: <a href="https://shoutjar.com/guides/social-proof-before-launch">Shoutjar</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
-
-<h3>One brief, several deliverables at once</h3>
-<p>Claude's redesigned Projects (beta) replace the folder-first setup with a coordinator conversation. It splits a request into separate threads, each of which inherits the project's instructions. Anthropic's own example is a product launch split into a web page, a support FAQ and an announcement email. Cloud threads keep running after you close the laptop and can be checked from your phone. Team organisations get it switched on from 9 December unless an owner turns it off; on Enterprise, an owner has to enable it. It uses plan limits faster, and upgrading an existing project archives the original.</p>
-<p><strong>Try this:</strong> write a project's instructions as a proper brand brief (voice, audience, offer, banned phrases) so every thread starts on-brief.</p>
-<p class="source"><em>Source: <a href="https://superpowerdaily.com/posts/anthropic-brings-redesigned-claude-projects-to-team-and-enterprise-in-beta">Superpower Daily</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Chat and tasks merging on Team plans</h3>
-<p>Anthropic planned to start switching eligible Team organisations to a single chat-and-tasks experience on 1 December, and owners could postpone it. There's no longer a choice between chat and Cowork up front: when a request needs files or code, Claude carries on in a cloud environment and hands the result back for review. The separate Cowork experience is due to retire on 1 February 2027. File work uses more of each seat's allowance than a quick chat, and cloud workspaces are kept as encrypted snapshots for up to 30 days.</p>
-<p><strong>Why it matters to you:</strong> before the team starts handing it client files, check your spending limit and whether 30-day storage fits your client agreements.</p>
-<p class="source"><em>Source: <a href="https://superpowerdaily.com/posts/anthropic-sets-december-1-default-switch-to-combined-claude-chat-and-tasks-for-team-plans">Superpower Daily</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>04 · ONE THING FOR TOMORROW</h2>
-
-<p>Note the five questions people ask about your product, and keep them for your objections email.</p>
 <p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
 </channel>

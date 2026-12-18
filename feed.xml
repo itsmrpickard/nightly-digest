@@ -6,7 +6,57 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Thu, 17 Dec 2026 18:57:48 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 18:51:07 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Friday 18 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-18.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-18.html</guid>
+    <pubDate>Fri, 18 Dec 2026 18:55:00 +0000</pubDate>
+    <description>Meta&#x27;s Muse Video 2 lands in Instagram with multi-clip stories and ten-image references, OpenAI teases a new image model, the Elf Kingdom row as a lesson in AI images that oversell, a creator platform paying per view, and a Christmas-lights portrait that looks shot, not generated.</description>
+    <content:encoded><![CDATA[<h2>01 · TOOLS</h2>
+<p class="kicker"><em>New capabilities worth a post</em></p>
+
+<h3>Meta's Muse Video 2 and Image 2 reach Instagram</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Meta began rolling out Muse Video 2 and Muse Image 2 on 16 December. Video runs 4 to 30 seconds at 720p with synced dialogue and sound, and can stitch several clips into one longer piece while holding the same characters and lighting. The image model takes up to 10 reference images through the API. On Instagram, a Restyle option turns a photo into an animated Story, and everything made carries Meta's watermark. None of the reports say when the UK gets it.</p>
+<p><strong>Why it matters to you:</strong> image-to-video is now a button inside the app your audience posts from, so a flood of identical-looking clips is coming.</p>
+<p><strong>Post idea:</strong> before/after reel, a portrait run through Restyle as-is next to the same photo animated with your directed stack (one camera move, one light source, real skin), hook "Instagram can animate your photo now. Here's why it'll look like everyone else's." Keyword MOTION. <strong>Why it'll work:</strong> a "make it real" fix on a feature people will be trying this week, and it shows direction beats the default button.</p>
+<p class="source"><em>Sources: <a href="https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/">Engadget</a>; <a href="https://www.neowin.net/news/meta-launches-muse-image-2-and-muse-video-2-beating-google-in-ai-video-benchmarks/">Neowin</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>OpenAI hints at a new image model</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>On 17 December OpenAI's X account reposted a teaser image that closely resembles the one it shared before GPT Image 2 launched. Nothing is confirmed: no name, date or specs. "GPT Image 3" is speculation.</p>
+<p><strong>Why it matters to you:</strong> if it lands before Christmas, the first credible realism tests will get the reach.</p>
+<p><strong>Do this:</strong> pick three "before" images now (a plastic-skin portrait, a warped label, a soft low-res shot) so you can run the new model on day one and post within hours.</p>
+<p class="source"><em>Source: <a href="https://cryptobriefing.com/openai-hints-new-chatgpt-image-model/">Crypto Briefing</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>Elf Kingdom: when AI images promise too much</h3>
+<p><strong>RULES</strong></p>
+<p>A Warwickshire Christmas attraction sold £40 tickets using AI-enhanced images of a steam train and lit woodland; visitors found a static carriage with screens. By 16 December some bookings were being moved or cancelled, the operator had said it would stop working with influencers, and visitors were calling for AI adverts to be banned. The ASA has no AI-specific rule, but an AI image counts as a visual claim and can't mislead.</p>
+<p><strong>Why it matters to you:</strong> this is the clearest UK example yet of the difference between AI that sells an idea and AI that misrepresents a product.</p>
+<p><strong>Post idea:</strong> professional post, hook "The AI image wasn't the problem. Promising a train that doesn't move was." Then the one question you ask before any AI visual ships. Keyword HONEST. <strong>Why it'll work:</strong> a client-proof judgement call on a story people already know, and it positions you as the person who keeps AI work safe to run.</p>
+<p class="source"><em>Sources: <a href="https://www.ladbible.com/news/uk-news/ai-adverts-uk-elf-kingdom-christmas-586141-20261216">LADbible</a>; <a href="https://www.yahoo.com/news/articles/misleading-christmas-event-upsets-families-071034936.html">BBC, via Yahoo</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>A creator platform that pays by the view</h3>
+<p><strong>BRAND DEAL</strong></p>
+<p>Launchpoint raised a $45M Series A on 16 December. Brands prepay a fixed cost per thousand views and its software matches creators, checks each video against the brief and pays out. Higgsfield is a client and ran more than 700 creators through it.</p>
+<p><strong>Why it matters to you:</strong> AI-tool brands are buying reach by the view, and the best clips get reused as paid ads.</p>
+<p><strong>Do this:</strong> for any per-view offer, ask whether your clip can run as a paid ad and for how long, and price that usage separately.</p>
+<p class="source"><em>Source: <a href="https://www.netinfluencer.com/launchpoint-raises-45m-usd-to-sell-creator-videos-by-the-view/">Net Influencer</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The Christmas-lights portrait that looks shot, not generated</h3>
+<p><strong>Hook:</strong> "Black and white, one string of lights, and it still looks AI. Here's why."</p>
+<p><strong>Before:</strong> the trending black-and-white portrait holding coloured bulbs: waxy skin, every bulb glowing evenly, no light falling on the face or hands.</p>
+<p><strong>After:</strong> the same pose with the bulbs casting coloured spill on the fingers and chin, a couple of bulbs dimmer than the rest, real knit texture, and grain.</p>
+<p><strong>Prompt idea:</strong> lock the face first, then "black-and-white portrait, only the bulbs in colour", then "coloured light spilling onto the hands and jaw, uneven bulb brightness", then "film grain, slight softness".</p>
+<p><strong>Keyword:</strong> BULBS</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Thursday 17 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-17.html</link>
@@ -649,51 +699,6 @@
 <h2>04 · ONE THING FOR TOMORROW</h2>
 
 <p>Write the three-sentence last-call email for your launch and save it as a draft.</p>
-<p class="divider">——————  end  ——————</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Nightly Digest: Friday 4 December</title>
-    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-04.html</link>
-    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-04.html</guid>
-    <pubDate>Fri, 04 Dec 2026 18:49:00 +0000</pubDate>
-    <description>FLUX 3.1&#x27;s masked edits at 4K, camera words instead of &quot;8k, raw photo&quot;, buying your own product before launch, keeping buyers out of launch emails, and moving your Claude Design work before 14 December.</description>
-    <content:encoded><![CDATA[<h2>01 · AI × PHOTOGRAPHY</h2>
-<p class="kicker"><em>What's now possible</em></p>
-
-<h3>Masked edits at 4K with FLUX 3.1</h3>
-<p>Black Forest Labs released FLUX 3.1 Image yesterday. For editing, you can paint a mask or draw up to 32 boxes and describe the change, and pixels outside the mask are meant to stay as they were. You can give it up to ten reference images to keep a person, product or outfit consistent, recolour with exact hex codes, and replace or translate text while matching the existing lettering. Output goes up to about 16 megapixels. Fast mode costs $0.015 per megapixel and quality mode twice that. It's available in BFL's own Image Studio and through its API, and the claims about consistency and texture are the company's own for now.</p>
-<p><strong>Try this:</strong> mask just the label area of a product shot, ask for the brand's exact hex colour, then compare everything outside the mask with the original at 100%.</p>
-<p class="source"><em>Sources: <a href="https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/">Unite.AI</a>; <a href="https://gigazine.net/gsc_news/en/20261204-flux-3-1-image/">GIGAZINE</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Swap "8k, raw photo" for camera words</h3>
-<p>A developer ran 108 face-preserving edits through GPT Image, Nano Banana 2 and Seedream, half on clean portraits and half on harder shots such as side profiles, caps and dim light. Every model kept faces recognisable on the clean set, but face-matching scores missed over-editing: Nano Banana 2 scored best on faces yet often removed caps, changed posture or recropped full-body shots. The most useful finding was about skin. Adding "8k, raw photo, photorealistic" pushed portraits towards airbrushed CGI with a coloured rim glow. Describing the photograph instead (35mm, unretouched, visible pores, flyaway hairs, film grain, window daylight) kept skin texture more natural. It's one person's test and they sell their own editing app, so treat it as a lead.</p>
-<p><strong>Try this:</strong> run the same portrait twice, once with "8k, photorealistic" and once with a short list of documentary camera words, and post the pair side by side.</p>
-<p class="source"><em>Source: <a href="https://dev.to/xuchuan_yang_0aea3675e70e/i-benchmarked-108-face-preserving-photo-edits-across-gpt-image-gemini-nano-banana-seedream--41f5">DEV Community, xuchuan yang</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>02 · CREATOR BUSINESS</h2>
-<p class="kicker"><em>Selling and trust</em></p>
-
-<h3>Buy your own product a week before launch</h3>
-<p>Framekit's 14-day launch plan starts from a fixed opening date and counts backwards. Its most practical step is to put the sales page up unlisted, then buy your own product with a real card about a week before launch, to check the payment, the confirmation email and the download all work. It also points out that a first payout from Stripe can take a week or two to arrive, which matters if you've planned spending around launch money. Framekit sells a store builder and says so in the article.</p>
-<p><strong>Try this:</strong> pick your launch date now, write it down, and put "test purchase" in the diary seven days before it.</p>
-<p class="source"><em>Source: <a href="https://framekit.ai/blog/how-to-launch-a-digital-product-2026">Framekit</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Keep buyers out of the launch emails</h3>
-<p>A Gumroad-focused research page, updated yesterday, splits a list into three groups: new subscribers, engaged readers who haven't bought, and buyers. Buyers shouldn't keep getting "last chance" emails for something they own; they should get a thank-you, help using it, and later the next product. In its data on about 146,000 public Gumroad products, email accounted for 42% of sales traffic, well ahead of social. Those figures are modelled from listings rather than reported by sellers, and the site sells a research subscription.</p>
-<p><strong>Try this:</strong> check that your email tool can tag buyers automatically and drop them from the launch sequence the moment they purchase.</p>
-<p class="source"><em>Source: <a href="https://insightraider.com/en/answers/how-to-use-email-marketing-to-sell-digital-products">InsightRaider</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
-
-<h3>Move your Claude Design work before 14 December</h3>
-<p>The standalone Claude Design site closes on 14 December, after which claude.ai/design redirects into Claude, where designs, decks and design systems are now artifacts. Design systems can be moved in one go from the Artifacts page with "Move team design systems". Projects move one at a time, only by their owner, and the review step lets you download a .zip copy first. Chats and comments don't come across and will be deleted some time after the closure. On Enterprise, design systems are off by default, so an owner may need to switch them on before anything can move.</p>
-<p><strong>Why it matters to you:</strong> if your brand kit or a client's lives in the old site, ten days is enough, but only if someone starts now and saves any chat notes worth keeping.</p>
-<p class="source"><em>Source: <a href="https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude">Claude Help Center</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>04 · ONE THING FOR TOMORROW</h2>
-
-<p>Open the Artifacts page in Claude and move your design systems across, or download a .zip of the one project you'd hate to lose.</p>
 <p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
 </channel>

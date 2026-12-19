@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightly Digest: Saturday 19 December</title>
+<link rel="alternate" type="application/rss+xml" title="Nightly Digest" href="https://itsmrpickard.github.io/nightly-digest/feed.xml">
+<meta name="color-scheme" content="light dark">
+<script>
+/* Pick the theme before the page paints, so there's no white flash in bed.
+   A saved choice wins; otherwise follow the phone's own light/dark setting. */
+(function(){
+  var t=null;
+  try{t=localStorage.getItem("theme");}catch(e){}
+  if(t!=="light"&&t!=="dark"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}
+  document.documentElement.setAttribute("data-theme",t);
+})();
+</script>
+<style>
+:root{--bg:#fff;--text:#111;--muted:#555;--rule:#888;--btn:#f1f1f1}
+[data-theme="dark"]{--bg:#141210;--text:#d9d1c3;--muted:#958c7e;--rule:#6f675c;--btn:#24211d}
+html{background:var(--bg)}
+body{max-width:38rem;margin:2rem auto;padding:0 1rem;font:18px/1.6 Georgia,serif;color:var(--text);background:var(--bg)}
+h1{font-size:1.6rem;line-height:1.25;padding-right:3rem} h2{font-size:1.05rem;letter-spacing:.06em;margin:.5rem 0 0}
+.kicker{margin:.1rem 0 1.2rem;color:var(--muted)}
+.divider{text-align:center;color:var(--rule);margin:2.2rem 0 1.4rem;white-space:nowrap}
+.divider.small{margin:1.6rem 0 1rem}
+.source{font-size:.85rem;color:var(--muted)}
+.meta{color:var(--muted);font-size:.9rem} a{color:var(--text)}
+#theme-toggle{position:fixed;top:.75rem;right:.75rem;width:2.6rem;height:2.6rem;border:0;border-radius:50%;
+  background:var(--btn);color:var(--text);font-size:1.15rem;line-height:1;cursor:pointer;opacity:.85}
+</style>
+</head>
+<body>
+<button id="theme-toggle" type="button" aria-label="Switch to dark mode"></button>
+<article>
+<h1>Nightly Digest: Saturday 19 December</h1>
+<p class="meta">Saturday 19 December 2026</p>
+<h2>01 · TOOLS</h2>
+<p class="kicker"><em>New capabilities worth a post</em></p>
+
+<h3>Seedance 2.6 is live on Higgsfield</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Two days after the announcement, Seedance 2.6 and the cheaper 2.6 Flash went live on Higgsfield on 18 December. You can feed the full model up to 30 images, 10 videos and 10 audio clips, each tagged in the prompt with @, and get 4 to 30 seconds with sound at up to 4K. The 480p draft mode has gone, so the cheapest test is now 720p on Flash. ByteDance's claims of better consistency and steadier fast motion are its own, with no independent tests yet.</p>
+<p><strong>Why it matters to you:</strong> for the first time you can give the model several angles of one product and a separate lighting reference, rather than hoping a single frame holds the label.</p>
+<p><strong>Post idea:</strong> before/after reel, a 2.5 clip where the label warps as the bottle turns, then a 2.6 clip built from three product angles tagged @product and one @light reference, hook "The label didn't melt this time." Keyword LABEL. <strong>Why it'll work:</strong> it's a Seedance hero-shot animation with a product-accuracy fix your professional audience will recognise from client work.</p>
+<p class="source"><em>Sources: <a href="https://higgsfield.ai/creator-hub/changelog/2026-12">Higgsfield changelog</a>; <a href="https://techjournal.org/seedance-2-6-prompts-guide">Tech Journal</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Kling 4.5 now takes six tagged references</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Higgsfield added a Reference mode to Kling 4.5 Preview on 17 December: "up to 6 images can guide a video, each mentioned in the prompt with @." Clips run 3 to 45 seconds at 1080p, with a 480p draft. Coverage pitches it at characters, props and locations; nobody has yet shown it holding a face across finished scenes.</p>
+<p><strong>Why it matters to you:</strong> it's a direct test of the consistency problem your AI influencer crowd asks about most.</p>
+<p><strong>Post idea:</strong> breakdown carousel, one character sheet, one outfit, one prop and one location tagged into a single 15-second clip, with a slide marking where the face held and where it drifted, hook "Six references. Did the face survive?" Keyword CAST6. <strong>Why it'll work:</strong> it's diagnosis, not a tool spotlight, and an honest verdict suits your client-review standard.</p>
+<p class="source"><em>Sources: <a href="https://higgsfield.ai/creator-hub/changelog/2026-12">Higgsfield changelog</a>; <a href="https://www.remio.ai/articles/higgsfield-adds-kling-4-5-reference-to-video">Remio</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>What Manychat learned paying educators</h3>
+<p><strong>BRAND DEAL</strong></p>
+<p>Manychat's partnerships lead explained this week how creators became its main growth channel: educators got free access first and were signed to promote only once they had results, and traction took six to twelve months. Last-click tracking credited creators with under 1% of sign-ups, while its "how did you hear about us" survey put them above 20%.</p>
+<p><strong>Why it matters to you:</strong> AI tool companies judging your deals on tracked clicks are undercounting you, and Manychat has said so publicly.</p>
+<p><strong>Do this:</strong> add a "how did you hear about us" question to your launch sign-up or checkout, so you have your own attribution figures to show tool partners.</p>
+<p class="source"><em>Source: <a href="https://www.netinfluencer.com/manychat-is-giving-creatorworld-the-same-runway-that-turned-creators-into-its-main-growth-channel/">Net Influencer</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>Higgsfield tests with in-house creators</h3>
+<p><strong>BRAND DEAL</strong></p>
+<p>A TechCrunch profile says Higgsfield has creative professionals working alongside its engineers, has a large in-house creator group testing before release, and earns about 60% of revenue from business customers.</p>
+<p><strong>Why it matters to you:</strong> a company that sells mainly to businesses values commercial-grade proof over reach.</p>
+<p><strong>Do this:</strong> when you next pitch an AI video company, lead with a client-standard before/after rather than view counts.</p>
+<p class="source"><em>Source: <a href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video">TechCrunch</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The Christmas dinner that looks cooked, not rendered</h3>
+<p><strong>Hook:</strong> "Your AI turkey has never been near an oven."</p>
+<p><strong>Before:</strong> a glossy, evenly bronzed turkey, identical sprouts in a perfect ring, spotless cloth, cutlery laid with ruler precision.</p>
+<p><strong>After:</strong> uneven browning with a darker wing tip, gravy skin forming in the jug, a cracker hat on the table, crumbs and a wine ring on the cloth, shot from a standing phone with the room light, not a studio.</p>
+<p><strong>Prompt idea:</strong> fix the food first ("uneven browning, crisp edges, slightly dry breast meat"), then the table mess, then "phone photo from standing height, warm ceiling light, slight motion blur on a reaching hand".</p>
+<p><strong>Keyword:</strong> DINNER</p>
+<p class="divider">——————  end  ——————</p>
+</article>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById("theme-toggle");
+  function paint(){
+    var dark=root.getAttribute("data-theme")==="dark";
+    btn.textContent=dark?"☀":"☾";
+    btn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+  }
+  btn.addEventListener("click",function(){
+    var next=root.getAttribute("data-theme")==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>

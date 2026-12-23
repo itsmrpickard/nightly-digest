@@ -6,7 +6,62 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 22 Dec 2026 18:51:39 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 18:51:42 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Wednesday 23 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-23.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-23.html</guid>
+    <pubDate>Wed, 23 Dec 2026 18:50:00 +0000</pubDate>
+    <description>Ideogram can now split a finished image into editable layers, FLUX&#x27;s video upscaler reaches 4K but only in the mode that can change faces, the London Eye&#x27;s floating pod as a &quot;this would get rejected&quot; lesson, Mosseri on why salesy posts lose reach, and a Christmas jumper that looks knitted, not printed.</description>
+    <content:encoded><![CDATA[<h2>01 · TOOLS</h2>
+<p class="kicker"><em>New capabilities worth a post</em></p>
+
+<h3>Ideogram splits a finished image into layers</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Ideogram 4.6 Layerize, announced on 22 December, takes a flat image and returns the background plus each object on its own transparent layer, filling in what the objects covered. Recognised text comes back as editable type with a matched font. It's in the Ideogram app, the API and partners such as fal and Krea. Early tests found the font match isn't always exact, so check the type.</p>
+<p><strong>Why it matters to you:</strong> a new headline or a moved product no longer means regenerating the image the client already approved.</p>
+<p><strong>Post idea:</strong> professional post, one approved AI ad taken apart into layers on screen, then the headline rewritten and the product nudged left without anything else changing, hook "The client changed the headline. I didn't regenerate." Keyword AMENDS. <strong>Why it'll work:</strong> client amends are one of your strongest professional topics.</p>
+<p class="source"><em>Sources: <a href="https://www.launchvideo.com/directory/ideogram-3">Launch Video</a>; <a href="https://ai-game.dev/blog/ideogram-4-6-layerize-game-art-layers">AI Game Dev</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>FLUX's video upscaler reaches 4K, with a catch</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Black Forest Labs released FLUX Video Upscaler V2 on 22 December: clips up to 60 seconds, the original frame rate up to 30fps, and audio kept. It has two modes. Precise stays close to the source but tops out at 3x. Creative goes up to 5x, enough to take 480p to 4K, but it invents detail and can alter faces, products and lettering.</p>
+<p><strong>Why it matters to you:</strong> choosing between the two modes is exactly the kind of judgment call you teach.</p>
+<p><strong>Post idea:</strong> before/after reel, the same low-res Seedance portrait clip upscaled both ways, paused on the face to show what Creative changed, hook "This upscaler changed her face." Keyword UPSCALE. <strong>Why it'll work:</strong> upscaling is your strongest before/after format, and "use Precise for faces and labels" turns a tool update into a fix.</p>
+<p class="source"><em>Sources: <a href="https://alphasignal.ai/news/black-forest-labs-rebuilds-flux-video-upscaler-v2-to-hit-4k-in-one-pass">AlphaSignal</a>; <a href="https://www.i-scoop.eu/flux-video-upscaler-v2/">i-SCOOP</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>The London Eye pod that floats over nothing</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>The London Eye's Christmas ad, a family in a pod above a sparkling London, drew "AI slop" accusations on X. Critics pointed to a pod hanging with no visible support and a skyline that didn't match reality. No one has confirmed whether AI was used.</p>
+<p><strong>Why it matters to you:</strong> it's a famous example of the floating-subject problem your audience fights daily.</p>
+<p><strong>Post idea:</strong> professional post in your "this would get rejected" format, circling the missing support and the shuffled skyline, then a version with the wheel's spokes and rim clearly holding the pod and landmarks where they really sit, hook "This would never get past my client review." Keyword GROUNDED. <strong>Why it'll work:</strong> a timely story about a famous brand, seen through a client-review lens.</p>
+<p class="source"><em>Source: <a href="https://www.creativebloq.com/news/even-the-london-eye-is-getting-ai-slop-allegations">Creative Bloq</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>Mosseri: no banned words, but salesy posts lose reach</h3>
+<p><strong>RULES</strong></p>
+<p>In a Threads video, Adam Mosseri said phrases like "link in bio" and "sale" don't cut reach: "We don't have a secret list of banned words." Overly promotional posts may still travel less, he said, because people are less likely to like, comment on or share them.</p>
+<p><strong>Why it matters to you:</strong> your comment-keyword freebies are safe, but as the launch gets closer, posts that read like adverts will reach fewer people.</p>
+<p><strong>Do this:</strong> write each January launch post so the fix is the content and the Studio is one closing line, then compare its shares with your usual reels.</p>
+<p class="source"><em>Source: <a href="https://www.netinfluencer.com/instagram-head-rejects-link-in-bio-reach-penalty-points-to-overly-promotional-posts/">Net Influencer</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>04 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The Christmas jumper that looks knitted, not printed</h3>
+<p><strong>Hook:</strong> "AI knitwear looks printed on."</p>
+<p><strong>Before:</strong> a festive jumper with the reindeer pattern laid flat like a sticker, no stitch texture, the motif carrying straight across folds and seams as if nothing bends.</p>
+<p><strong>After:</strong> visible knit stitches and a little fuzz catching side light, the pattern warping with the folds at the elbow and stomach, the motif broken neatly at the seams and cuffs.</p>
+<p><strong>Prompt idea:</strong> set the fabric first ("chunky wool knit, visible stitches, soft side light raking across it"), then the pattern and how it follows the folds, then the person, so the texture isn't overwritten. Make a flat-lay version for a knitwear brand.</p>
+<p><strong>Keyword:</strong> KNIT</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Tuesday 22 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-22.html</link>
@@ -640,51 +695,6 @@
 <p><strong>After:</strong> the same person caught on a phone at the party: direct flash, a hard shadow on the wall behind, shine on the forehead, tinsel catching the light</p>
 <p><strong>Prompt idea:</strong> keep the subject line as it is, then stack "phone photo, direct on-camera flash, hard shadow behind, skin shine, slight motion blur, cluttered party room" after it.</p>
 <p><strong>Keyword:</strong> FLASH</p>
-<p class="divider">——————  end  ——————</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Nightly Digest: Wednesday 9 December</title>
-    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-09.html</link>
-    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-09.html</guid>
-    <pubDate>Wed, 09 Dec 2026 18:53:00 +0000</pubDate>
-    <description>Nano Banana 3 arrives as an editing upgrade with cutouts, layers and 8K, how to edit with a mask and draft at 1K, a welcome sequence whose first email goes out at once, ready answers for buyer DMs, and a creative agent for Claude teams.</description>
-    <content:encoded><![CDATA[<h2>01 · AI × PHOTOGRAPHY</h2>
-<p class="kicker"><em>What's now possible</em></p>
-
-<h3>Nano Banana 3: cutouts, layers and 8K</h3>
-<p>Google released Nano Banana 3 on 8 December, and the headline change is what you can do after an image exists. It can lift a subject out as a transparent PNG, split a flat picture into three to six layers, export an editable SVG, accept a mask to limit where an edit lands, and match a hex colour you name. Output goes up to 8K. Kingy notes two catches: a layer's hidden background is a fresh guess rather than the real thing, and the model card warns that small type can blur at 1K. It's in the Gemini app and paid API now, with other Google and partner tools still rolling out.</p>
-<p><strong>Why it matters to you:</strong> a clean cutout and a set colour like "#186C55" in one prompt covers much of a typical brand-product edit, and it's a timely "first test" post.</p>
-<p class="source"><em>Source: <a href="https://kingy.ai/blog/nano-banana-3/">Kingy AI</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Mask it, draft small, then rerun at full size</h3>
-<p>Seeddance ran 106 paid edits on 9 December and found the new model changed fewer pixels outside the requested edit than Nano Banana 2.1 or GPT Image 2.6, and drifted least across six rounds of edits. A mask helped most: with words alone about 1.9% of pixels outside the target changed, against 0.1% with a mask. The tester's verdict was "an editing upgrade, not a picture upgrade", as GPT Image 2.6 still made the more striking images, and Fuser's same-day test found GPT Image kept faces closer. One trap: a 1K edit of a larger photo comes back at 1K.</p>
-<p><strong>Try this:</strong> draft your next client edit at 1K with a mask and a keep-list, then rerun the approved prompt once at delivery size.</p>
-<p class="source"><em>Sources: <a href="https://www.seeddance.io/blog/nano-banana-3-vs-nano-banana-2-1">Seeddance</a>; <a href="https://fuser.studio/articles/nano-banana-vs-gpt-image">Fuser</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>02 · CREATOR BUSINESS</h2>
-<p class="kicker"><em>Selling and trust</em></p>
-
-<h3>A welcome sequence that starts straight away</h3>
-<p>Sendster's guide, published on 2 December, lays out five welcome emails over about ten days: deliver what you promised immediately, tell your story a day or two later, then a useful email with no pitch, then proof, and only then the offer. It suggests keeping each email under roughly 200 words with one main button, and asking people to reply. Its bluntest line: "A day later, they have forgotten you." Sendster sells email software, but the order works with any provider.</p>
-<p><strong>Try this:</strong> check that your freebie email goes out the instant someone signs up, then write the no-pitch third email before anything else.</p>
-<p class="source"><em>Source: <a href="https://getsendster.com/blog/welcome-email-sequence">Sendster</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Ready answers for the questions buyers DM</h3>
-<p>A Mean CEO piece on social selling, published today, argues that "Unanswered buyer questions are lost revenue", and suggests a prepared set of answers for the questions people ask just before buying. It also warns that replies which feel too automated cost trust. The article is mostly written for physical-product brands, but the habit transfers neatly to a digital product.</p>
-<p><strong>Try this:</strong> list the five questions you expect about your product (what's inside, which editing app it suits, refunds, licence, how it's delivered) and write a short, human reply to each before launch.</p>
-<p class="source"><em>Source: <a href="https://blog.mean.ceo/social-commerce-trends-december-2026/">Mean CEO, Social Commerce Trends December 2026</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>03 · CLAUDE FOR CREATIVE WORK</h2>
-
-<h3>A creative agent you can buy through Claude</h3>
-<p>fal Agent arrived on the Claude Marketplace on 8 December. You describe the result you want and it picks image, video or audio models, generates and iterates, including relighting, object removal and style transfer, while keeping references and rejected takes in project memory. Unite.AI's examples include a six-pose character sheet from one photo and a product description turned into a campaign image and short video ad, with a review step for each stage. Buying is in limited preview for organisations with an Anthropic spending commitment, so it's one for the agency side rather than your own account.</p>
-<p><strong>Why it matters to you:</strong> if your agency already has an Anthropic contract, ask whoever holds it whether this could replace a few separate image and video subscriptions.</p>
-<p class="source"><em>Source: <a href="https://www.unite.ai/fal-brings-claude-powered-creative-agent-to-claude-marketplace/">Unite.AI</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>04 · ONE THING FOR TOMORROW</h2>
-
-<p>Open your email tool and check that your freebie arrives within a minute of signing up with a test address.</p>
 <p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
 </channel>

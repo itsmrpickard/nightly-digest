@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightly Digest: Sunday 27 December</title>
+<link rel="alternate" type="application/rss+xml" title="Nightly Digest" href="https://itsmrpickard.github.io/nightly-digest/feed.xml">
+<meta name="color-scheme" content="light dark">
+<script>
+/* Pick the theme before the page paints, so there's no white flash in bed.
+   A saved choice wins; otherwise follow the phone's own light/dark setting. */
+(function(){
+  var t=null;
+  try{t=localStorage.getItem("theme");}catch(e){}
+  if(t!=="light"&&t!=="dark"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}
+  document.documentElement.setAttribute("data-theme",t);
+})();
+</script>
+<style>
+:root{--bg:#fff;--text:#111;--muted:#555;--rule:#888;--btn:#f1f1f1}
+[data-theme="dark"]{--bg:#141210;--text:#d9d1c3;--muted:#958c7e;--rule:#6f675c;--btn:#24211d}
+html{background:var(--bg)}
+body{max-width:38rem;margin:2rem auto;padding:0 1rem;font:18px/1.6 Georgia,serif;color:var(--text);background:var(--bg)}
+h1{font-size:1.6rem;line-height:1.25;padding-right:3rem} h2{font-size:1.05rem;letter-spacing:.06em;margin:.5rem 0 0}
+.kicker{margin:.1rem 0 1.2rem;color:var(--muted)}
+.divider{text-align:center;color:var(--rule);margin:2.2rem 0 1.4rem;white-space:nowrap}
+.divider.small{margin:1.6rem 0 1rem}
+.source{font-size:.85rem;color:var(--muted)}
+.meta{color:var(--muted);font-size:.9rem} a{color:var(--text)}
+#theme-toggle{position:fixed;top:.75rem;right:.75rem;width:2.6rem;height:2.6rem;border:0;border-radius:50%;
+  background:var(--btn);color:var(--text);font-size:1.15rem;line-height:1;cursor:pointer;opacity:.85}
+</style>
+</head>
+<body>
+<button id="theme-toggle" type="button" aria-label="Switch to dark mode"></button>
+<article>
+<h1>Nightly Digest: Sunday 27 December</h1>
+<p class="meta">Sunday 27 December 2026</p>
+<h2>01 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>A "no slop" rulebook for Nano Banana 3</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Developer Max Woolf published a test of Nano Banana 3 on 20 December with a rules file of more than 30 AI "tells", each with a cause and a fix, appended to every prompt with thinking set to high. His top rules include that every light has a source in the scene and every person has correct anatomy. He says it gave cleaner light and better storytelling, but repeated "less slop" edits drifted towards flat, bland images. It's one person's testing, and the file is free on GitHub.</p>
+<p><strong>Why it matters to you:</strong> it's public proof of your argument that the value is diagnosis and order, not the prompt, and it shows where rules alone fall short.</p>
+<p><strong>Post idea:</strong> breakdown carousel, the same portrait prompt run plain and then with a short list of your own "tells" appended (one light source, contact shadows, real skin texture), each slide circling one change, hook "I didn't change the prompt. I changed the rules." Keyword RULES. <strong>Why it'll work:</strong> it's a breakdown carousel with a before/after inside it, and it previews how your Assistant thinks without giving it away.</p>
+<p class="source"><em>Sources: <a href="https://minimaxir.com/2026/12/nano-banana-3/">Max Woolf</a>; <a href="https://explainx.ai/blog/nano-banana-3-hands-on-no-ai-slop-prompt-rules-pricing-system-prompt-test-december-2026">explainx</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>The iPhone turns 20 on 9 January</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Practical Ecommerce lists the iPhone's 20th anniversary as a January content moment: Apple introduced it on 9 January 2007. Expect a wave of "20 years of phone photos" posts that week.</p>
+<p><strong>Why it matters to you:</strong> phone-camera looks are a Studio Drop, and the anniversary gives you a reason to show them that nobody else in AI education will think of.</p>
+<p><strong>Post idea:</strong> before/after reel, one portrait regenerated as if shot on phones across 20 years, from soft, noisy 2007 pixels and blown highlights to today's crisp night mode, ending on a too-perfect AI version marked "not a phone", hook "Twenty years of phone cameras. Only one of these is AI." Keyword PHONE. <strong>Why it'll work:</strong> it's a realism quiz in your before/after format, tied to a date people will be talking about, and it sets up your phone-camera drop ahead of the launch.</p>
+<p class="source"><em>Source: <a href="https://practicalecommerce.com/5-content-marketing-ideas-for-january-2027">Practical Ecommerce</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>Snap wants to put the viewer's face in the ad</h3>
+<p><strong>RULES</strong></p>
+<p>A Snap patent application published on 17 December describes ads in which an actor performs a scene once and a second network redraws each viewer's face onto it from a single selfie. It is only an application and may never ship; Patentlyze notes it doesn't spell out how users would opt in.</p>
+<p><strong>Why it matters to you:</strong> likeness and consent are about to matter as much as realism for anyone building AI influencers or personalised ads, and clients will ask.</p>
+<p><strong>Do this:</strong> add a short "whose face is this, and did they agree?" check to the AI influencer section of your Studio and to your pre-send checklist.</p>
+<p class="source"><em>Sources: <a href="https://www.netinfluencer.com/snap-seeks-patent-for-ai-ads-that-put-users-faces-on-actors-performances/">Net Influencer</a>; <a href="https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/">Social Media Today</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The Dry January drink that actually looks cold</h3>
+<p><strong>Hook:</strong> "AI drinks are never cold."</p>
+<p><strong>Before:</strong> a mocktail in a spotless dry glass, ice cubes like clear plastic, a straw that runs straight through the liquid, garnish perfectly symmetrical and no mark on the table.</p>
+<p><strong>After:</strong> beads of condensation with one drop running down the side, cloudy ice with cracks and trapped bubbles, the straw bending where it meets the liquid, a slightly tired mint sprig and a wet ring on the coaster.</p>
+<p><strong>Prompt idea:</strong> set the physics first ("ice-cold glass, heavy condensation, cloudy cracked ice, straw refracting at the waterline"), then the garnish and the wet ring, then the light, so the cold isn't polished away. Make a branded can version for a low-alcohol drinks brand.</p>
+<p><strong>Keyword:</strong> COLD</p>
+<p class="divider">——————  end  ——————</p>
+</article>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById("theme-toggle");
+  function paint(){
+    var dark=root.getAttribute("data-theme")==="dark";
+    btn.textContent=dark?"☀":"☾";
+    btn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+  }
+  btn.addEventListener("click",function(){
+    var next=root.getAttribute("data-theme")==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>

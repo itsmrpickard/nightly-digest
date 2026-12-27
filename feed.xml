@@ -6,7 +6,51 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sat, 26 Dec 2026 18:50:20 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 18:50:27 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Sunday 27 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-27.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-27.html</guid>
+    <pubDate>Sun, 27 Dec 2026 18:55:00 +0000</pubDate>
+    <description>Another quiet night for model news, so a short one: a published &quot;no slop&quot; rulebook for Nano Banana 3 that works like your Assistant, the iPhone turning 20 as a phone-camera post, Snap&#x27;s patent for ads wearing the viewer&#x27;s face, and a Dry January drink that actually looks cold.</description>
+    <content:encoded><![CDATA[<h2>01 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>A "no slop" rulebook for Nano Banana 3</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Developer Max Woolf published a test of Nano Banana 3 on 20 December with a rules file of more than 30 AI "tells", each with a cause and a fix, appended to every prompt with thinking set to high. His top rules include that every light has a source in the scene and every person has correct anatomy. He says it gave cleaner light and better storytelling, but repeated "less slop" edits drifted towards flat, bland images. It's one person's testing, and the file is free on GitHub.</p>
+<p><strong>Why it matters to you:</strong> it's public proof of your argument that the value is diagnosis and order, not the prompt, and it shows where rules alone fall short.</p>
+<p><strong>Post idea:</strong> breakdown carousel, the same portrait prompt run plain and then with a short list of your own "tells" appended (one light source, contact shadows, real skin texture), each slide circling one change, hook "I didn't change the prompt. I changed the rules." Keyword RULES. <strong>Why it'll work:</strong> it's a breakdown carousel with a before/after inside it, and it previews how your Assistant thinks without giving it away.</p>
+<p class="source"><em>Sources: <a href="https://minimaxir.com/2026/12/nano-banana-3/">Max Woolf</a>; <a href="https://explainx.ai/blog/nano-banana-3-hands-on-no-ai-slop-prompt-rules-pricing-system-prompt-test-december-2026">explainx</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>The iPhone turns 20 on 9 January</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Practical Ecommerce lists the iPhone's 20th anniversary as a January content moment: Apple introduced it on 9 January 2007. Expect a wave of "20 years of phone photos" posts that week.</p>
+<p><strong>Why it matters to you:</strong> phone-camera looks are a Studio Drop, and the anniversary gives you a reason to show them that nobody else in AI education will think of.</p>
+<p><strong>Post idea:</strong> before/after reel, one portrait regenerated as if shot on phones across 20 years, from soft, noisy 2007 pixels and blown highlights to today's crisp night mode, ending on a too-perfect AI version marked "not a phone", hook "Twenty years of phone cameras. Only one of these is AI." Keyword PHONE. <strong>Why it'll work:</strong> it's a realism quiz in your before/after format, tied to a date people will be talking about, and it sets up your phone-camera drop ahead of the launch.</p>
+<p class="source"><em>Source: <a href="https://practicalecommerce.com/5-content-marketing-ideas-for-january-2027">Practical Ecommerce</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>Snap wants to put the viewer's face in the ad</h3>
+<p><strong>RULES</strong></p>
+<p>A Snap patent application published on 17 December describes ads in which an actor performs a scene once and a second network redraws each viewer's face onto it from a single selfie. It is only an application and may never ship; Patentlyze notes it doesn't spell out how users would opt in.</p>
+<p><strong>Why it matters to you:</strong> likeness and consent are about to matter as much as realism for anyone building AI influencers or personalised ads, and clients will ask.</p>
+<p><strong>Do this:</strong> add a short "whose face is this, and did they agree?" check to the AI influencer section of your Studio and to your pre-send checklist.</p>
+<p class="source"><em>Sources: <a href="https://www.netinfluencer.com/snap-seeks-patent-for-ai-ads-that-put-users-faces-on-actors-performances/">Net Influencer</a>; <a href="https://www.socialmediatoday.com/news/snap-inc-patents-ai-ads-featuring-users-likenesses/886522/">Social Media Today</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The Dry January drink that actually looks cold</h3>
+<p><strong>Hook:</strong> "AI drinks are never cold."</p>
+<p><strong>Before:</strong> a mocktail in a spotless dry glass, ice cubes like clear plastic, a straw that runs straight through the liquid, garnish perfectly symmetrical and no mark on the table.</p>
+<p><strong>After:</strong> beads of condensation with one drop running down the side, cloudy ice with cracks and trapped bubbles, the straw bending where it meets the liquid, a slightly tired mint sprig and a wet ring on the coaster.</p>
+<p><strong>Prompt idea:</strong> set the physics first ("ice-cold glass, heavy condensation, cloudy cracked ice, straw refracting at the waterline"), then the garnish and the wet ring, then the light, so the cold isn't polished away. Make a branded can version for a low-alcohol drinks brand.</p>
+<p><strong>Keyword:</strong> COLD</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Saturday 26 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-26.html</link>
@@ -590,56 +634,6 @@
 <p><strong>Prompt idea:</strong> upscale first and keep every face and expression exactly as they are, then "restore fine detail in hair and fabric", then "keep the on-camera flash and the film-era colour; don't smooth skin".</p>
 <p><strong>Keyword:</strong> XMAS</p>
 <p>Use your own family's photo, or one you have permission to share.</p>
-<p class="divider">——————  end  ——————</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Nightly Digest: Sunday 13 December</title>
-    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-13.html</link>
-    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-13.html</guid>
-    <pubDate>Sun, 13 Dec 2026 19:00:00 +0000</pubDate>
-    <description>Saved custom styles in Gemini that put one look on a whole set, the moving Elf on the Shelf as an image-to-video job, why big brands are selling &quot;made by hand&quot; this Christmas, and leaving your 2026 AI images in 2026.</description>
-    <content:encoded><![CDATA[<h2>01 · TOOLS</h2>
-<p class="kicker"><em>New capabilities worth a post</em></p>
-
-<h3>One saved style for a whole set</h3>
-<p><strong>TOOL CHANGE</strong></p>
-<p>Easy to miss in Monday's Nano Banana 3 launch: the Gemini app now lets you save a look (a reference image, colours and fonts) as a named custom style, then apply it by typing its name with an @ in any prompt. Google also added 13 credited artist style packs. Neither report says how many reference images a style takes, so test that yourself.</p>
-<p><strong>Why it matters to you:</strong> mismatched sets are one of your audience's pain points, and this turns "keep the look consistent" into a single saved instruction.</p>
-<p><strong>Post idea:</strong> breakdown carousel, six product shots made with one saved @style against the same six made from prompts alone, hook "Your set doesn't match because you keep re-describing it." Keyword SET. <strong>Why it'll work:</strong> a client-proof result in your carousel format, built on a feature most people haven't found yet.</p>
-<p class="source"><em>Sources: <a href="https://androidcentral.com/apps-software/ai/goin-bananas-again-nano-banana-3-announced">Android Central</a>; <a href="https://alphasignal.ai/news/google-s-gemini-turns-artist-styles-into-reusable-visual-shortcuts">AlphaSignal</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>02 · IDEAS</h2>
-<p class="kicker"><em>Techniques and trends worth a post</em></p>
-
-<h3>The moving Elf on the Shelf</h3>
-<p><strong>CONTENT IDEA</strong></p>
-<p>Parents are turning a single photo of their Elf on the Shelf into a short "hidden camera" clip: the elf looks round, grabs a biscuit, grins at the lens and freezes back into place. It is a plain image-to-video job, and one site selling templates for it says it runs on Seedance. That site's own count puts it at a few dozen AI posts a day on TikTok; treat the numbers as its claim.</p>
-<p><strong>Why it matters to you:</strong> most versions look like clean renders, while the joke only lands if it looks like real nanny-cam footage.</p>
-<p><strong>Post idea:</strong> before/after reel, the glossy generated clip next to yours with a wide-angle lens, low-light noise, a timestamp and slightly jerky motion, hook "Your elf video looks AI because the camera's too good." Keyword ELF. <strong>Why it'll work:</strong> a "make it real" fix on a seasonal format people are making this fortnight, and a showcase for your Seedance hero-shot animation.</p>
-<p class="source"><em>Source: <a href="https://trendtemplate.com/elf-on-the-shelf-moving-ai">TrendTemplate</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>03 · BUSINESS</h2>
-<p class="kicker"><em>Products, deals and rules</em></p>
-
-<h3>Big brands are selling "made by hand" this Christmas</h3>
-<p><strong>CONTENT IDEA</strong></p>
-<p>A marketing professor at Royal Holloway notes that Prada (a hand-drawn animation), Loewe (a film painted on over 2,000 sheets of watercolour paper) and others are leaning on visible craft, while Coca-Cola runs real families in the US and its AI trucks in the UK. She cites a Syracuse and Ipsos study where most viewers couldn't tell AI ads from human-made ones, yet the human-made ones still scored higher on predicted sales and brand value.</p>
-<p><strong>Why it matters to you:</strong> it backs your line that AI amplifies creatives: the gap isn't spotting AI, it's whether there was a human idea behind it.</p>
-<p><strong>Post idea:</strong> professional post, hook "People can't spot AI ads. They still pick the human ones." Keyword INSIGHT. <strong>Why it'll work:</strong> a research-backed judgement call that agency staff and brand buyers will share, which suits the professional audience you're building before launch.</p>
-<p class="source"><em>Source: <a href="https://newspaceeconomy.ca/2026/12/11/christmas-ads-in-an-ai-age-big-brands-are-promoting-the-human-touch-to-signal-authenticity">The Conversation, via New Space Economy</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>04 · CONTENT IDEA OF THE DAY</h2>
-
-<h3>Leaving my 2026 AI images in 2026</h3>
-<p><strong>Hook:</strong> "Leaving these in 2026."</p>
-<p><strong>Before:</strong> a typical 2026 AI portrait: waxy skin, perfect symmetry, glowing studio light, no shadow under the chin.</p>
-<p><strong>After:</strong> the same person shot as a real phone photo: skin texture, slightly uneven light from a window, a stray hair, soft focus fall-off.</p>
-<p><strong>Prompt idea:</strong> keep the face from the original, then stack "real skin texture with pores", then "single window light from the left", then "shot on a phone, natural grain".</p>
-<p><strong>Keyword:</strong> 2027</p>
-<p>Rides the "leaving my old self in 2026" New Year sound that started climbing on TikTok this week.</p>
 <p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
 </channel>

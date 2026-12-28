@@ -6,7 +6,52 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Sun, 27 Dec 2026 18:50:27 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 18:50:40 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Monday 28 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-28.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-28.html</guid>
+    <pubDate>Mon, 28 Dec 2026 19:05:00 +0000</pubDate>
+    <description>No model news worth a post again, so a short one: the photo-inside-a-photo recap as an outpainting reel, 2026 as the year brands paid for AI mistakes, China pulling 301,000 videos built on invented lives, and a New Year&#x27;s Eve pour that obeys physics.</description>
+    <content:encoded><![CDATA[<h2>01 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>The photo-inside-a-photo recap</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>New Engen's weekly Instagram tracker lists a year-end recap where each photo sits inside the next and an endless zoom carries you through the year. It says the sound used for it has passed 28,000 Reels; that is the agency's own count.</p>
+<p><strong>Why it matters to you:</strong> an endless zoom is an outpainting job, and most AI versions break at the joins, where light, grain and perspective jump from frame to frame.</p>
+<p><strong>Post idea:</strong> before/after reel, a zoom through your year's best fixes where each image is outpainted to hold the last one inside it, first with visible seams and mismatched light, then with the grain, colour and light direction carried through every layer, hook "Every frame is hiding inside the next one." Keyword ZOOM. <strong>Why it'll work:</strong> it's a recap people are already making this week, done as a realism fix, and it shows off a set of your before/afters in ten seconds.</p>
+<p>Build it from the smallest image outwards: outpaint, match the light and grain to the frame inside, then outpaint again.</p>
+<p class="source"><em>Source: <a href="https://newengen.com/insights/instagram-trends/">New Engen</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>2026, the year brands paid for AI mistakes</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>Creative Bloq's year-end piece argues that AI ads went from something brands boasted about to a PR risk, citing backlash against Samsung, Colgate, Skechers and Gucci, and a Just Eat menu image that showed a "kids' margherita" as a margarita cocktail. It's an editor's reading of the year, not data, but the examples are real and easy to show.</p>
+<p><strong>Why it matters to you:</strong> every example is a review failure, not a tool failure, which is the case for your method and your pre-send checklist.</p>
+<p><strong>Post idea:</strong> professional post in your "this would get rejected" format, three checks that would have caught these (does the image show what the copy says, does anything read as obviously generated, would a customer feel misled), hook "The AI read 'margherita' and served a cocktail." Keyword REVIEW. <strong>Why it'll work:</strong> it's a client-proof post built on stories your professional audience has already seen, and it positions you as the person who catches the mistake before it ships.</p>
+<p class="source"><em>Source: <a href="https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands">Creative Bloq</a></em></p>
+<p class="divider small">·   ·   ·</p><h3>China pulls 301,000 videos built on invented lives</h3>
+<p><strong>RULES</strong></p>
+<p>China's internet regulator reported on 22 December that a two-month campaign removed more than 301,000 short videos and acted on more than 64,000 accounts using fake personas. Its lead case involved AI-made characters with invented hardship stories used to sell goods. It hasn't said how many of the videos were AI-made.</p>
+<p><strong>Why it matters to you:</strong> the line regulators are drawing isn't "no AI people", it's "no made-up life story used to sell", which is the line your AI influencer students need to know.</p>
+<p><strong>Do this:</strong> add one rule to the AI influencer section of your Studio: the character can be invented, the claims and reviews can't, and the account says plainly that it's AI.</p>
+<p class="source"><em>Source: <a href="https://ppc.land/china-removes-301-000-short-videos-built-on-invented-lives">PPC Land</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The New Year's Eve pour that obeys physics</h3>
+<p><strong>Hook:</strong> "AI can't pour a drink."</p>
+<p><strong>Before:</strong> a glass already full with bubbles frozen in place, foam like whipped cream, a pour stream that looks solid, a dry bottle and a label that bends the wrong way.</p>
+<p><strong>After:</strong> a stream twisting slightly as it lands, foam rising and collapsing at the rim, bubbles climbing in thin lines from the bottom of the glass, a little spill on the table, cold beads on the bottle and the label sitting straight.</p>
+<p><strong>Prompt idea:</strong> set the physics first ("mid-pour, foam rising and collapsing at the rim, bubbles in thin columns, condensation on the bottle"), then the label, then the party light behind, so the drink isn't polished smooth. Make a version for a sparkling soft-drink brand for Dry January.</p>
+<p><strong>Keyword:</strong> POUR</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Sunday 27 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-27.html</link>
@@ -584,56 +629,6 @@
 <p><strong>After:</strong> the same product sitting on the rug, with a soft contact shadow where it meets the floor, warm fairy-light reflections on the packaging, and the same colour temperature as the room.</p>
 <p><strong>Prompt idea:</strong> product first with its keep-list (shape, label, colours unchanged), then the room, then "contact shadow where it meets the rug, warm reflections from the tree lights, light falling from the tree side".</p>
 <p><strong>Keyword:</strong> SHADOW</p>
-<p class="divider">——————  end  ——————</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Nightly Digest: Monday 14 December</title>
-    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-14.html</link>
-    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-14.html</guid>
-    <pubDate>Mon, 14 Dec 2026 19:00:00 +0000</pubDate>
-    <description>Kling 4.5 Preview turns one image and a story outline into 45 seconds of shots, the sculpt-your-own-statue format as a &quot;make it real&quot; fix, the backlash creators are getting for AI-tool ads, and upscaling old Christmas photos without changing a face.</description>
-    <content:encoded><![CDATA[<h2>01 · TOOLS</h2>
-<p class="kicker"><em>New capabilities worth a post</em></p>
-
-<h3>Kling 4.5 Preview: one image, a story outline, 45 seconds</h3>
-<p><strong>TOOL CHANGE</strong></p>
-<p>Kling launched 4.5 Preview today. One generation now runs up to 45 seconds (4.0 stopped at 30), it starts from text or an image, and Picsart says it splits a written story outline into separate shots inside the one clip. A 480p draft comes first, then the 1080p render. Pricing isn't official yet, and Picsart's own rollout is still "coming soon".</p>
-<p><strong>Why it matters to you:</strong> a single hero shot can now become a short multi-shot sequence instead of one five-second move.</p>
-<p><strong>Post idea:</strong> before/after reel, your still product hero shot, then the 45-second Kling sequence built from it with a three-line shot list on screen, hook "One image. Three shots. No edit." Keyword SHOTS. <strong>Why it'll work:</strong> it's your hero-shot animation format stretched into something that looks like a finished ad, and the shot list on screen shows the direction is yours, not the tool's.</p>
-<p class="source"><em>Sources: <a href="https://dev.to/paullovelace/kling-45-preview-is-live-45-second-ai-video-with-a-cheap-draft-mode-dc1">Dev.to, Paul Lovelace</a>; <a href="https://picsart.com/blog/meet-kling-4-5-preview/">Picsart</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>02 · IDEAS</h2>
-<p class="kicker"><em>Techniques and trends worth a post</em></p>
-
-<h3>Sculpt your own statue</h3>
-<p><strong>CONTENT IDEA</strong></p>
-<p>A new image-to-video format posted on 11 December shows a sculptor carving a statue of the person in the photo; one tracker logs about 220,000 views on the original. Treat that count as the tracker's claim.</p>
-<p><strong>Why it matters to you:</strong> most versions look like clean renders, with no dust, no chisel marks and hands that never touch the stone.</p>
-<p><strong>Post idea:</strong> before/after reel, the glossy template version next to yours with workshop light, marble dust in the air, tool marks and the sculptor's hands making contact, hook "Your statue looks AI because nobody's actually carving it." Keyword STATUE. <strong>Why it'll work:</strong> a "make it real" fix on a format people are making right now, and a showcase for animating a still in Seedance.</p>
-<p class="source"><em>Source: <a href="https://aitrendclub.com/trends">AI Trend Club</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>03 · BUSINESS</h2>
-<p class="kicker"><em>Products, deals and rules</em></p>
-
-<h3>Followers are pushing back on AI-tool ads</h3>
-<p><strong>BRAND DEAL</strong></p>
-<p>CNN reports creators taking paid posts for Claude and ChatGPT are getting hostile comments, and one designer turned down a $15,000 reel for Claude. A Mintel analyst says about half of consumers think using AI is inherently wrong, and an influencer agency says many brands are moving from flat fees to affiliate deals.</p>
-<p><strong>Why it matters to you:</strong> your audience already wants AI, so you are the kind of creator these brands should target, but the shift to affiliate-only pay will reach your inbox too.</p>
-<p><strong>Do this:</strong> for your next AI-tool deal, pitch it as a before/after fix made with their tool, and ask for a flat fee with affiliate on top rather than affiliate alone.</p>
-<p class="source"><em>Sources: <a href="https://www.egyptindependent.com/can-influencers-make-people-love-ai-or-will-ai-make-people-hate-influencers/">CNN, via Egypt Independent</a>; <a href="https://qz.com/influencers-face-criticism-ai-product-ads-121226">Quartz</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>04 · CONTENT IDEA OF THE DAY</h2>
-
-<h3>The old Christmas photo, upscaled without changing a face</h3>
-<p><strong>Hook:</strong> "Your old Christmas photos aren't blurry. They're just two megapixels."</p>
-<p><strong>Before:</strong> a 2008 phone photo of a family round the tree: soft, noisy, blown-out flash, faces a few pixels wide.</p>
-<p><strong>After:</strong> the same photo sharp enough to print, with every face, expression and the harsh flash look still there.</p>
-<p><strong>Prompt idea:</strong> upscale first and keep every face and expression exactly as they are, then "restore fine detail in hair and fabric", then "keep the on-camera flash and the film-era colour; don't smooth skin".</p>
-<p><strong>Keyword:</strong> XMAS</p>
-<p>Use your own family's photo, or one you have permission to share.</p>
 <p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
 </channel>

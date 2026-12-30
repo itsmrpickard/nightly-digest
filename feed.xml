@@ -6,7 +6,45 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Tue, 29 Dec 2026 18:50:27 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 18:51:22 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Wednesday 30 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-30.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-30.html</guid>
+    <pubDate>Wed, 30 Dec 2026 18:51:00 +0000</pubDate>
+    <description>No model news worth a post again, so a short one: only 8 of 73 tracked AI influencers are growing, UK viewers complaining about AI adverts &quot;every 15 minutes&quot; and the disclosure question that follows, and a new diary that looks like paper, not plastic.</description>
+    <content:encoded><![CDATA[<h2>01 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>Only 8 of 73 AI influencers are growing</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>A Favikon report, covered by Net Influencer on 29 December, tracked 73 AI influencers: 8 growing, 49 flat and 16 shrinking. Among the 40 with more than 10,000 followers, median Instagram engagement was 0.05%. Favikon's chief executive put it simply: "I can't generate people who answer back." The count is a floor, the report doesn't say how growth was measured, and it doesn't name the eight or explain what sets them apart.</p>
+<p><strong>Why it matters to you:</strong> the AI influencer crowd in your audience is mostly chasing a consistent face, and this suggests the face alone doesn't hold an audience.</p>
+<p><strong>Post idea:</strong> breakdown carousel, the same locked character shown twice, first as a grid of flawless, identical posing shots, then as a believable life (a recurring flat, a friend who keeps turning up, the same mug, an opinion in the caption, a photo that's slightly off), hook "73 AI influencers. 65 aren't growing. Here's what yours is missing." Keyword ALIVE. <strong>Why it'll work:</strong> it's a breakdown carousel for a growing part of your audience, and it moves the conversation from prompts to direction, which is where your Studio sits.</p>
+<p class="source"><em>Source: <a href="https://www.netinfluencer.com/only-8-of-73-ai-influencers-tracked-by-favikon-are-growing-report-finds/">Net Influencer</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>UK viewers say AI adverts are on "every 15 minutes"</h3>
+<p><strong>RULES</strong></p>
+<p>The Daily Mail reported on 30 December that Christmas TV viewers are complaining about AI-made adverts, naming On the Beach's alien family, Very's flamingo, Coca-Cola's lorry and Heathrow's teddy bear. Very confirmed it used generative AI alongside CGI. On the Beach's marketing chief dismissed the "AI slop" tag as lazy and said humans were behind the work. The piece cites a YouGov poll from the summer: 94% of Britons think companies should disclose AI-generated actors, though UK law doesn't require it.</p>
+<p><strong>Why it matters to you:</strong> clients will start asking whether to say it's AI, and right now nobody is forcing an answer either way.</p>
+<p><strong>Do this:</strong> write a two-line disclosure stance for client work (when a person on screen is generated, say so; when AI only helped with backgrounds or clean-up, no label needed) and add it to your pre-send checklist and the campaigns section of your Studio.</p>
+<p class="source"><em>Source: <a href="https://khanlist.com/story/where-are-the-real-actors-brands-accused-of-ruining-33b35d39">Daily Mail, via KhanList</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The new diary that looks like paper, not plastic</h3>
+<p><strong>Hook:</strong> "AI paper looks laminated."</p>
+<p><strong>Before:</strong> a New Year planner flat lay with glossy pages that reflect the light, handwriting as neat as a font, a pen floating above the page with no shadow and an embossed logo that sits flat.</p>
+<p><strong>After:</strong> matte pages with a faint grain and a slight curl at the corner, handwriting that changes pressure and drifts off the line, a fresh ink smudge, the pen resting on the page with a soft contact shadow, and the foil logo catching the window light while the paper around it doesn't.</p>
+<p><strong>Prompt idea:</strong> set the materials first ("uncoated cream paper, visible fibre, matte, foil-stamped cover catching soft window light from the left"), then the handwriting and where the pen touches down, then the styling, so the paper isn't polished smooth. Make a version for a stationery brand's January sale.</p>
+<p><strong>Keyword:</strong> PAPER</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Tuesday 29 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-29.html</link>
@@ -596,56 +634,6 @@
 <p><strong>After:</strong> the same shot with the phone held up in the reflection covering part of the face, the reflection reversed correctly, and the same lamp and doorway visible in both the room and the mirror.</p>
 <p><strong>Prompt idea:</strong> lock the outfit and face first, then stack "mirror selfie, phone held in right hand visible in the reflection", then "reflection is a correct mirror image of the room, same objects in the same places", then "flash on, phone photo".</p>
 <p><strong>Keyword:</strong> MIRROR</p>
-<p class="divider">——————  end  ——————</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Nightly Digest: Wednesday 16 December</title>
-    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-16.html</link>
-    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-16.html</guid>
-    <pubDate>Wed, 16 Dec 2026 18:57:00 +0000</pubDate>
-    <description>A quiet night for model news, so a short one: exact counts that stop a product shot filling up with clutter, timestamped shot lists for Kling 4.5, a newly funded AI video studio worth pitching, CMOs spending more on checking AI than making it, and a winter portrait that feels cold.</description>
-    <content:encoded><![CDATA[<h2>01 · IDEAS</h2>
-<p class="kicker"><em>Techniques and trends worth a post</em></p>
-
-<h3>Say how many, not just what</h3>
-<p><strong>CONTENT IDEA</strong></p>
-<p>A Nano Banana 3 prompt guide from Pixel Dojo, posted on 14 December, says vague nouns invite the model to fill the frame. Its example swaps "a serum bottle with water drops and mint" for a frosted bottle with exactly three droplets on the glass and one sprig of mint beside it. It's a tool seller's guide with no test numbers, so check it yourself.</p>
-<p><strong>Why it matters to you:</strong> too many props and too many droplets is the clutter that makes a product shot read as AI, and clients ask for "less" all the time.</p>
-<p><strong>Post idea:</strong> before/after reel, a serum shot dripping with forty droplets and a mint bush next to the same shot with three droplets and one sprig, hook "Your client didn't ask for 40 water droplets." Keyword COUNT. <strong>Why it'll work:</strong> one prompt line doing visible work on a product shot, framed as a client amend.</p>
-<p class="source"><em>Source: <a href="https://dev.to/brianlovett/nano-banana-3-prompts-exact-counts-edits-with-a-keep-clause-and-8k-3pb3">Pixel Dojo, via DEV</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>Write Kling 4.5 prompts as a timed shot list</h3>
-<p><strong>CONTENT IDEA</strong></p>
-<p>An analysis of 553 Kling 4.5 Preview clips posted on X in the 48 hours to 15 December found the more polished ones were often written as timed shots, such as "Shot 1 [0-5s]", each with its own lens, camera move and sound. About 30% started from a single frame or a first and last frame. It comes from an API reseller and measures no quality, so it's a pattern, not proof.</p>
-<p><strong>Why it matters to you:</strong> it's directing rather than describing, which is your whole pitch.</p>
-<p><strong>Do this:</strong> rerun one of your hero-shot animations twice from the same frame, once as a paragraph and once as a three-shot timed list, and keep the pair for your video section.</p>
-<p class="source"><em>Source: <a href="https://dev.to/super_lewis/we-analyzed-553-kling-45-preview-videos-from-x-116-verbatim-prompts-7-production-patterns--3gh2">Super Lewis, via DEV</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>02 · BUSINESS</h2>
-<p class="kicker"><em>Products, deals and rules</em></p>
-
-<h3>A freshly funded AI video studio</h3>
-<p><strong>BRAND DEAL</strong></p>
-<p>Lumier, a Y Combinator-backed AI video studio, announced a $4.6 million seed round on 14 December. An agent plans the shots, generates the video and adds music, narration and captions, but each part sits on its own timeline track that you can change by chat or by hand. New accounts get unlimited Nano Banana 3 images for a limited time. This is the company's own press release.</p>
-<p><strong>Why it matters to you:</strong> a new seed round usually means a creator budget soon, and an editable timeline suits your before/after format.</p>
-<p><strong>Do this:</strong> try the free tier on one hero shot, then send a short pitch built around a before/after made in their editor.</p>
-<p class="source"><em>Source: <a href="https://www.einpresswire.com/article/962371532/lumier-raises-4-6-million-and-launches-ai-video-studio-with-editable-layers">Lumier, via EIN Presswire</a></em></p>
-<p class="divider small">·   ·   ·</p><h3>CMOs are spending on checking AI, not just making it</h3>
-<p><strong>CONTENT IDEA</strong></p>
-<p>Serviceplan's CMO Barometer, published on 14 December, surveyed 655 marketing decision-makers in 16 European and Middle Eastern countries. It found 38 cents of every euro spent on AI goes on governance, and 77% see a direct link between brand trust and AI.</p>
-<p><strong>Why it matters to you:</strong> the buyer you're courting cares about sign-off as much as the image, which is the gap your method fills.</p>
-<p><strong>Post idea:</strong> professional post, hook "Nearly 40% of brand AI budgets now go on checking the work." Then your pre-send checks, one per slide. Keyword SIGNOFF. <strong>Why it'll work:</strong> a stat-led, client-proof post for agency staff and brand buyers, the audience you want before launch.</p>
-<p class="source"><em>Source: <a href="https://www.globenewswire.com/news-release/2026/12/14/3420787/0/en/from-ai-hype-to-reality-international-cmos-face-the-hard-part-of-transformation.html">Serviceplan, via GlobeNewswire</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>03 · CONTENT IDEA OF THE DAY</h2>
-
-<h3>The winter portrait that actually feels cold</h3>
-<p><strong>Hook:</strong> "It's snowing in your AI photo. Nobody in it looks cold."</p>
-<p><strong>Before:</strong> a winter portrait with flawless, even skin, snowflakes like stickers on the lens, warm studio light and not a hair out of place.</p>
-<p><strong>After:</strong> the same face with flushed cheeks and nose, visible breath, hair caught by the wind, flat overcast light, and soft out-of-focus snow in front of the lens.</p>
-<p><strong>Prompt idea:</strong> lock the face first, then stack "flushed cheeks and nose from the cold, visible breath", then "flat grey overcast daylight, wind in the hair", then "out-of-focus snowflakes close to the lens, phone photo".</p>
-<p><strong>Keyword:</strong> FROST</p>
 <p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
 </channel>

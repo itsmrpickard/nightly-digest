@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightly Digest: Wednesday 30 December</title>
+<link rel="alternate" type="application/rss+xml" title="Nightly Digest" href="https://itsmrpickard.github.io/nightly-digest/feed.xml">
+<meta name="color-scheme" content="light dark">
+<script>
+/* Pick the theme before the page paints, so there's no white flash in bed.
+   A saved choice wins; otherwise follow the phone's own light/dark setting. */
+(function(){
+  var t=null;
+  try{t=localStorage.getItem("theme");}catch(e){}
+  if(t!=="light"&&t!=="dark"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}
+  document.documentElement.setAttribute("data-theme",t);
+})();
+</script>
+<style>
+:root{--bg:#fff;--text:#111;--muted:#555;--rule:#888;--btn:#f1f1f1}
+[data-theme="dark"]{--bg:#141210;--text:#d9d1c3;--muted:#958c7e;--rule:#6f675c;--btn:#24211d}
+html{background:var(--bg)}
+body{max-width:38rem;margin:2rem auto;padding:0 1rem;font:18px/1.6 Georgia,serif;color:var(--text);background:var(--bg)}
+h1{font-size:1.6rem;line-height:1.25;padding-right:3rem} h2{font-size:1.05rem;letter-spacing:.06em;margin:.5rem 0 0}
+.kicker{margin:.1rem 0 1.2rem;color:var(--muted)}
+.divider{text-align:center;color:var(--rule);margin:2.2rem 0 1.4rem;white-space:nowrap}
+.divider.small{margin:1.6rem 0 1rem}
+.source{font-size:.85rem;color:var(--muted)}
+.meta{color:var(--muted);font-size:.9rem} a{color:var(--text)}
+#theme-toggle{position:fixed;top:.75rem;right:.75rem;width:2.6rem;height:2.6rem;border:0;border-radius:50%;
+  background:var(--btn);color:var(--text);font-size:1.15rem;line-height:1;cursor:pointer;opacity:.85}
+</style>
+</head>
+<body>
+<button id="theme-toggle" type="button" aria-label="Switch to dark mode"></button>
+<article>
+<h1>Nightly Digest: Wednesday 30 December</h1>
+<p class="meta">Wednesday 30 December 2026</p>
+<h2>01 · IDEAS</h2>
+<p class="kicker"><em>Techniques and trends worth a post</em></p>
+
+<h3>Only 8 of 73 AI influencers are growing</h3>
+<p><strong>CONTENT IDEA</strong></p>
+<p>A Favikon report, covered by Net Influencer on 29 December, tracked 73 AI influencers: 8 growing, 49 flat and 16 shrinking. Among the 40 with more than 10,000 followers, median Instagram engagement was 0.05%. Favikon's chief executive put it simply: "I can't generate people who answer back." The count is a floor, the report doesn't say how growth was measured, and it doesn't name the eight or explain what sets them apart.</p>
+<p><strong>Why it matters to you:</strong> the AI influencer crowd in your audience is mostly chasing a consistent face, and this suggests the face alone doesn't hold an audience.</p>
+<p><strong>Post idea:</strong> breakdown carousel, the same locked character shown twice, first as a grid of flawless, identical posing shots, then as a believable life (a recurring flat, a friend who keeps turning up, the same mug, an opinion in the caption, a photo that's slightly off), hook "73 AI influencers. 65 aren't growing. Here's what yours is missing." Keyword ALIVE. <strong>Why it'll work:</strong> it's a breakdown carousel for a growing part of your audience, and it moves the conversation from prompts to direction, which is where your Studio sits.</p>
+<p class="source"><em>Source: <a href="https://www.netinfluencer.com/only-8-of-73-ai-influencers-tracked-by-favikon-are-growing-report-finds/">Net Influencer</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>UK viewers say AI adverts are on "every 15 minutes"</h3>
+<p><strong>RULES</strong></p>
+<p>The Daily Mail reported on 30 December that Christmas TV viewers are complaining about AI-made adverts, naming On the Beach's alien family, Very's flamingo, Coca-Cola's lorry and Heathrow's teddy bear. Very confirmed it used generative AI alongside CGI. On the Beach's marketing chief dismissed the "AI slop" tag as lazy and said humans were behind the work. The piece cites a YouGov poll from the summer: 94% of Britons think companies should disclose AI-generated actors, though UK law doesn't require it.</p>
+<p><strong>Why it matters to you:</strong> clients will start asking whether to say it's AI, and right now nobody is forcing an answer either way.</p>
+<p><strong>Do this:</strong> write a two-line disclosure stance for client work (when a person on screen is generated, say so; when AI only helped with backgrounds or clean-up, no label needed) and add it to your pre-send checklist and the campaigns section of your Studio.</p>
+<p class="source"><em>Source: <a href="https://khanlist.com/story/where-are-the-real-actors-brands-accused-of-ruining-33b35d39">Daily Mail, via KhanList</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>03 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The new diary that looks like paper, not plastic</h3>
+<p><strong>Hook:</strong> "AI paper looks laminated."</p>
+<p><strong>Before:</strong> a New Year planner flat lay with glossy pages that reflect the light, handwriting as neat as a font, a pen floating above the page with no shadow and an embossed logo that sits flat.</p>
+<p><strong>After:</strong> matte pages with a faint grain and a slight curl at the corner, handwriting that changes pressure and drifts off the line, a fresh ink smudge, the pen resting on the page with a soft contact shadow, and the foil logo catching the window light while the paper around it doesn't.</p>
+<p><strong>Prompt idea:</strong> set the materials first ("uncoated cream paper, visible fibre, matte, foil-stamped cover catching soft window light from the left"), then the handwriting and where the pen touches down, then the styling, so the paper isn't polished smooth. Make a version for a stationery brand's January sale.</p>
+<p><strong>Keyword:</strong> PAPER</p>
+<p class="divider">——————  end  ——————</p>
+</article>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById("theme-toggle");
+  function paint(){
+    var dark=root.getAttribute("data-theme")==="dark";
+    btn.textContent=dark?"☀":"☾";
+    btn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+  }
+  btn.addEventListener("click",function(){
+    var next=root.getAttribute("data-theme")==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>

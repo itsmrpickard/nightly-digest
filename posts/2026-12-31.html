@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightly Digest: Thursday 31 December</title>
+<link rel="alternate" type="application/rss+xml" title="Nightly Digest" href="https://itsmrpickard.github.io/nightly-digest/feed.xml">
+<meta name="color-scheme" content="light dark">
+<script>
+/* Pick the theme before the page paints, so there's no white flash in bed.
+   A saved choice wins; otherwise follow the phone's own light/dark setting. */
+(function(){
+  var t=null;
+  try{t=localStorage.getItem("theme");}catch(e){}
+  if(t!=="light"&&t!=="dark"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}
+  document.documentElement.setAttribute("data-theme",t);
+})();
+</script>
+<style>
+:root{--bg:#fff;--text:#111;--muted:#555;--rule:#888;--btn:#f1f1f1}
+[data-theme="dark"]{--bg:#141210;--text:#d9d1c3;--muted:#958c7e;--rule:#6f675c;--btn:#24211d}
+html{background:var(--bg)}
+body{max-width:38rem;margin:2rem auto;padding:0 1rem;font:18px/1.6 Georgia,serif;color:var(--text);background:var(--bg)}
+h1{font-size:1.6rem;line-height:1.25;padding-right:3rem} h2{font-size:1.05rem;letter-spacing:.06em;margin:.5rem 0 0}
+.kicker{margin:.1rem 0 1.2rem;color:var(--muted)}
+.divider{text-align:center;color:var(--rule);margin:2.2rem 0 1.4rem;white-space:nowrap}
+.divider.small{margin:1.6rem 0 1rem}
+.source{font-size:.85rem;color:var(--muted)}
+.meta{color:var(--muted);font-size:.9rem} a{color:var(--text)}
+#theme-toggle{position:fixed;top:.75rem;right:.75rem;width:2.6rem;height:2.6rem;border:0;border-radius:50%;
+  background:var(--btn);color:var(--text);font-size:1.15rem;line-height:1;cursor:pointer;opacity:.85}
+</style>
+</head>
+<body>
+<button id="theme-toggle" type="button" aria-label="Switch to dark mode"></button>
+<article>
+<h1>Nightly Digest: Thursday 31 December</h1>
+<p class="meta">Thursday 31 December 2026</p>
+<h2>01 · TOOLS</h2>
+<p class="kicker"><em>New capabilities worth a post</em></p>
+
+<h3>Qwen-Image-3.5 claims 100 edits without drift</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Alibaba released Qwen-Image-3.5 on 30 December. It says you can edit one image more than 100 times in a row while everything you didn't ask to change stays pixel-for-pixel the same, with edits confined to an area you mask or circle. It also takes up to 10 reference images, renders text in dozens of languages and outputs transparent backgrounds, at up to 2K. Treat the 100-edit figure as Alibaba's own: TNW notes it has "published no measurements to back the 100-edit claim".</p>
+<p><strong>Why it matters to you:</strong> drift after a few rounds of amends is exactly what breaks client images, and this is the first model sold on fixing it.</p>
+<p><strong>Post idea:</strong> professional post, one product hero shot taken through a run of real-world amends (new colourway, swap the background, add the headline in French and German, move the logo), with the first and last frames side by side and the label and light unchanged, hook "Round 40 of client amends. The bottle hasn't moved." Keyword AMENDS. <strong>Why it'll work:</strong> client amends breaking images is one of your strongest professional topics, and the side-by-side is a before/after your buyers will recognise from their own inboxes.</p>
+<p>Two catches before you test it. It's API only, through Alibaba Cloud Model Studio, with no download, and the setting that protects the rest of the picture (called consistent_edit) is off by default. i-scoop also reads Alibaba's documentation as saying requests can be processed outside the EU even when you pick Frankfurt, so keep client files out of it until you've checked. Plan an upscale pass, since 2K is the ceiling.</p>
+<p class="source"><em>Sources: <a href="https://thenextweb.com/news/alibaba-qwen-image-ai-editing-model">The Next Web</a>; <a href="https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/">The Decoder</a>; <a href="https://www.i-scoop.eu/qwen-image-3-5/">i-scoop</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The January run lit by streetlights</h3>
+<p><strong>Hook:</strong> "Nobody runs in sunshine in January."</p>
+<p><strong>Before:</strong> a New Year fitness shot of a runner in warm golden light, dry pavement, a spotless outfit, a fresh made-up face and a sharp, even background with nobody else around.</p>
+<p><strong>After:</strong> 7am and still dark, cold white streetlight from above and behind, the reflective strips on the jacket and trainers flaring, breath visible, wet pavement throwing back the lights, a slightly flushed face lit from one side and a little motion blur on the feet.</p>
+<p><strong>Prompt idea:</strong> set the light first ("dark winter morning before sunrise, overhead LED streetlight behind the runner, wet pavement reflections"), then what catches it (reflective strips, breath, rain on the jacket), then the runner and the outfit, so the face is lit by the street rather than a studio. Make a product version for a running shoe brand's January campaign.</p>
+<p><strong>Keyword:</strong> DARKRUN</p>
+<p class="divider">——————  end  ——————</p>
+</article>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById("theme-toggle");
+  function paint(){
+    var dark=root.getAttribute("data-theme")==="dark";
+    btn.textContent=dark?"☀":"☾";
+    btn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+  }
+  btn.addEventListener("click",function(){
+    var next=root.getAttribute("data-theme")==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>

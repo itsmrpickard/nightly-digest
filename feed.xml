@@ -6,7 +6,35 @@
   <atom:link href="https://itsmrpickard.github.io/nightly-digest/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short evening read on AI photography techniques, creator selling and trust, and Claude for creative workflows. Written by Claude.</description>
   <language>en-gb</language>
-  <lastBuildDate>Wed, 30 Dec 2026 18:51:22 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 18:55:04 +0000</lastBuildDate>
+  <item>
+    <title>Nightly Digest: Thursday 31 December</title>
+    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-31.html</link>
+    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-31.html</guid>
+    <pubDate>Thu, 31 Dec 2026 18:58:00 +0000</pubDate>
+    <description>A quiet New Year&#x27;s Eve, so a short one: Alibaba&#x27;s Qwen-Image-3.5 claims more than 100 edits without the rest of the picture drifting, which makes a client-amends post, and a January run lit by streetlights instead of sunshine.</description>
+    <content:encoded><![CDATA[<h2>01 · TOOLS</h2>
+<p class="kicker"><em>New capabilities worth a post</em></p>
+
+<h3>Qwen-Image-3.5 claims 100 edits without drift</h3>
+<p><strong>TOOL CHANGE</strong></p>
+<p>Alibaba released Qwen-Image-3.5 on 30 December. It says you can edit one image more than 100 times in a row while everything you didn't ask to change stays pixel-for-pixel the same, with edits confined to an area you mask or circle. It also takes up to 10 reference images, renders text in dozens of languages and outputs transparent backgrounds, at up to 2K. Treat the 100-edit figure as Alibaba's own: TNW notes it has "published no measurements to back the 100-edit claim".</p>
+<p><strong>Why it matters to you:</strong> drift after a few rounds of amends is exactly what breaks client images, and this is the first model sold on fixing it.</p>
+<p><strong>Post idea:</strong> professional post, one product hero shot taken through a run of real-world amends (new colourway, swap the background, add the headline in French and German, move the logo), with the first and last frames side by side and the label and light unchanged, hook "Round 40 of client amends. The bottle hasn't moved." Keyword AMENDS. <strong>Why it'll work:</strong> client amends breaking images is one of your strongest professional topics, and the side-by-side is a before/after your buyers will recognise from their own inboxes.</p>
+<p>Two catches before you test it. It's API only, through Alibaba Cloud Model Studio, with no download, and the setting that protects the rest of the picture (called consistent_edit) is off by default. i-scoop also reads Alibaba's documentation as saying requests can be processed outside the EU even when you pick Frankfurt, so keep client files out of it until you've checked. Plan an upscale pass, since 2K is the ceiling.</p>
+<p class="source"><em>Sources: <a href="https://thenextweb.com/news/alibaba-qwen-image-ai-editing-model">The Next Web</a>; <a href="https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/">The Decoder</a>; <a href="https://www.i-scoop.eu/qwen-image-3-5/">i-scoop</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The January run lit by streetlights</h3>
+<p><strong>Hook:</strong> "Nobody runs in sunshine in January."</p>
+<p><strong>Before:</strong> a New Year fitness shot of a runner in warm golden light, dry pavement, a spotless outfit, a fresh made-up face and a sharp, even background with nobody else around.</p>
+<p><strong>After:</strong> 7am and still dark, cold white streetlight from above and behind, the reflective strips on the jacket and trainers flaring, breath visible, wet pavement throwing back the lights, a slightly flushed face lit from one side and a little motion blur on the feet.</p>
+<p><strong>Prompt idea:</strong> set the light first ("dark winter morning before sunrise, overhead LED streetlight behind the runner, wet pavement reflections"), then what catches it (reflective strips, breath, rain on the jacket), then the runner and the outfit, so the face is lit by the street rather than a studio. Make a product version for a running shoe brand's January campaign.</p>
+<p><strong>Keyword:</strong> DARKRUN</p>
+<p class="divider">——————  end  ——————</p>]]></content:encoded>
+  </item>
   <item>
     <title>Nightly Digest: Wednesday 30 December</title>
     <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-30.html</link>
@@ -585,55 +613,6 @@
 <p><strong>After:</strong> the same pose with the bulbs casting coloured spill on the fingers and chin, a couple of bulbs dimmer than the rest, real knit texture, and grain.</p>
 <p><strong>Prompt idea:</strong> lock the face first, then "black-and-white portrait, only the bulbs in colour", then "coloured light spilling onto the hands and jaw, uneven bulb brightness", then "film grain, slight softness".</p>
 <p><strong>Keyword:</strong> BULBS</p>
-<p class="divider">——————  end  ——————</p>]]></content:encoded>
-  </item>
-  <item>
-    <title>Nightly Digest: Thursday 17 December</title>
-    <link>https://itsmrpickard.github.io/nightly-digest/posts/2026-12-17.html</link>
-    <guid isPermaLink="true">https://itsmrpickard.github.io/nightly-digest/posts/2026-12-17.html</guid>
-    <pubDate>Thu, 17 Dec 2026 18:57:00 +0000</pubDate>
-    <description>Seedance 2.6 is announced with one character held across styles, the cinema-crowd TikTok template as a before/after reveal, Pennsylvania&#x27;s AI ad label starting on Sunday, and a mirror selfie whose reflection actually matches.</description>
-    <content:encoded><![CDATA[<h2>01 · TOOLS</h2>
-<p class="kicker"><em>New capabilities worth a post</em></p>
-
-<h3>Seedance 2.6 is announced, CapCut gets it first</h3>
-<p><strong>TOOL CHANGE</strong></p>
-<p>ByteDance unveiled Seedance 2.6 at its FORCE conference in Shanghai on 16 December, in a Flagship version (up to native 4K) and a faster Flash version for drafts. CapCut says it will launch there first and lists the same character held across different visual styles, tighter camera control and better multimodal references. There's no firm date or price yet, and the improvement figures are ByteDance's own blind tests.</p>
-<p><strong>Why it matters to you:</strong> character consistency is the pain point your AI influencer crowd pays to solve, and this is the first model pitching it across styles.</p>
-<p><strong>Post idea:</strong> before/after reel, one character photo animated as live action, clay and anime, with the face pinned in each, hook "Same character. Three worlds. One reference." Keyword CAST. <strong>Why it'll work:</strong> it's a consistency fix shown in seconds, and you'd be early on a model your audience will be searching for next week.</p>
-<p class="source"><em>Sources: <a href="https://testingcatalog.com/capcut-says-bytedances-seedance-2-6-is-coming-soon">TestingCatalog</a>; <a href="https://www.aibase.com/news/32934">AIbase</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>02 · IDEAS</h2>
-<p class="kicker"><em>Techniques and trends worth a post</em></p>
-
-<h3>The cinema crowd that cheers your "after"</h3>
-<p><strong>CONTENT IDEA</strong></p>
-<p>A CapCut template showing a packed cinema going wild at an image on screen, often made with Gemini, is still spreading on TikTok. Virlo counts 83 creators using it this week, and TrendTemplate logged a fresh AI spike from 15 December. Both are trend-tracking vendors, so treat the numbers as rough.</p>
-<p><strong>Why it matters to you:</strong> it's a ready-made reveal for a before/after, and the crowd reaction does the persuading for you.</p>
-<p><strong>Post idea:</strong> before/after reel, the plastic-skin "before" on the cinema screen to silence and a cough, then the "make it real" version to a standing ovation, hook "I showed a cinema my AI portrait. Twice." Keyword PREMIERE. <strong>Why it'll work:</strong> it's your strongest format riding a trend people already recognise, and the swap lands in under ten seconds.</p>
-<p class="source"><em>Sources: <a href="https://virlo.ai/trends">Virlo</a>; <a href="https://trendtemplate.com/tiktok-ai-trends">TrendTemplate</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>03 · BUSINESS</h2>
-<p class="kicker"><em>Products, deals and rules</em></p>
-
-<h3>Pennsylvania's AI ad label starts on Sunday</h3>
-<p><strong>RULES</strong></p>
-<p>From 21 December, ads for goods or services in Pennsylvania must say they contain content "modified or generated using artificial intelligence" when AI-made images, video or audio give a false impression of what's being sold. Using AI alone doesn't trigger it, and obvious fiction, parody and text-only ads are exempt. The label must be clear, appear where the content first shows, and the duty sits with the advertiser. Law firms differ on some details, such as whether intent matters.</p>
-<p><strong>Why it matters to you:</strong> it's the first US rule that reaches ordinary product ads, not just synthetic performers, so clients running US campaigns will ask your view.</p>
-<p><strong>Do this:</strong> add one line to your pre-send checklist: "Could this image mislead someone about the actual product?" If yes, label it or reshoot.</p>
-<p class="source"><em>Sources: <a href="https://www.manatt.com/insights/newsletters/client-alert/beyond-synthetic-performers-pennsylvania-broadens-ai-ad-disclosure-requirements">Manatt</a>; <a href="https://regulations.ai/news/pennsylvania-ai-ad-disclosures-start-december-21">Regulations.ai</a></em></p>
-
-<p class="divider">——————  ×  ——————</p>
-<h2>04 · CONTENT IDEA OF THE DAY</h2>
-
-<h3>The mirror selfie whose reflection actually matches</h3>
-<p><strong>Hook:</strong> "The mirror gave your AI photo away."</p>
-<p><strong>Before:</strong> a party-outfit mirror selfie where the reflection shows the face from the wrong angle, the phone is missing from the hand in the mirror, and the room behind doesn't match.</p>
-<p><strong>After:</strong> the same shot with the phone held up in the reflection covering part of the face, the reflection reversed correctly, and the same lamp and doorway visible in both the room and the mirror.</p>
-<p><strong>Prompt idea:</strong> lock the outfit and face first, then stack "mirror selfie, phone held in right hand visible in the reflection", then "reflection is a correct mirror image of the room, same objects in the same places", then "flash on, phone photo".</p>
-<p><strong>Keyword:</strong> MIRROR</p>
 <p class="divider">——————  end  ——————</p>]]></content:encoded>
   </item>
 </channel>

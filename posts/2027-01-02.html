@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightly Digest: Saturday 2 January</title>
+<link rel="alternate" type="application/rss+xml" title="Nightly Digest" href="https://itsmrpickard.github.io/nightly-digest/feed.xml">
+<meta name="color-scheme" content="light dark">
+<script>
+/* Pick the theme before the page paints, so there's no white flash in bed.
+   A saved choice wins; otherwise follow the phone's own light/dark setting. */
+(function(){
+  var t=null;
+  try{t=localStorage.getItem("theme");}catch(e){}
+  if(t!=="light"&&t!=="dark"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";}
+  document.documentElement.setAttribute("data-theme",t);
+})();
+</script>
+<style>
+:root{--bg:#fff;--text:#111;--muted:#555;--rule:#888;--btn:#f1f1f1}
+[data-theme="dark"]{--bg:#141210;--text:#d9d1c3;--muted:#958c7e;--rule:#6f675c;--btn:#24211d}
+html{background:var(--bg)}
+body{max-width:38rem;margin:2rem auto;padding:0 1rem;font:18px/1.6 Georgia,serif;color:var(--text);background:var(--bg)}
+h1{font-size:1.6rem;line-height:1.25;padding-right:3rem} h2{font-size:1.05rem;letter-spacing:.06em;margin:.5rem 0 0}
+.kicker{margin:.1rem 0 1.2rem;color:var(--muted)}
+.divider{text-align:center;color:var(--rule);margin:2.2rem 0 1.4rem;white-space:nowrap}
+.divider.small{margin:1.6rem 0 1rem}
+.source{font-size:.85rem;color:var(--muted)}
+.meta{color:var(--muted);font-size:.9rem} a{color:var(--text)}
+#theme-toggle{position:fixed;top:.75rem;right:.75rem;width:2.6rem;height:2.6rem;border:0;border-radius:50%;
+  background:var(--btn);color:var(--text);font-size:1.15rem;line-height:1;cursor:pointer;opacity:.85}
+</style>
+</head>
+<body>
+<button id="theme-toggle" type="button" aria-label="Switch to dark mode"></button>
+<article>
+<h1>Nightly Digest: Saturday 2 January</h1>
+<p class="meta">Saturday 2 January 2027</p>
+<h2>01 · BUSINESS</h2>
+<p class="kicker"><em>Products, deals and rules</em></p>
+
+<h3>The UK's subscription rules started yesterday</h3>
+<p><strong>RULES</strong></p>
+<p>The DMCC Act's subscription rules apply to UK consumer contracts entered into from 1 January. Before signing up, people must get the key terms (auto-renewal, trial length, how much and how often they pay) shown separately from the full terms, and the final step must make clear they are agreeing to pay. Reminders are due before the first payment after a free or discounted trial and every six months on rolling plans. Anyone who joined online must be able to cancel online without hoops, with written confirmation within 24 hours, and a trial that turns into a paid plan opens a new 14-day cooling-off window with a proportionate refund. Fines can reach 10% of global turnover or £300,000, whichever is higher. Akin Gump says there's no grace period, though the CMA will start by helping businesses comply. The final government guidance, published on 11 December, is unchanged from the October draft.</p>
+<p><strong>Why it matters to you:</strong> if any part of your Studio renews automatically or starts with a trial, everyone who joins at your launch is covered from day one.</p>
+<p><strong>Do this:</strong> before launch, sign up to your own offer as a UK buyer and check four things: the renewal terms appear on their own before payment, a reminder goes out before the first charge, cancelling takes a couple of clicks online, and a confirmation email arrives. Note which of those your checkout platform handles and which you'd have to add yourself.</p>
+<p class="source"><em>Sources: <a href="https://www.akingump.com/en/insights/alerts/before-you-renew-the-uks-new-subscription-contract-rules-take-effect-on-1-january-2027">Akin Gump</a>; <a href="https://www.lexisnexis.co.uk/legal/news/bist-publishes-final-subscription-contracts-guidance">LexisNexis</a></em></p>
+
+<p class="divider">——————  ×  ——————</p>
+<h2>02 · CONTENT IDEA OF THE DAY</h2>
+
+<h3>The Lunar New Year shot where the lettering is real</h3>
+<p><strong>Hook:</strong> "AI can't write 福."</p>
+<p><strong>Before:</strong> a red-and-gold product flat lay for Lunar New Year (Saturday 6 February, the Year of the Goat) with made-up squiggles posing as Chinese characters on the red envelope, paper lanterns that glow but light nothing, gold foil printed flat, and the product floating with no shadow.</p>
+<p><strong>After:</strong> the single character 福 printed correctly on the envelope, with the foil catching the light while the paper around it stays matte, lanterns throwing warm red light and soft shadows across the table, a few mandarins with their leaves still on, and the product resting on the cloth with a proper contact shadow.</p>
+<p><strong>Prompt idea:</strong> give the exact character in quotes and say where it's printed and in what finish first, then make the lanterns the light source, then place the product, so the lettering isn't guessed and the glow actually lands on something. Brands will be shooting these campaigns over the next few weeks, so make a version for a skincare or tea gift box.</p>
+<p><strong>Keyword:</strong> LANTERN</p>
+<p class="divider">——————  end  ——————</p>
+</article>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById("theme-toggle");
+  function paint(){
+    var dark=root.getAttribute("data-theme")==="dark";
+    btn.textContent=dark?"☀":"☾";
+    btn.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+  }
+  btn.addEventListener("click",function(){
+    var next=root.getAttribute("data-theme")==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+    paint();
+  });
+  paint();
+})();
+</script>
+</body>
+</html>
